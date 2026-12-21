@@ -284,3 +284,9 @@ main > section > .wrap > .grid.fill-down { flex: 1 1 auto; align-content: stretc
   #gap-chart .phone-only { display: block !important; width: 100%; height: auto; }
   .hero--product .hero__stage.gap-stage { aspect-ratio: auto; min-height: 0; flex: none; margin-top: 24px; }
 }
+
+/* Keep short desktop windows from pushing controls into the next section. */
+@media (min-width: 1024px) {
+  main > #checks { height: auto; min-height: calc(var(--h, 1) * 100svh); }
+  main > #checks > .wrap { height: auto; }
+}
