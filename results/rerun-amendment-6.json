@@ -1,0 +1,44 @@
+{
+ "label": "clean rerun of the AMENDMENT-6 analysis",
+ "environment": "fresh venv environment/.venv-rerun-8 built by uv sync --frozen --no-cache from environment/uv.lock; PYTHONDONTWRITEBYTECODE=1 and python -B (no bytecode cache), HF_HOME, TORCH_HOME and XDG_CACHE_HOME pointed at an empty directory, Hugging Face offline; output into a new directory",
+ "rerun_interpreter_outside_first_run_env": true,
+ "rerun_venv": "environment/.venv-rerun-8",
+ "first_run_venv": "environment/.venv",
+ "commands": [
+  "bash scripts/rerun_launch_8.sh",
+  "environment/.venv-rerun-8/bin/python -B scripts/analyse_amendment6.py --out results/rerun-8/test-amendment-6"
+ ],
+ "scope": "AMENDMENT-6 is a no-model analysis of the kept score files (scripts/analyse_amendment6.py): AUROC and matched-specificity recalls of both arms per dataset and edit seed, macro and AggreFact-CNN minus WiCE differences, negation-excluded and single-type gaps at 0.5, the pooled and negation-excluded within-document gaps on the AMENDMENT-5 cohort and the document-overlap counts. Every method and check of the amendment is re-run here; no model scoring belongs to it. The score files it reads come from earlier runs whose own reruns are recorded in results/rerun.json and results/rerun-amendment-5.json.",
+ "receipt": "results/rerun-8-analyse-receipt.json.gz",
+ "receipt_exit_code": 0,
+ "compared": [
+  "results/test-amendment-6/analysis.json (every field)",
+  "results/test-amendment-6/progress.jsonl (input hashes and stage order)"
+ ],
+ "excluded_fields": [
+  "progress.jsonl seconds (timings)",
+  "receipt stdout, stderr and timings"
+ ],
+ "tolerances": {
+  "counts, verdicts, strings and booleans": "exact",
+  "numbers": 1e-12
+ },
+ "n_exact_fields": 226,
+ "n_numeric_fields": 2164,
+ "max_abs_numeric_diff": 0.0,
+ "first_run": "results/test-amendment-6",
+ "first_run_sha256": "a759264249f9660a480cd27f68f58c0f9e8df92b1f42ac927e15c63f70324c1e",
+ "rerun_sha256": "a759264249f9660a480cd27f68f58c0f9e8df92b1f42ac927e15c63f70324c1e",
+ "byte_identical": true,
+ "matched": true,
+ "differences": [],
+ "n_differences": 0,
+ "comparator": "validate/compare_rerun_amendment6.py",
+ "driver_sha256": {
+  "scripts/rerun_launch_8.sh": "8372ef3ab11ca968bfe2d16f6a05fb44ea8cf8f64c189fa5405977b04268964b",
+  "validate/compare_rerun_amendment6.py": "a0b8c9447074de3c3b558bf75cb2c6a808bef5480d3274cf65fa500dc9151061",
+  "validate/compare_rerun_amendment4.py": "22f8f5fdbe689d48a6ac4eda5b3271c90e6edb89def37d5a50fc60341bf9d769",
+  "scripts/analyse_amendment6.py": "b105b6e8d879e0c94122ed262e2edda3f2712e219865ae8c874e410acb119962"
+ },
+ "launch_log": "results/logs/rerun-8-launch.log"
+}

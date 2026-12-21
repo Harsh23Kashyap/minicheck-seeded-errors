@@ -1,0 +1,140 @@
+./scripts/analyse_amendment3.py:86: RuntimeWarning: divide by zero encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: overflow encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: invalid value encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: divide by zero encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: overflow encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: invalid value encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+{
+ "overlap_counts": {
+  "AggreFact-CNN": {
+   "documents": 384,
+   "documents_with_natural_error": 54,
+   "documents_with_supported_claim": 350,
+   "documents_with_accepted_source_edit": 315,
+   "documents_with_both_natural_and_accepted_edit": 13,
+   "documents_with_both_natural_and_any_edit": 20,
+   "natural_errors_in_overlap": 13,
+   "natural_errors_total": 57
+  },
+  "AggreFact-XSum": {
+   "documents": 483,
+   "documents_with_natural_error": 241,
+   "documents_with_supported_claim": 260,
+   "documents_with_accepted_source_edit": 201,
+   "documents_with_both_natural_and_accepted_edit": 15,
+   "documents_with_both_natural_and_any_edit": 18,
+   "natural_errors_in_overlap": 15,
+   "natural_errors_total": 273
+  },
+  "WiCE": {
+   "documents": 355,
+   "documents_with_natural_error": 245,
+   "documents_with_supported_claim": 111,
+   "documents_with_accepted_source_edit": 58,
+   "documents_with_both_natural_and_accepted_edit": 1,
+   "documents_with_both_natural_and_any_edit": 1,
+   "natural_errors_in_overlap": 1,
+   "natural_errors_total": 247
+  }
+ },
+ "within_document": {
+  "AggreFact-CNN": {
+   "overlap_documents": 13,
+   "natural_errors": 13,
+   "natural_caught": 9,
+   "seeded_edits": 36,
+   "seeded_caught": 29,
+   "above_floor": false,
+   "natural_recall": 0.6923076923076923,
+   "seeded_recall": 0.8055555555555556,
+   "gap_doc_weighted": 0.1282051282051282,
+   "gap_doc_weighted_ci95": [
+    -0.13461538461538464,
+    0.40384615384615385
+   ],
+   "gap_pooled": 0.11324786324786329,
+   "gap_pooled_ci95": [
+    -0.15170940170940173,
+    0.3884615384615384
+   ],
+   "dataset_level_gap": 0.29157680600804536,
+   "verdict": "below floor, descriptive only"
+  },
+  "AggreFact-XSum": {
+   "overlap_documents": 15,
+   "natural_errors": 15,
+   "natural_caught": 7,
+   "seeded_edits": 22,
+   "seeded_caught": 14,
+   "above_floor": false,
+   "natural_recall": 0.4666666666666667,
+   "seeded_recall": 0.6363636363636364,
+   "gap_doc_weighted": 0.2222222222222222,
+   "gap_doc_weighted_ci95": [
+    -0.044444444444444446,
+    0.5
+   ],
+   "gap_pooled": 0.16969696969696968,
+   "gap_pooled_ci95": [
+    -0.10770833333333338,
+    0.4761904761904762
+   ],
+   "dataset_level_gap": 0.03962703962703962,
+   "verdict": "below floor, descriptive only"
+  },
+  "WiCE": {
+   "overlap_documents": 1,
+   "natural_errors": 1,
+   "natural_caught": 1,
+   "seeded_edits": 1,
+   "seeded_caught": 1,
+   "above_floor": false,
+   "natural_recall": 1.0,
+   "seeded_recall": 1.0,
+   "gap_doc_weighted": 0.0,
+   "gap_doc_weighted_ci95": [
+    0.0,
+    0.0
+   ],
+   "gap_pooled": 0.0,
+   "gap_pooled_ci95": [
+    0.0,
+    0.0
+   ],
+   "dataset_level_gap": -0.14045209176788132,
+   "verdict": "below floor, descriptive only"
+  }
+ },
+ "cnn_minus_wice": {
+  "dataset_level_accepted": {
+   "point": 0.4320288977759267,
+   "ci95": [
+    0.27673649715280413,
+    0.5915135888303171
+   ]
+  },
+  "dataset_level_accepted_entity_excluded": {
+   "point": 0.4608619313083353,
+   "ci95": [
+    0.30175488805428824,
+    0.6230405544616864
+   ]
+  },
+  "within_document_accepted": {
+   "point": 0.1282051282051282,
+   "ci95": [
+    -0.13461538461538464,
+    0.40384615384615385
+   ],
+   "both_above_floor": false
+  }
+ },
+ "amendment2_check": 0.0015196665289186617,
+ "judge_truncation": 0.005
+}

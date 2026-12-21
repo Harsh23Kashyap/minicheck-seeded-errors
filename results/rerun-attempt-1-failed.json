@@ -1,0 +1,40 @@
+{
+ "label": "clean rerun, attempt 1",
+ "result": "failed before scoring",
+ "launcher": "scripts/rerun_launch.sh",
+ "launched": "2026-12-09T13:54:01+0530",
+ "pid": 2683,
+ "failed_step": "environment build: uv sync --frozen --no-cache -p 3.12 --project environment (UV_PROJECT_ENVIRONMENT=environment/.venv-rerun)",
+ "exit_code": 1,
+ "ended": "2026-12-09T15:53:42+0530",
+ "cause": "uv could not download regex 2026.12.6 from files.pythonhosted.org: DNS lookup failed (network outage), 3 retries",
+ "scored": 0,
+ "left_on_disk": {
+  "environment/.venv-rerun": "empty virtual environment (interpreter links and activation scripts, no packages)",
+  "private/rerun-empty-cache": "empty directory"
+ },
+ "never_created": [
+  "results/rerun",
+  "private/rerun",
+  "results/rerun-receipt.json.gz",
+  "results/rerun.json"
+ ],
+ "log": "results/logs/rerun-launch.log",
+ "log_sha256": "79dd21c6698bc2066e254389819320a9f15dce9c484cca6e1c704a63b9011cde",
+ "followed_by": {
+  "attempt": 2,
+  "launcher": "scripts/rerun_launch_2.sh",
+  "launched": "2026-12-10T01:36:13+0530",
+  "pid": 14875,
+  "log": "results/logs/rerun-2-launch.log",
+  "outputs": [
+   "results/rerun-2/test",
+   "results/rerun-2/test-amendment-1",
+   "private/rerun-2",
+   "results/rerun-2-receipt.json.gz",
+   "results/rerun.json",
+   "results/rerun-validation.json"
+  ]
+ },
+ "why_new_paths": "the attempt-1 launcher and runner refuse to reuse existing paths; attempt 1's leftovers are kept as they are"
+}

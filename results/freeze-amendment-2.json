@@ -1,0 +1,10 @@
+{
+ "label": "amendment-2",
+ "sealed_at": "2026-12-10T15:32:57+0530",
+ "files": {
+  "AMENDMENT-2.md": "6b2fe130f68015f87ef9dae125543729dc4278519690efe2d0aab24d037f286a",
+  "scripts/amendment2_judge.py": "478c96fd4c1086fd854ed09070963cc54ed9c3b9b84a4307f92f3dd22df3fd29",
+  "scripts/amendment2_score.py": "5c1a32f863d4eb06bfe653a91071fa79c6ebcad9f0196b5b7e661501f8316cc1",
+  "scripts/analyse_amendment2.py": "7b70193feb5320a365200b53bc3750083f6cf42b34c0ce1ea101c8eaaf83d259"
+ }
+}

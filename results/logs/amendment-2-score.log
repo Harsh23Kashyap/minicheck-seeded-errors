@@ -1,0 +1,13 @@
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+prt heavy: waiting (under 15 GB disk, under 20% free memory, PRT_HEAVY_GB not free, or over 60 GB swap)
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"rejected_supported": {"AggreFact-CNN": 55, "AggreFact-XSum": 59, "WiCE": 49}, "generator_check": {"kept_seed0_edits": 1696, "regenerated_seed0_edits": 1696, "identical_claim_text": 1696, "passed": true, "seconds": 39.5}}

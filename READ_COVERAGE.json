@@ -1,0 +1,129 @@
+{
+ "paper": {
+  "title": "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents",
+  "version": "arXiv:2404.10774v2 (1 Oct 2024); published as EMNLP 2024, DOI 10.18653/v1/2024.emnlp-main.499",
+  "url": "https://arxiv.org/abs/2404.10774v2",
+  "pdf_sha256": "87387f9c831f8fd8a685c6efb443004702b343801d0cb34be7b0d2bdccc84d66"
+ },
+ "pages_total": 30,
+ "pages_read": 30,
+ "figures_total": 5,
+ "figures_inspected": [
+  {
+   "figure": 1,
+   "page": 1,
+   "how": "rendered page image",
+   "content": "three grounding settings unified into fact-checking on grounding documents"
+  },
+  {
+   "figure": 2,
+   "page": 3,
+   "how": "rendered page image",
+   "content": "TofuEval sentence with four atomic facts, fact 3 unsupported"
+  },
+  {
+   "figure": 3,
+   "page": 4,
+   "how": "rendered page image",
+   "content": "C2D and D2C synthetic data pipelines"
+  },
+  {
+   "figure": 4,
+   "page": 6,
+   "how": "rendered page image",
+   "content": "10 datasets of LLM-AggreFact by setting"
+  },
+  {
+   "figure": 5,
+   "page": 15,
+   "how": "rendered page image",
+   "content": "BAcc on held-out C2D and D2C; bars without printed values, read qualitatively"
+  }
+ ],
+ "tables_total": 28,
+ "tables_note": "Tables 1 to 28 read in the PDF text; Table 11 also read from the LaTeX source because the PDF text layout scrambled its columns",
+ "code": {
+  "repo": "https://github.com/Liyan06/MiniCheck",
+  "commit": "b58b9fa69acbd1015ec970fa65dd752413a053d2",
+  "license": "Apache-2.0",
+  "files_read": [
+   {
+    "path": "minicheck/inference.py",
+    "lines": 506
+   },
+   {
+    "path": "minicheck/minicheck.py",
+    "lines": 156
+   },
+   {
+    "path": "minicheck/__init__.py",
+    "lines": 6
+   },
+   {
+    "path": "minicheck/utils.py",
+    "lines": 3
+   },
+   {
+    "path": "benchmark_evaluation_demo.ipynb",
+    "lines": 227
+   },
+   {
+    "path": "README.md",
+    "lines": 169
+   },
+   {
+    "path": "pyproject.toml",
+    "lines": 38
+   },
+   {
+    "path": "requirements.txt",
+    "lines": 7
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "synthetic_data_gen/C2D_gen.py",
+   "reason": "training-data synthesis through the OpenAI API (paid); the reproduction scores the released checkpoint and does not retrain"
+  },
+  {
+   "path": "synthetic_data_gen/D2C_gen.py",
+   "reason": "same: training-data synthesis through the OpenAI API"
+  },
+  {
+   "path": "synthetic_data_gen/prompt_utils.py",
+   "reason": "prompt strings for the synthesis scripts; the prompts are also printed in the paper (Tables 17 to 22) and were read there"
+  },
+  {
+   "path": "synthetic_data_gen/README.md",
+   "reason": "usage notes for the excluded synthesis scripts"
+  },
+  {
+   "path": "synthetic_data_gen/D2C-doc-example.txt",
+   "reason": "empty file (0 lines)"
+  },
+  {
+   "path": "images/*.png",
+   "reason": "README images, not code"
+  },
+  {
+   "path": ".gitignore",
+   "reason": "not code"
+  },
+  {
+   "path": "Hugging Face repo lytang/MiniCheck-Flan-T5-Large: handler.py, minicheck_web/*, web_retrieval.py",
+   "reason": "hosted-endpoint and web-retrieval helpers, not used by the benchmark scoring path"
+  },
+  {
+   "path": "LICENSE",
+   "reason": "standard Apache License 2.0 text; header lines checked to identify the license, body not read line by line"
+  }
+ ],
+ "open_questions": [
+  "Does the current LLM-AggreFact test split contain the paper's 10 test sets unchanged? The leaderboard row for MiniCheck-Flan-T5-L matches Table 2 on all 10, which suggests yes; unconfirmed because the data is gated.",
+  "Do the public original splits of AggreFact CNN/XSum, TofuEval MediaS/MeetB, WiCE and ClaimVerify give the same instances (documents, claims, labels) as LLM-AggreFact?",
+  "Are token ids 3 and 209 in the Flan-T5 tokenizer 'no' and 'yes', as the code comment says?",
+  "Was the paper's Table 2 produced with the same chunking (500 whitespace words, NLTK punkt sentences, 2,048-token truncation) as the current repository commit?",
+  "Which NLTK punkt data version does the scoring need (the package downloads 'punkt'; newer NLTK uses 'punkt_tab')?"
+ ]
+}

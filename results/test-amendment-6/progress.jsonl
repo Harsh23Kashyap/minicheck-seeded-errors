@@ -1,0 +1,12 @@
+{"stage": "inputs", "sha256": {"results/test/base-scores.jsonl": "1477385e5b4b44eae16e8fa402f7f1ddb1154e038b591b07564bdb998c073340", "results/test-amendment-2/analysis.json": "0a06e210b300e7c76ce78321170e6724fcce54af95d031717eb6b8da921e82b0", "results/test-amendment-3/analysis.json": "1e37c01be4c4e318c99bde8bda9feab989aea3fb40d4d2bc7f197ae5b44fbf34", "results/test-amendment-5-analysis/analysis.json": "da8a3d7cd8771b1a14791548f9bc7bd6062bf4ba9839a4d207cae9053e3f5044", "results/test-amendment-5/cohort.jsonl": "be4c9e64fe2141d315f664ae69bab9502222518ccd21748203ce5b54a222402c", "results/test-amendment-5/base-scores.jsonl": "71536c036026a92566dbf96a2160e1ba66a85296a346b620c34f2e8476d97f4f", "results/test/seeded-scores-s0.jsonl": "fbc7d32bbfae6c5f13bd830f55c2b8ea4050498e56dbd85ce270840051c27991", "results/test/seeded-scores-s1.jsonl": "57628ac358ac22cb15b23d7c7e518769b05f8acac64fd67cea07b7214afb0bcd", "results/test/seeded-scores-s2.jsonl": "30c6687b9243e154f1ecf78781115c3072a0e91cbcc8a846e3f54d631ea3ae7c", "results/test/seeded-scores-s3.jsonl": "87e825c7bdf56db3487e242a39dced4d561ced91b037b88f2c6e238ab8f32a3f", "results/test/seeded-scores-s4.jsonl": "6ffb10ede11d3301f7e2502ed91cff1a9acd08ccea8529642cc33d736f3bfe5b", "results/test-amendment-5/seeded-scores-s0.jsonl": "d01db0b1a9039179365eafe432549096dcbc295945b6fd3bd649b7c15769222e", "results/test-amendment-5/seeded-scores-s1.jsonl": "9fce5777311ad2ef28c31dda4dbfd915a5441f5b3a947286422ce7aed98afba5", "results/test-amendment-5/seeded-scores-s2.jsonl": "1dc44c73a1bf0e1e35278e89235d3ef1cc2da3c107589ead2d3cdc3df18c1c70", "results/test-amendment-5/seeded-scores-s3.jsonl": "787ac71f963891078c0c90a946980edb4191e415850792a50565f36d63addd7a", "results/test-amendment-5/seeded-scores-s4.jsonl": "cb251ffd4b01fe8e7b72fed43b8c427edae147f1b1157adaf01e9794966be16e"}}
+{"stage": "part-a-seed-0", "seconds": 1.9}
+{"stage": "part-a-seed-1", "seconds": 4.3}
+{"stage": "part-a-seed-2", "seconds": 6.6}
+{"stage": "part-a-seed-3", "seconds": 7.9}
+{"stage": "part-a-seed-4", "seconds": 9.1}
+{"stage": "part-b-seed-0", "seconds": 9.7}
+{"stage": "part-b-seed-1", "seconds": 10.3}
+{"stage": "part-b-seed-2", "seconds": 10.9}
+{"stage": "part-b-seed-3", "seconds": 11.4}
+{"stage": "part-b-seed-4", "seconds": 12.0}
+{"stage": "done", "seconds": 12.0}

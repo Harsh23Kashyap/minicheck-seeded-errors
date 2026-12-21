@@ -1,0 +1,6 @@
+{"stage": "inputs", "sha256": {"base-scores.jsonl": "1477385e5b4b44eae16e8fa402f7f1ddb1154e038b591b07564bdb998c073340", "seeded-scores-s0.jsonl": "fbc7d32bbfae6c5f13bd830f55c2b8ea4050498e56dbd85ce270840051c27991", "seeded-scores-s1.jsonl": "57628ac358ac22cb15b23d7c7e518769b05f8acac64fd67cea07b7214afb0bcd", "seeded-scores-s2.jsonl": "30c6687b9243e154f1ecf78781115c3072a0e91cbcc8a846e3f54d631ea3ae7c", "seeded-scores-s3.jsonl": "87e825c7bdf56db3487e242a39dced4d561ced91b037b88f2c6e238ab8f32a3f", "seeded-scores-s4.jsonl": "6ffb10ede11d3301f7e2502ed91cff1a9acd08ccea8529642cc33d736f3bfe5b"}}
+{"stage": "analyse-s0", "seconds": 97.0}
+{"stage": "analyse-s1", "seconds": 96.0}
+{"stage": "analyse-s2", "seconds": 98.4}
+{"stage": "analyse-s3", "seconds": 95.4}
+{"stage": "analyse-s4", "seconds": 96.6}

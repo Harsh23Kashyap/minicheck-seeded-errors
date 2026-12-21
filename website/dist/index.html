@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" data-type="product" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Seeded and real errors in MiniCheck: a reproduction study</title>
+<meta name="description" content="A rerun of the MiniCheck fact-checker on three datasets and a test of whether the catch rate on inserted errors matches the rate on real ones.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seeded and real errors in MiniCheck">
+<meta property="og:description" content="MiniCheck rerun on three datasets, with seeded errors compared to human-labelled ones.">
+<meta property="og:image" content="https://minicheck-seeded-errors.pages.dev/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://minicheck-seeded-errors.pages.dev/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#c3d7e5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151c22" media="(prefers-color-scheme: dark)">
+<meta name="site-kind" content="tech">
+<meta name="page-type" content="product">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/zilla-slab-latin-500-normal-CzZRcrUb.woff2">
+<link rel="stylesheet" href="/kit/motion/motion.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+  <script type="module" crossorigin src="/assets/main-BOX6v7Sk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-D-XvRBvx.css">
+  <link rel="stylesheet" crossorigin href="/assets/site-BOByO-Ne.css">
+</head>
+<body>
+<!-- type: product (site-kind tech)
+     deal: hero product, palette swap-pastels with the accent moved to #0e3d06, a green pen (registry), type zilla, nav nav-mega,
+     close close-word, footer footer-columns (footer-dark re-dealt: it drew the main action in a second colour), rhythm dark-band (#misses), buttons solid, mark ring
+     moments: word-highlight in #finding -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Seeded errors</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#paper">Paper <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">The paper</p>
+              <a href="#repro">Our rerun<span>Balanced accuracy against Table 2</span></a>
+              <a href="#unrun">What we did not run<span>The ten-dataset average</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Our test</p>
+              <a href="#threshold">Away from 0.5<span>AUROC and matched recall</span></a>
+              <a href="#documents">Same documents<span>The full AggreFact release</span></a>
+              <a href="#selection">Rejected claims seeded<span>A test of the seeding pool</span></a>
+              <a href="#audit">Audit of the edits<span>Which edits were real errors</span></a>
+              <a href="#limits">Limits<span>Documents that hold both errors</span></a>
+              <a href="#sources">Sources and licences<span>Paper, code, data, fonts</span></a>
+            </div>
+            <a class="menu-card span-4 start-9" href="#finding">
+              <div class="panel menu-chart"><svg viewBox="0 0 400 150" role="img" aria-label="Gap per dataset: AggreFact-CNN plus 29.2, AggreFact-XSum plus 4.0, WiCE minus 14.0 points">
+                <line class="gx-zero" x1="168" y1="16" x2="168" y2="134"/>
+                <g class="mc-ci"><line x1="232" y1="36" x2="339" y2="36"/><line x1="156" y1="75" x2="212" y2="75"/><line x1="76" y1="114" x2="146" y2="114"/></g>
+                <g class="gx-dot"><circle cx="285" cy="36" r="7"/><circle cx="184" cy="75" r="7"/><circle cx="112" cy="114" r="7"/></g>
+              </svg></div>
+              <span class="t-card">The finding in one line</span>
+              <span class="t-small muted">Three datasets, two signs</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#edits">Edits</a></div>
+      <div class="nav__item"><a class="nav__link" href="#misses">Misses</a></div>
+      <div class="nav__item"><a class="nav__link" href="#bench">Cases</a></div>
+      <div class="nav__item"><a class="nav__link" href="#checks">Checks</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#bench">Compare errors by document</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero hero--product" id="top" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__head">
+        <div>
+          <h1 id="hero-h">Seeded errors: a MiniCheck study</h1>
+          <p class="hero__lead" data-claim="C2">We edited claims MiniCheck accepted to insert one candidate error each. It caught those 29.2 points more often than real errors on AggreFact-CNN and 14.0 points less often on WiCE.</p>
+        </div>
+        <div class="hero__side">
+          <div class="btn-row"><a class="btn btn--primary" href="#bench">Compare errors by document<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#paper">Read the reproduction</a></div>
+          <p class="hero-case" id="saved-case">Saved case: <a class="case-link" href="#bench" data-open-case="0:fbc4374fc55e90dc">AggreFact-CNN document fbc4374f</a>, its natural error accepted and all its seeded edits rejected.</p>
+        </div>
+      </div>
+      <div class="hero__stage gap-stage chart-region" id="gap-chart" role="region" aria-label="Gap chart">
+        <svg class="gap-svg desk-only" viewBox="0 0 1280 500" role="img" aria-labelledby="gap-title gap-desc"><title id="gap-title">Share of errors MiniCheck caught, human-labelled against seeded, by dataset</title><desc id="gap-desc">Rings are the share of human-labelled errors caught, filled dots the share of seeded errors caught. AggreFact-CNN: 50.9% against 80.0%, gap plus 29.2 points, 95% interval 16.1 to 42.7, 57 natural errors. AggreFact-XSum: 69.2% against 73.2%, gap plus 4.0 points, 95% interval -3.1 to 11.0, 273 natural errors. WiCE: 89.9% against 75.8%, gap minus 14.0 points, 95% interval -23.1 to -5.6, 247 natural errors. At threshold 0.5 seeded recall spans 6.8 points across the three datasets and natural recall 39.0 points, while the checker rejects 11.0% of supported claims on AggreFact-CNN and 44.1% on WiCE.</desc><g class="gx-grid"><line x1="400" y1="24" x2="400" y2="416"/><line x1="540" y1="24" x2="540" y2="416"/><line x1="680" y1="24" x2="680" y2="416"/><line x1="820" y1="24" x2="820" y2="416"/><line x1="960" y1="24" x2="960" y2="416"/><line x1="1100" y1="24" x2="1100" y2="416"/><line x1="1240" y1="24" x2="1240" y2="416"/></g><g class="gx-ticks" text-anchor="middle"><text x="400" y="446">40</text><text x="540" y="446">50</text><text x="680" y="446">60</text><text x="820" y="446">70</text><text x="960" y="446">80</text><text x="1100" y="446">90</text><text x="1240" y="446">100%</text></g><text class="gx-axis" x="0" y="446">share of errors caught</text><g class="gx-rows"><text class="gx-name" x="0" y="60">AggreFact-CNN</text><text class="gx-n" x="0" y="84">57 natural errors</text><line class="gx-link" x1="552.6" y1="64" x2="960.0" y2="64"/><circle class="gx-natdot" cx="552.6" cy="64" r="10"/><circle class="gx-dot" cx="960.0" cy="64" r="10"/><text class="gx-name" x="0" y="150">AggreFact-XSum</text><text class="gx-n" x="0" y="174">273 natural errors</text><line class="gx-link" x1="808.8" y1="154" x2="864.8" y2="154"/><circle class="gx-natdot" cx="808.8" cy="154" r="10"/><circle class="gx-dot" cx="864.8" cy="154" r="10"/><text class="gx-name" x="0" y="240">WiCE</text><text class="gx-n" x="0" y="264">247 natural errors</text><line class="gx-link" x1="1098.6" y1="244" x2="901.2" y2="244"/><circle class="gx-natdot" cx="1098.6" cy="244" r="10"/><circle class="gx-dot" cx="901.2" cy="244" r="10"/></g><g class="gx-pct" data-claim="C3" text-anchor="middle"><text class="gx-n" x="552.6" y="98">50.9%</text><text class="gx-n" x="960.0" y="98">80.0%</text><text class="gx-n" x="808.8" y="188">69.2%</text><text class="gx-n" x="864.8" y="188">73.2%</text><text class="gx-n" x="1098.6" y="278">89.9%</text><text class="gx-n" x="901.2" y="278">75.8%</text></g><g class="gx-gaps" data-claim="C2" text-anchor="middle"><text class="gx-val" x="756.3" y="46">+29.2 (16.1 to 42.7)</text><text class="gx-val" x="836.8" y="136">+4.0 (-3.1 to 11.0)</text><text class="gx-val" x="999.9" y="226">-14.0 (-23.1 to -5.6)</text></g><g class="gx-spans"><text class="gx-name gx-sum" x="0" y="330">Seeded recall</text><text class="gx-n" x="0" y="352">dots, at threshold 0.5</text><line class="gx-span gx-span--seed" x1="864.8" y1="336" x2="960.0" y2="336"/><circle class="gx-dot" cx="960.0" cy="336" r="7"/><circle class="gx-dot" cx="864.8" cy="336" r="7"/><circle class="gx-dot" cx="901.2" cy="336" r="7"/><text class="gx-val" x="980.0" y="342" data-claim="C32">6.8 points</text><text class="gx-name gx-sum" x="0" y="392">Natural recall</text><text class="gx-n" x="0" y="414">rings, at threshold 0.5</text><line class="gx-span gx-span--nat" x1="552.6" y1="398" x2="1098.6" y2="398"/><circle class="gx-natdot" cx="552.6" cy="398" r="7"/><circle class="gx-natdot" cx="808.8" cy="398" r="7"/><circle class="gx-natdot" cx="1098.6" cy="398" r="7"/><text class="gx-val" x="1118.6" y="404" data-claim="C32">39.0 points</text></g><g class="sv-legend"><circle class="gx-natdot" cx="9" cy="481" r="8"/><text class="gx-n" x="26" y="486">Human-labelled errors caught</text><circle class="gx-dot" cx="289" cy="481" r="8"/><text class="gx-n" x="306" y="486">Seeded errors caught</text><text class="gx-n" x="520" y="486">Gap over each line, with its 95% interval</text></g></svg>
+        <svg class="gap-svg phone-only" viewBox="0 0 360 252" role="img" aria-labelledby="gap-title gap-desc"><g class="gx-grid"><line x1="20.0" y1="4" x2="20.0" y2="226"/><line x1="180.0" y1="4" x2="180.0" y2="226"/><line x1="340.0" y1="4" x2="340.0" y2="226"/></g><g class="gx-ticks" text-anchor="middle"><text x="20.0" y="246">40%</text><text x="180.0" y="246">70%</text><text x="340.0" y="246">100%</text></g><g class="gx-rows"><text class="gx-name" x="0" y="16">AggreFact-CNN</text><line class="gx-link" x1="78.1" y1="34" x2="233.3" y2="34"/><circle class="gx-natdot" cx="78.1" cy="34" r="7"/><circle class="gx-dot" cx="233.3" cy="34" r="7"/><text class="gx-name" x="0" y="68">AggreFact-XSum</text><line class="gx-link" x1="175.7" y1="86" x2="197.1" y2="86"/><circle class="gx-natdot" cx="175.7" cy="86" r="7"/><circle class="gx-dot" cx="197.1" cy="86" r="7"/><text class="gx-name" x="0" y="120">WiCE</text><line class="gx-link" x1="286.1" y1="138" x2="210.9" y2="138"/><circle class="gx-natdot" cx="286.1" cy="138" r="7"/><circle class="gx-dot" cx="210.9" cy="138" r="7"/></g><g class="gx-gaps" data-claim="C2" text-anchor="end"><text class="gx-n" x="360" y="16">+29.2 (16.1 to 42.7)</text><text class="gx-n" x="360" y="68">+4.0 (-3.1 to 11.0)</text><text class="gx-n" x="360" y="120">-14.0 (-23.1 to -5.6)</text></g><g class="gx-spans"><text class="gx-n" x="0" y="172">At 0.5, seeded recall (dots) spans <tspan data-claim="C32">6.8</tspan></text><line class="gx-span gx-span--seed" x1="197.1" y1="184" x2="233.3" y2="184"/><circle class="gx-dot" cx="233.3" cy="184" r="5"/><circle class="gx-dot" cx="197.1" cy="184" r="5"/><circle class="gx-dot" cx="210.9" cy="184" r="5"/><text class="gx-n" x="0" y="206">At 0.5, natural recall (rings) spans <tspan data-claim="C32">39.0</tspan></text><line class="gx-span gx-span--nat" x1="78.1" y1="218" x2="286.1" y2="218"/><circle class="gx-natdot" cx="78.1" cy="218" r="5"/><circle class="gx-natdot" cx="175.7" cy="218" r="5"/><circle class="gx-natdot" cx="286.1" cy="218" r="5"/></g></svg>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="paper" aria-labelledby="paper-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="paper-h">MiniCheck checks claims against documents. <span class="muted">We reran its released checkpoint.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text">
+          <p>The paper trains small models to check whether a grounding document supports a sentence, and reports balanced accuracy on the LLM-AggreFact benchmark.</p>
+          <p data-claim="C1">We ran MiniCheck-FT5 at threshold 0.5 on the public originals of three of its datasets. Every score landed inside the tolerance we fixed before the run.</p>
+          <p data-claim="C31">The three datasets used here are not LLM output: the paper describes the AggreFact SOTA claims as summaries from fine-tuned summarizers and WiCE as claims from Wikipedia with their cited documents.</p>
+          <p class="note" id="unrun" data-claim="C16">Not run: the paper's 10-dataset average of 74.7. The LLM-AggreFact release sits behind a terms click-through we did not accept. AggreFact-CNN has 559 test claims here against 558 in the paper.</p>
+          <p class="note" data-claim="C23">Those 559 rows hold 558 distinct document and summary pairs, one pair twice. Leaving any one row out keeps balanced accuracy between 69.52 and 70.41.</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" id="repro" role="region" aria-label="Reproduction chart">
+          <svg class="repro-svg desk-only" viewBox="0 0 560 484" role="img" aria-labelledby="repro-title repro-desc"><title id="repro-title">Balanced accuracy, our rerun against Table 2</title><desc id="repro-desc">AggreFact-CNN 69.96 against 69.9. AggreFact-XSum 74.26 against 74.3. WiCE 72.87 against 72.2. Mean 72.36 against 72.1, the mean of the three Table 2 cells, derived here.</desc><g class="gx-grid"><line x1="150" y1="16" x2="150" y2="414"/><line x1="280" y1="16" x2="280" y2="414"/><line x1="410" y1="16" x2="410" y2="414"/><line x1="540" y1="16" x2="540" y2="414"/></g><g class="gx-ticks" text-anchor="middle"><text x="150" y="438">66</text><text x="280" y="438">70</text><text x="410" y="438">74</text><text x="540" y="438">78</text></g><text class="gx-name" x="0" y="38">AggreFact-CNN</text><text class="gx-n" x="0" y="60">69.96 / 69.9</text><circle class="rp-paper" cx="277" cy="32" r="11"/><circle class="rp-ours" cx="279" cy="32" r="6"/><text class="gx-name" x="0" y="134">AggreFact-XSum</text><text class="gx-n" x="0" y="156">74.26 / 74.3</text><circle class="rp-paper" cx="420" cy="128" r="11"/><circle class="rp-ours" cx="418" cy="128" r="6"/><text class="gx-name" x="0" y="230">WiCE</text><text class="gx-n" x="0" y="252">72.87 / 72.2</text><circle class="rp-paper" cx="352" cy="224" r="11"/><circle class="rp-ours" cx="373" cy="224" r="6"/><text class="gx-name gx-sum" x="0" y="326">Mean of three</text><text class="gx-n" x="0" y="348">72.36 / 72.1, derived</text><circle class="rp-paper" cx="348" cy="320" r="11"/><circle class="rp-ours" cx="357" cy="320" r="6"/><g class="sv-legend"><circle class="rp-ours" cx="8" cy="472" r="6"/><text class="gx-n" x="24" y="478">Our rerun</text><circle class="rp-paper" cx="137" cy="472" r="8"/><text class="gx-n" x="153" y="478">Table 2 of the paper</text></g></svg>
+          <svg class="repro-svg phone-only" viewBox="0 0 360 404" role="img" aria-labelledby="repro-title repro-desc"><g class="gx-grid"><line x1="40" y1="16" x2="40" y2="334"/><line x1="140" y1="16" x2="140" y2="334"/><line x1="240" y1="16" x2="240" y2="334"/><line x1="340" y1="16" x2="340" y2="334"/></g><g class="gx-ticks" text-anchor="middle"><text x="40" y="358">66</text><text x="140" y="358">70</text><text x="240" y="358">74</text><text x="340" y="358">78</text></g><text class="gx-name" x="0" y="30">AggreFact-CNN</text><text class="gx-n" x="360" y="30" text-anchor="end">69.96 / 69.9</text><circle class="rp-paper" cx="138" cy="60" r="11"/><circle class="rp-ours" cx="139" cy="60" r="6"/><text class="gx-name" x="0" y="106">AggreFact-XSum</text><text class="gx-n" x="360" y="106" text-anchor="end">74.26 / 74.3</text><circle class="rp-paper" cx="247" cy="136" r="11"/><circle class="rp-ours" cx="247" cy="136" r="6"/><text class="gx-name" x="0" y="182">WiCE</text><text class="gx-n" x="360" y="182" text-anchor="end">72.87 / 72.2</text><circle class="rp-paper" cx="195" cy="212" r="11"/><circle class="rp-ours" cx="212" cy="212" r="6"/><text class="gx-name gx-sum" x="0" y="258">Mean of three</text><text class="gx-n" x="360" y="258" text-anchor="end">72.36 / 72.1, derived</text><circle class="rp-paper" cx="192" cy="288" r="11"/><circle class="rp-ours" cx="199" cy="288" r="6"/><g class="sv-legend"><circle class="rp-ours" cx="8" cy="392" r="6"/><text class="gx-n" x="24" y="398">Our rerun</text><circle class="rp-paper" cx="137" cy="392" r="8"/><text class="gx-n" x="153" y="398">Table 2 of the paper</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section statement" id="finding" data-moment="word-highlight" aria-labelledby="finding-h">
+    <div class="wrap">
+      <h2 class="t-label" id="finding-h">The finding on the SOTA test files of 3 datasets</h2>
+      <div class="grid grid--top finding__grid">
+        <p class="mo-wh__text span-7" role="group">MiniCheck caught seeded errors more often than real ones on AggreFact-CNN and less often on WiCE, so a seeded catch rate <strong>can misstate</strong> the real one either way.</p>
+        <div class="span-5 start-8 stack-notes finding__notes">
+          <p>At threshold 0.5, <span data-claim="C32">seeded recall spans 6.8 points across the three datasets (73.2% to 80.0%) and natural recall 39.0 points (50.9% to 89.9%), descriptive spans with no interval. The checker also rejects 11.0% of supported claims on AggreFact-CNN against 44.1% on WiCE, so that spread is not separated from the operating point</span> (<a class="case-link" href="#threshold">away from 0.5</a>).</p>
+          <p data-claim="C28">Without entity swaps, also post-hoc, the gaps are +38.3 points on AggreFact-CNN (25.4 to 51.6), +17.2 on AggreFact-XSum (9.9 to 24.5) and -7.8 on WiCE (-17.4 to 1.2): AggreFact-CNN stays positive and the WiCE interval now crosses zero. No paired interval on the change was computed.</p>
+          <p data-claim="C41">Without negation edits the gaps are +24.3 on AggreFact-CNN (11.4 to 37.8), -15.5 on AggreFact-XSum (-24.5 to -6.4) and -22.8 on WiCE (-33.9 to -12.0). The macro gap is -4.6 (-11.2 to 2.1) here against +15.9 (9.9 to 21.7) without entity swaps, so its sign changes with the edit mix. Both are post-hoc.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="threshold" aria-labelledby="threshold-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="threshold-h">MiniCheck away from the 0.5 threshold. <span class="muted">The same SOTA test files, ranked.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text">
+          <p data-claim="C38">On AUROC against the same supported claims, seeded edits minus natural errors give +14.7 points on AggreFact-CNN (95% interval 7.5 to 22.6), +0.1 on AggreFact-XSum (-3.2 to 3.6) and -10.1 on WiCE (-15.4 to -5.2); chance is 0.5 per AUROC and 0 for the gap. All three verdicts hold on five edit seeds.</p>
+          <p data-claim="C39">With the threshold set to reject 10% of supported claims, seeded minus natural recall is +27.4 points on AggreFact-CNN (15.0 to 42.0), -4.7 on AggreFact-XSum (-14.4 to 7.8) and -22.6 on WiCE (-34.5 to -14.2); chance is 10% in each arm.</p>
+          <p>At threshold 0.5 <span data-claim="C40">the checker rejects 11.0% of supported claims on AggreFact-CNN and 44.1% on WiCE. Matched at 10%, natural recall on AggreFact-CNN minus WiCE is -4.2 points (-26.3 to 19.0) against -39.0 unmatched, and natural AUROC differs by -8.5 (-17.5 to 0.0): the spread of natural recall is not shown apart from the operating point.</span></p>
+          <p class="note"><span data-claim="C44">A second implementation passed 2,206 of 2,206 checks,</span> and a clean rerun matched. The seeded pool is still built from claims scored above 0.5.</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Away-from-threshold chart">
+          <svg class="doc-svg desk-only" viewBox="0 0 560 512" role="img" aria-labelledby="auc-title auc-desc"><title id="auc-title">Seeded minus natural, away from the 0.5 threshold, SOTA test files, edit seed 0</title><desc id="auc-desc">AggreFact-CNN: AUROC gap +14.7 (7.5 to 22.6) points, recall gap with 10% of supported claims rejected +27.4 (15.0 to 42.0), recall gap at 0.5 +29.2; AggreFact-XSum: AUROC gap +0.1 (-3.2 to 3.6) points, recall gap with 10% of supported claims rejected -4.7 (-14.4 to 7.8), recall gap at 0.5 +4.0; WiCE: AUROC gap -10.1 (-15.4 to -5.2) points, recall gap with 10% of supported claims rejected -22.6 (-34.5 to -14.2), recall gap at 0.5 -14.0. Chance is 0 for every gap.</desc><g class="gx-grid"><line x1="150" y1="16" x2="150" y2="436"/><line x1="237" y1="16" x2="237" y2="436"/><line x1="410" y1="16" x2="410" y2="436"/><line x1="497" y1="16" x2="497" y2="436"/></g><line class="gx-zero" x1="323" y1="16" x2="323" y2="436"/><g class="gx-ticks" text-anchor="middle"><text x="150" y="456">-40</text><text x="237" y="456">-20</text><text x="323" y="456">0</text><text x="410" y="456">20</text><text x="497" y="456">40</text></g><text class="gx-axis" x="150" y="478">seeded minus natural, points</text><text class="gx-name" x="0" y="22">AggreFact-CNN</text><g data-claim="C38"><text class="gx-n" x="0" y="62">AUROC</text><line class="gx-ci" x1="356.0" y1="56" x2="421.3" y2="56"/><circle class="gx-dot" cx="387.1" cy="56" r="9"/><text class="gx-val" x="387.1" y="40" text-anchor="middle">+14.7 (7.5 to 22.6)</text></g><g data-claim="C39"><text class="gx-n" x="0" y="112">10% rejected</text><line class="gx-ci--alt" x1="388.2" y1="106" x2="505.1" y2="106"/><circle class="gx-ring" cx="442.1" cy="106" r="8"/><text class="gx-val" x="442.1" y="90" text-anchor="middle">+27.4 (15.0 to 42.0)</text></g><g data-claim="C2"><line class="gx-ref" x1="449.7" y1="120" x2="449.7" y2="132"/><text class="gx-n" x="449.7" y="148" text-anchor="middle">+29.2</text></g><text class="gx-name" x="0" y="172">AggreFact-XSum</text><g data-claim="C38"><text class="gx-n" x="0" y="212">AUROC</text><line class="gx-ci" x1="309.3" y1="206" x2="338.8" y2="206"/><circle class="gx-dot" cx="323.7" cy="206" r="9"/><text class="gx-val" x="323.7" y="190" text-anchor="middle">+0.1 (-3.2 to 3.6)</text></g><g data-claim="C39"><text class="gx-n" x="0" y="262">10% rejected</text><line class="gx-ci--alt" x1="261.0" y1="256" x2="357.3" y2="256"/><circle class="gx-ring" cx="303.1" cy="256" r="8"/><text class="gx-val" x="303.1" y="240" text-anchor="middle">-4.7 (-14.4 to 7.8)</text></g><g data-claim="C2"><line class="gx-ref" x1="340.5" y1="270" x2="340.5" y2="282"/><text class="gx-n" x="340.5" y="298" text-anchor="middle">+4.0</text></g><text class="gx-name" x="0" y="322">WiCE</text><g data-claim="C38"><text class="gx-n" x="0" y="362">AUROC</text><line class="gx-ci" x1="256.5" y1="356" x2="300.8" y2="356"/><circle class="gx-dot" cx="279.7" cy="356" r="9"/><text class="gx-val" x="279.7" y="340" text-anchor="middle">-10.1 (-15.4 to -5.2)</text></g><g data-claim="C39"><text class="gx-n" x="0" y="412">10% rejected</text><line class="gx-ci--alt" x1="173.6" y1="406" x2="261.9" y2="406"/><circle class="gx-ring" cx="225.6" cy="406" r="8"/><text class="gx-val" x="225.6" y="390" text-anchor="middle">-22.6 (-34.5 to -14.2)</text></g><g data-claim="C2"><line class="gx-ref" x1="262.5" y1="420" x2="262.5" y2="432"/><text class="gx-n" x="262.5" y="448" text-anchor="middle">-14.0</text></g><g class="sv-legend"><circle class="gx-dot" cx="8" cy="502" r="7"/><text class="gx-n" x="24" y="507">AUROC gap</text><circle class="gx-ring" cx="150" cy="502" r="7"/><text class="gx-n" x="166" y="507">Recall gap, 10% rejected</text><line class="gx-ref" x1="370" y1="494" x2="370" y2="510"/><text class="gx-n" x="384" y="507">Recall gap at 0.5</text></g></svg>
+          <svg class="doc-svg phone-only" viewBox="0 0 360 712" role="img" aria-labelledby="auc-title auc-desc"><g class="gx-grid"><line x1="10.0" y1="4" x2="10.0" y2="600"/><line x1="85.6" y1="4" x2="85.6" y2="600"/><line x1="236.7" y1="4" x2="236.7" y2="600"/><line x1="312.2" y1="4" x2="312.2" y2="600"/></g><line class="gx-zero" x1="161.1" y1="4" x2="161.1" y2="600"/><g class="gx-ticks" text-anchor="middle"><text x="10.0" y="622" text-anchor="start">-40</text><text x="85.6" y="622">-20</text><text x="161.1" y="622">0</text><text x="236.7" y="622">20</text><text x="312.2" y="622">40</text></g><g data-claim="C38"><text class="gx-name" x="0" y="18">AggreFact-CNN, AUROC</text><text class="gx-n" x="360" y="18" text-anchor="end">+14.7 (7.5 to 22.6)</text><line class="gx-ci" x1="189.6" y1="36" x2="246.5" y2="36"/><circle class="gx-dot" cx="216.7" cy="36" r="7"/></g><g data-claim="C39"><text class="gx-name gx-sum" x="0" y="70">10% rejected</text><text class="gx-n" x="360" y="70" text-anchor="end">+27.4 (15.0 to 42.0)</text><line class="gx-ci--alt" x1="217.7" y1="88" x2="319.6" y2="88"/><circle class="gx-ring" cx="264.7" cy="88" r="6"/></g><text class="gx-name gx-sum" x="0" y="122">at 0.5</text><g data-claim="C2"><text class="gx-n" x="360" y="122" text-anchor="end">+29.2</text><line class="gx-ref" x1="271.3" y1="132" x2="271.3" y2="148"/></g><g data-claim="C38"><text class="gx-name" x="0" y="228">AggreFact-XSum, AUROC</text><text class="gx-n" x="360" y="228" text-anchor="end">+0.1 (-3.2 to 3.6)</text><line class="gx-ci" x1="148.9" y1="246" x2="174.6" y2="246"/><circle class="gx-dot" cx="161.4" cy="246" r="7"/></g><g data-claim="C39"><text class="gx-name gx-sum" x="0" y="280">10% rejected</text><text class="gx-n" x="360" y="280" text-anchor="end">-4.7 (-14.4 to 7.8)</text><line class="gx-ci--alt" x1="106.8" y1="298" x2="190.8" y2="298"/><circle class="gx-ring" cx="143.5" cy="298" r="6"/></g><text class="gx-name gx-sum" x="0" y="332">at 0.5</text><g data-claim="C2"><text class="gx-n" x="360" y="332" text-anchor="end">+4.0</text><line class="gx-ref" x1="176.1" y1="342" x2="176.1" y2="358"/></g><g data-claim="C38"><text class="gx-name" x="0" y="438">WiCE, AUROC</text><text class="gx-n" x="360" y="438" text-anchor="end">-10.1 (-15.4 to -5.2)</text><line class="gx-ci" x1="102.9" y1="456" x2="141.5" y2="456"/><circle class="gx-dot" cx="123.0" cy="456" r="7"/></g><g data-claim="C39"><text class="gx-name gx-sum" x="0" y="490">10% rejected</text><text class="gx-n" x="360" y="490" text-anchor="end">-22.6 (-34.5 to -14.2)</text><line class="gx-ci--alt" x1="30.6" y1="508" x2="107.5" y2="508"/><circle class="gx-ring" cx="75.9" cy="508" r="6"/></g><text class="gx-name gx-sum" x="0" y="542">at 0.5</text><g data-claim="C2"><text class="gx-n" x="360" y="542" text-anchor="end">-14.0</text><line class="gx-ref" x1="108.1" y1="552" x2="108.1" y2="568"/></g><g class="sv-legend"><circle class="gx-dot" cx="7" cy="654" r="6"/><text class="gx-n" x="20" y="659">AUROC gap</text><circle class="gx-ring" cx="150" cy="654" r="6"/><text class="gx-n" x="163" y="659">10% rejected</text><line class="gx-ref" x1="7" y1="672" x2="7" y2="688"/><text class="gx-n" x="20" y="685">Recall gap at 0.5</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+<section class="section" id="documents" aria-labelledby="documents-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="documents-h">MiniCheck on the full AggreFact release. <span class="muted">Both errors from the same documents.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text">
+          <p data-claim="C33">The release adds older summarizers, so both kinds of error share documents. With edit seed 0 and all system groups, seeded errors were caught 24.7 points more often on AggreFact-CNN (95% interval 19.7 to 29.7; 310 documents, 550 natural errors) and 12.2 more often on AggreFact-XSum (-3.8 to 28.5; 52 documents), whose interval includes 0.</p>
+          <p><span data-claim="C34">AggreFact-CNN's 290 documents with rows absent from the SOTA test file (203 also hold SOTA-file rows) give +26.0 (20.7 to 31.3); five edit seeds give +24.7 to +26.1.</span> <span data-claim="C42">Pooled over claims, as prespecified: +28.5 (23.8 to 33.3) and +7.3 (-10.0 to 24.7). Without negation edits AggreFact-CNN gives +19.6 (14.2 to 25.0).</span></p>
+          <p data-claim="C35">On this full-release cohort the same-documents objection is answered for AggreFact-CNN, for the document only (not summarizer, source selection or edit type), and not for AggreFact-XSum; WiCE has no such test.</p>
+          <p class="note"><span data-claim="C36">Chance: 10.1% and 37.9% of supported claims rejected.</span> <span data-claim="C37">A second implementation passed 902 of 902 checks;</span> the analysis, not the scoring, reran byte-identically.</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Same-documents chart">
+          <svg class="doc-svg desk-only" viewBox="0 0 560 494" role="img" aria-labelledby="doc-title doc-desc"><title id="doc-title">Seeded minus natural recall when both come from the same documents, full AggreFact release</title><desc id="doc-desc">AggreFact-CNN: +24.7 points, 95% interval 19.7 to 29.7, 310 documents; AggreFact-CNN documents with rows not in the SOTA file: +26.0 points, 95% interval 20.7 to 31.3, 290 documents; AggreFact-XSum: +12.2 points, 95% interval -3.8 to 28.5, 52 documents; AggreFact-XSum documents with rows not in the SOTA file: +8.1 points, 95% interval -11.7 to 27.0, 37 documents. Dataset gaps in the SOTA files: AggreFact-CNN +29.2, AggreFact-XSum +4.0.</desc><g class="gx-grid"><line x1="150" y1="16" x2="150" y2="376"/><line x1="215" y1="16" x2="215" y2="376"/><line x1="345" y1="16" x2="345" y2="376"/><line x1="410" y1="16" x2="410" y2="376"/><line x1="475" y1="16" x2="475" y2="376"/><line x1="540" y1="16" x2="540" y2="376"/></g><line class="gx-zero" x1="280" y1="16" x2="280" y2="376"/><g class="gx-ticks" text-anchor="middle"><text x="150" y="402">-20</text><text x="215" y="402">-10</text><text x="280" y="402">0</text><text x="345" y="402">10</text><text x="410" y="402">20</text><text x="475" y="402">30</text><text x="540" y="402">40</text></g><text class="gx-axis" x="150" y="428">seeded minus natural recall, points</text><g data-claim="C33"><text class="gx-name" x="0" y="62">AggreFact-CNN</text><text class="gx-n" x="0" y="84">310 documents</text><line class="gx-ci" x1="408.0" y1="56" x2="472.7" y2="56"/><circle class="gx-dot" cx="440.4" cy="56" r="9"/><line class="gx-ref" x1="469.5" y1="70" x2="469.5" y2="90"/><text class="gx-n" x="469.5" y="108" text-anchor="middle">+29.2</text><text class="gx-val" x="440.4" y="38" text-anchor="middle">+24.7 (19.7 to 29.7)</text></g><g data-claim="C34"><text class="gx-name gx-sum" x="0" y="162">not in SOTA file</text><text class="gx-n" x="0" y="184">290 documents</text><line class="gx-ci--alt" x1="414.5" y1="156" x2="483.2" y2="156"/><circle class="gx-ring" cx="448.9" cy="156" r="8"/><text class="gx-val" x="448.9" y="138" text-anchor="middle">+26.0 (20.7 to 31.3)</text></g><g data-claim="C33"><text class="gx-name" x="0" y="266">AggreFact-XSum</text><text class="gx-n" x="0" y="288">52 documents</text><line class="gx-ci" x1="255.0" y1="260" x2="465.4" y2="260"/><circle class="gx-dot" cx="359.2" cy="260" r="9"/><line class="gx-ref" x1="305.8" y1="274" x2="305.8" y2="294"/><text class="gx-n" x="305.8" y="312" text-anchor="middle">+4.0</text><text class="gx-val" x="359.2" y="242" text-anchor="middle">+12.2 (-3.8 to 28.5)</text></g><g data-claim="C34"><text class="gx-name gx-sum" x="0" y="362">not in SOTA file</text><text class="gx-n" x="0" y="384">37 documents</text><line class="gx-ci--alt" x1="203.9" y1="356" x2="455.7" y2="356"/><circle class="gx-ring" cx="332.7" cy="356" r="8"/><text class="gx-val" x="332.7" y="338" text-anchor="middle">+8.1 (-11.7 to 27.0)</text></g><g class="sv-legend"><circle class="gx-dot" cx="8" cy="460" r="7"/><text class="gx-n" x="24" y="465">All documents with both errors</text><circle class="gx-ring" cx="296" cy="460" r="7"/><text class="gx-n" x="312" y="465">Rows not in the SOTA file</text><line class="gx-ref" x1="8" y1="474" x2="8" y2="492"/><text class="gx-n" x="24" y="488">Dataset gap in the SOTA files, another cohort</text></g></svg>
+          <svg class="doc-svg phone-only" viewBox="0 0 360 456" role="img" aria-labelledby="doc-title doc-desc"><g class="gx-grid"><line x1="10.0" y1="4" x2="10.0" y2="360"/><line x1="236.7" y1="4" x2="236.7" y2="360"/><line x1="350.0" y1="4" x2="350.0" y2="360"/></g><line class="gx-zero" x1="123.3" y1="4" x2="123.3" y2="360"/><g class="gx-ticks" text-anchor="middle"><text x="10.0" y="382" text-anchor="start">-20</text><text x="123.3" y="382">0</text><text x="236.7" y="382">20</text><text x="350.0" y="382">40</text></g><g data-claim="C33"><text class="gx-name" x="0" y="16">AggreFact-CNN, 310</text><text class="gx-n" x="360" y="16" text-anchor="end">+24.7 (19.7 to 29.7)</text><line class="gx-ci" x1="235.0" y1="34" x2="291.4" y2="34"/><circle class="gx-dot" cx="263.2" cy="34" r="7"/></g><g data-claim="C34"><text class="gx-name gx-sum" x="0" y="68">not in SOTA file, 290</text><text class="gx-n" x="360" y="68" text-anchor="end">+26.0 (20.7 to 31.3)</text><line class="gx-ci--alt" x1="240.6" y1="86" x2="300.5" y2="86"/><circle class="gx-ring" cx="270.5" cy="86" r="6"/></g><g data-claim="C33"><text class="gx-name gx-sum" x="0" y="120">SOTA-file gap</text><text class="gx-n" x="360" y="120" text-anchor="end">+29.2</text><line class="gx-ref" x1="288.6" y1="130" x2="288.6" y2="146"/></g><g data-claim="C33"><text class="gx-name" x="0" y="216">AggreFact-XSum, 52</text><text class="gx-n" x="360" y="216" text-anchor="end">+12.2 (-3.8 to 28.5)</text><line class="gx-ci" x1="101.5" y1="234" x2="285.0" y2="234"/><circle class="gx-dot" cx="192.4" cy="234" r="7"/></g><g data-claim="C34"><text class="gx-name gx-sum" x="0" y="268">not in SOTA file, 37</text><text class="gx-n" x="360" y="268" text-anchor="end">+8.1 (-11.7 to 27.0)</text><line class="gx-ci--alt" x1="57.0" y1="286" x2="276.5" y2="286"/><circle class="gx-ring" cx="169.3" cy="286" r="6"/></g><g data-claim="C33"><text class="gx-name gx-sum" x="0" y="320">SOTA-file gap</text><text class="gx-n" x="360" y="320" text-anchor="end">+4.0</text><line class="gx-ref" x1="145.8" y1="330" x2="145.8" y2="346"/></g><g class="sv-legend"><circle class="gx-dot" cx="7" cy="410" r="6"/><text class="gx-n" x="20" y="415">All documents</text><circle class="gx-ring" cx="167" cy="410" r="6"/><text class="gx-n" x="180" y="415">Rows not in SOTA file</text><line class="gx-ref" x1="7" y1="430" x2="7" y2="446"/><text class="gx-n" x="20" y="443">Dataset gap, SOTA files</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="selection" aria-labelledby="selection-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="selection-h">Seeding rejected claims as well. <span class="muted">A test of the seeding pool.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text">
+          <p data-claim="C17" id="selection-limit">The sealed test seeded only supported claims MiniCheck accepted; natural errors were not filtered. Seeding the 163 it had rejected as well (55, 59 and 49 per dataset) gives +31.1 points on AggreFact-CNN (18.0 to 44.3), +7.9 on AggreFact-XSum (1.1 to 14.6) and -4.2 on WiCE (-10.2 to 1.6). By the rule sealed for this test, acceptance does not explain the AggreFact-CNN gap; on WiCE selection is not excluded and a negative gap is not established. This arm tests the seeding pool and is not a bound.</p>
+          <p data-claim="C18">Edits of rejected claims were caught 97.9%, 91.5% and 95.7% of the time (141, 117 and 117 edits): some crossed back above 0.5, so adding them need not raise seeded recall; here it rose on every dataset.</p>
+          <h3>WiCE by original label</h3>
+          <p data-claim="C22">The checker caught 191 of 215 WiCE claims labelled partially supported and 31 of 32 labelled not supported, with accepted-only gaps of -13.0 (-22.3 to -4.4) and -21.0 (-30.7 to -10.7): the partial-support labels do not explain the negative WiCE gap.</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Errors caught by source chart">
+          <svg class="types-svg desk-only" viewBox="0 0 560 590" role="img" aria-labelledby="sel-title sel-desc"><title id="sel-title">Share of errors the checker caught, by where the error came from</title><desc id="sel-desc">AggreFact-CNN: natural errors 50.9%, seeded from accepted claims 80.0%, seeded from rejected claims 97.9%. AggreFact-XSum: 69.2%, 73.2%, 91.5%. WiCE: 89.9%, 75.8%, 95.7%.</desc><g class="gx-grid"><line x1="150" y1="8" x2="150" y2="496"/><line x1="235" y1="8" x2="235" y2="496"/><line x1="320" y1="8" x2="320" y2="496"/><line x1="405" y1="8" x2="405" y2="496"/><line x1="490" y1="8" x2="490" y2="496"/></g><text class="gx-name" x="0" y="72">AggreFact-CNN</text><rect class="mb-true" x="150" y="16" width="173" height="28"/><text class="gx-val" x="331" y="36">50.9%</text><rect class="mb-est" x="150" y="52" width="272" height="28"/><text class="gx-val" x="430" y="72">80.0%</text><rect class="mb-rej" x="151" y="89" width="331" height="26"/><text class="gx-val" x="491" y="108">97.9%</text><text class="gx-name" x="0" y="262">AggreFact-XSum</text><rect class="mb-true" x="150" y="206" width="235" height="28"/><text class="gx-val" x="393" y="226">69.2%</text><rect class="mb-est" x="150" y="242" width="249" height="28"/><text class="gx-val" x="407" y="262">73.2%</text><rect class="mb-rej" x="151" y="279" width="309" height="26"/><text class="gx-val" x="469" y="298">91.5%</text><text class="gx-name" x="0" y="452">WiCE</text><rect class="mb-true" x="150" y="396" width="306" height="28"/><text class="gx-val" x="464" y="416">89.9%</text><rect class="mb-est" x="150" y="432" width="258" height="28"/><text class="gx-val" x="416" y="452">75.8%</text><rect class="mb-rej" x="151" y="469" width="323" height="26"/><text class="gx-val" x="483" y="488">95.7%</text><g class="gx-ticks" text-anchor="middle"><text x="150" y="522">0</text><text x="320" y="522">50</text><text x="490" y="522">100</text></g><g class="sv-legend"><rect class="mb-true" x="0" y="562" width="16" height="14"/><text class="gx-n" x="24" y="574">Natural errors</text><rect class="mb-est" x="140" y="562" width="16" height="14"/><text class="gx-n" x="164" y="574">Seeded, accepted claims</text><rect class="mb-rej" x="347" y="563" width="14" height="12"/><text class="gx-n" x="370" y="574">Seeded, rejected claims</text></g></svg>
+          <svg class="types-svg phone-only" viewBox="0 0 360 436" role="img" aria-labelledby="sel-title sel-desc"><g class="gx-grid"><line x1="0" y1="24" x2="0" y2="350"/><line x1="72" y1="24" x2="72" y2="350"/><line x1="145" y1="24" x2="145" y2="350"/><line x1="218" y1="24" x2="218" y2="350"/><line x1="290" y1="24" x2="290" y2="350"/></g><text class="gx-name" x="0" y="18">AggreFact-CNN</text><rect class="mb-true" x="0" y="28" width="148" height="18"/><text class="gx-val" x="156" y="43">50.9%</text><rect class="mb-est" x="0" y="52" width="232" height="18"/><text class="gx-val" x="240" y="67">80.0%</text><rect class="mb-rej" x="1" y="77" width="283" height="16"/><text class="gx-val" x="292" y="91">97.9%</text><text class="gx-name" x="0" y="130">AggreFact-XSum</text><rect class="mb-true" x="0" y="140" width="201" height="18"/><text class="gx-val" x="209" y="155">69.2%</text><rect class="mb-est" x="0" y="164" width="212" height="18"/><text class="gx-val" x="220" y="179">73.2%</text><rect class="mb-rej" x="1" y="189" width="264" height="16"/><text class="gx-val" x="273" y="203">91.5%</text><text class="gx-name" x="0" y="242">WiCE</text><rect class="mb-true" x="0" y="252" width="261" height="18"/><text class="gx-val" x="269" y="267">89.9%</text><rect class="mb-est" x="0" y="276" width="220" height="18"/><text class="gx-val" x="228" y="291">75.8%</text><rect class="mb-rej" x="1" y="301" width="276" height="16"/><text class="gx-val" x="285" y="315">95.7%</text><g class="gx-ticks" text-anchor="middle"><text x="0" y="372" text-anchor="start">0</text><text x="145" y="372">50</text><text x="282" y="372">100</text></g><g class="sv-legend"><rect class="mb-true" x="0" y="392" width="16" height="14"/><text class="gx-n" x="24" y="404">Natural errors</text><rect class="mb-est" x="150" y="392" width="16" height="14"/><text class="gx-n" x="174" y="404">Seeded, accepted</text><rect class="mb-rej" x="1" y="417" width="14" height="12"/><text class="gx-n" x="24" y="428">Seeded, rejected</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="edits" aria-labelledby="edits-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="edits-h">4 kinds of seeded edit. <span class="muted">Each aims to change one fact.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text" id="audit">
+          <ul class="rows rows--two">
+            <li><span class="rows__name">Negation<small>A verb turned to its negative</small></span></li>
+            <li><span class="rows__name">Date shift<small>A date moved to another day or year</small></span></li>
+            <li><span class="rows__name">Number change<small>A figure replaced by another</small></span></li>
+            <li><span class="rows__name">Entity swap<small>Another name from the same document</small></span></li>
+          </ul>
+          <h3>Audit of 200 edits</h3>
+          <p data-claim="C11">An AI agent (Claude) marked 200 edits blind to the scores, in place of the protocol's human reader: 39 of 50 entity swaps were real errors (78%, Wilson 65% to 87%, which includes the 80% floor). Without them the gap is +15.9 (9.9 to 21.7), exploratory.</p>
+          <p><span data-claim="C20">A score-blind local judge (Qwen2.5) agreed on 192 of 200 edits (Cohen's kappa 0.62, 0.32 to 0.83) and passed 42 of 50 entity swaps (84%): no type is dropped and the gap stays +6.36.</span> <span data-claim="C29">It saw a document cut at 18,000 characters for 1 of 200 edits (0.5%, Wilson 0.09% to 2.8%) and parsed all 200 replies.</span> No person checked either set.</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Edit type chart">
+          <svg class="types-svg desk-only" viewBox="0 0 560 566" role="img" aria-labelledby="types-title types-desc"><title id="types-title">Share of seeded errors the checker caught, by edit type</title><desc id="types-desc" data-claim="C10">Negation 92.1%, date shift 86.5%, number change 82.0%, entity swap 59.3%.</desc><g class="gx-grid"><line x1="150" y1="10" x2="150" y2="520"/><line x1="235" y1="10" x2="235" y2="520"/><line x1="320" y1="10" x2="320" y2="520"/><line x1="405" y1="10" x2="405" y2="520"/><line x1="490" y1="10" x2="490" y2="520"/></g><text class="gx-name" x="0" y="56">Negation</text><rect class="mb-est" x="150" y="30" width="313" height="40"/><text class="gx-val" x="473" y="57">92.1%</text><text class="gx-name" x="0" y="202">Date shift</text><rect class="mb-est" x="150" y="176" width="294" height="40"/><text class="gx-val" x="454" y="203">86.5%</text><text class="gx-name" x="0" y="348">Number change</text><rect class="mb-est" x="150" y="322" width="279" height="40"/><text class="gx-val" x="439" y="349">82.0%</text><text class="gx-name" x="0" y="494">Entity swap</text><rect class="mb-est" x="150" y="468" width="202" height="40"/><text class="gx-val" x="362" y="495">59.3%</text><g class="gx-ticks" text-anchor="middle"><text x="150" y="548">0</text><text x="320" y="548">50</text><text x="490" y="548">100</text></g></svg>
+          <svg class="types-svg phone-only" viewBox="0 0 360 316" role="img" aria-labelledby="types-title types-desc"><g class="gx-grid"><line x1="0" y1="10" x2="0" y2="276"/><line x1="72" y1="10" x2="72" y2="276"/><line x1="145" y1="10" x2="145" y2="276"/><line x1="218" y1="10" x2="218" y2="276"/><line x1="290" y1="10" x2="290" y2="276"/></g><text class="gx-name" x="0" y="30">Negation</text><rect class="mb-est" x="0" y="40" width="267" height="20"/><text class="gx-val" x="277" y="56">92.1%</text><text class="gx-name" x="0" y="94">Date shift</text><rect class="mb-est" x="0" y="104" width="251" height="20"/><text class="gx-val" x="261" y="120">86.5%</text><text class="gx-name" x="0" y="158">Number change</text><rect class="mb-est" x="0" y="168" width="238" height="20"/><text class="gx-val" x="248" y="184">82.0%</text><text class="gx-name" x="0" y="222">Entity swap</text><rect class="mb-est" x="0" y="232" width="172" height="20"/><text class="gx-val" x="182" y="248">59.3%</text><g class="gx-ticks" text-anchor="middle"><text x="0" y="300" text-anchor="start">0</text><text x="145" y="300">50</text><text x="290" y="300">100</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="misses" aria-labelledby="misses-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="misses-h">Errors MiniCheck missed. <span class="muted">Error seeding lands near the total because its errors cancel.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <div class="span-6 stack-text">
+          <p data-claim="C8">The checker accepted 137 of the 577 natural errors. The oracle-assisted error-seeding diagnostic, which needs the gold labels, estimated 147 (ratio 1.07, 0.80 to 1.46). Per dataset it gave 7 against 28 on AggreFact-CNN (0.26, 0.15 to 0.44) and 71 against 25 on WiCE (2.83, 1.57 to 5.38).</p>
+          <p data-claim="C21">An observable counting rule, which needs no labels on the checked claims but draws its seeds from gold-supported claims, gave 198 (ratio 1.45, 1.10 to 1.94), or 137 with unfiltered seeded recall (1.00, 0.79 to 1.29), whose per-dataset ratios of 0.66, 0.88 and 1.82 again cancel.</p>
+          <p data-claim="C9">The checker's own probabilities, a calibration-based control, estimated 78 (ratio 0.57, 0.49 to 0.68).</p>
+        </div>
+        <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Missed errors chart">
+          <svg class="miss-svg desk-only" viewBox="0 0 560 516" role="img" aria-labelledby="miss-title miss-desc"><title id="miss-title">Estimated against true missed errors</title><desc id="miss-desc">Oracle-assisted error seeding: AggreFact-CNN 7 against a true 28, WiCE 71 against 25, all three datasets 147 against 137. Observable counting rule, seeds from gold-supported claims: 198 against 137. Probability control: 78 against 137.</desc><text class="gx-name" x="0" y="46">AggreFact-CNN</text><rect class="mb-est" x="180" y="24" width="11.7" height="18"/><text class="gx-val" x="199.7" y="39">7</text><rect class="mb-true" x="180" y="48" width="46.7" height="18"/><text class="gx-val" x="234.7" y="63">28</text><text class="gx-name" x="0" y="142">WiCE</text><rect class="mb-est" x="180" y="120" width="118.4" height="18"/><text class="gx-val" x="306.4" y="135">71</text><rect class="mb-true" x="180" y="144" width="41.7" height="18"/><text class="gx-val" x="229.7" y="159">25</text><text class="gx-name gx-sum" x="0" y="238">Oracle-assisted</text><text class="gx-n" x="0" y="258">all three</text><rect class="mb-est" x="180" y="216" width="245.0" height="18"/><text class="gx-val" x="433.0" y="231">147</text><rect class="mb-true" x="180" y="240" width="228.4" height="18"/><text class="gx-val" x="416.4" y="255">137</text><text class="gx-name gx-sum" x="0" y="334">Counting rule</text><text class="gx-n" x="0" y="354">all three</text><rect class="mb-est" x="180" y="312" width="330.1" height="18"/><text class="gx-val" x="518.1" y="327">198</text><rect class="mb-true" x="180" y="336" width="228.4" height="18"/><text class="gx-val" x="416.4" y="351">137</text><text class="gx-name gx-sum" x="0" y="430">Probability control</text><rect class="mb-est mb-prob" x="180" y="408" width="130.0" height="18"/><text class="gx-val" x="318.0" y="423">78</text><rect class="mb-true" x="180" y="432" width="228.4" height="18"/><text class="gx-val" x="416.4" y="447">137</text><g class="sv-legend"><rect class="mb-est" x="0" y="494" width="16" height="14"/><text class="gx-n" x="24" y="508">Estimated misses</text><rect class="mb-true" x="192" y="494" width="16" height="14"/><text class="gx-n" x="216" y="508">True misses</text></g></svg>
+          <svg class="miss-svg tablet-only" viewBox="0 0 360 600" role="img" aria-labelledby="miss-title miss-desc"><text class="gx-name" x="0" y="24">AggreFact-CNN</text><rect class="mb-est" x="0" y="36" width="10.9" height="22"/><text class="gx-val" x="18.9" y="53">7</text><rect class="mb-true" x="0" y="64" width="43.7" height="22"/><text class="gx-val" x="51.7" y="81">28</text><text class="gx-name" x="0" y="136">WiCE</text><rect class="mb-est" x="0" y="148" width="110.8" height="22"/><text class="gx-val" x="118.8" y="165">71</text><rect class="mb-true" x="0" y="176" width="39.0" height="22"/><text class="gx-val" x="47.0" y="193">25</text><text class="gx-name gx-sum" x="0" y="248">Oracle-assisted, all three</text><rect class="mb-est" x="0" y="260" width="229.3" height="22"/><text class="gx-val" x="237.3" y="277">147</text><rect class="mb-true" x="0" y="288" width="213.7" height="22"/><text class="gx-val" x="221.7" y="305">137</text><text class="gx-name gx-sum" x="0" y="360">Counting rule, all three</text><rect class="mb-est" x="0" y="372" width="308.9" height="22"/><text class="gx-val" x="316.9" y="389">198</text><rect class="mb-true" x="0" y="400" width="213.7" height="22"/><text class="gx-val" x="221.7" y="417">137</text><text class="gx-name gx-sum" x="0" y="472">Probability control</text><rect class="mb-est mb-prob" x="0" y="484" width="121.7" height="22"/><text class="gx-val" x="129.7" y="501">78</text><rect class="mb-true" x="0" y="512" width="213.7" height="22"/><text class="gx-val" x="221.7" y="529">137</text><g class="sv-legend"><rect class="mb-est" x="0" y="574" width="16" height="14"/><text class="gx-n" x="24" y="588">Estimated misses</text><rect class="mb-true" x="192" y="574" width="16" height="14"/><text class="gx-n" x="216" y="588">True misses</text></g></svg>
+          <svg class="miss-svg phone-only" viewBox="0 0 360 488" role="img" aria-labelledby="miss-title miss-desc"><text class="gx-name" x="0" y="24">AggreFact-CNN</text><rect class="mb-est" x="0" y="34" width="10.9" height="18"/><text class="gx-val" x="18.9" y="49">7</text><rect class="mb-true" x="0" y="58" width="43.7" height="18"/><text class="gx-val" x="51.7" y="73">28</text><text class="gx-name" x="0" y="112">WiCE</text><rect class="mb-est" x="0" y="122" width="110.8" height="18"/><text class="gx-val" x="118.8" y="137">71</text><rect class="mb-true" x="0" y="146" width="39.0" height="18"/><text class="gx-val" x="47.0" y="161">25</text><text class="gx-name gx-sum" x="0" y="200">Oracle-assisted, all three</text><rect class="mb-est" x="0" y="210" width="229.3" height="18"/><text class="gx-val" x="237.3" y="225">147</text><rect class="mb-true" x="0" y="234" width="213.7" height="18"/><text class="gx-val" x="221.7" y="249">137</text><text class="gx-name gx-sum" x="0" y="288">Counting rule, all three</text><rect class="mb-est" x="0" y="298" width="308.9" height="18"/><text class="gx-val" x="316.9" y="313">198</text><rect class="mb-true" x="0" y="322" width="213.7" height="18"/><text class="gx-val" x="221.7" y="337">137</text><text class="gx-name gx-sum" x="0" y="376">Probability control</text><rect class="mb-est mb-prob" x="0" y="386" width="121.7" height="18"/><text class="gx-val" x="129.7" y="401">78</text><rect class="mb-true" x="0" y="410" width="213.7" height="18"/><text class="gx-val" x="221.7" y="425">137</text><g class="sv-legend"><rect class="mb-est" x="0" y="462" width="16" height="14"/><text class="gx-n" x="24" y="476">Estimated misses</text><rect class="mb-true" x="192" y="462" width="16" height="14"/><text class="gx-n" x="216" y="476">True misses</text></g></svg>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section g2" id="bench" aria-labelledby="bench-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="bench-h">MiniCheck scores by document. <span class="muted">See where each scored claim landed.</span></h2>
+        </div>
+        <p id="status" class="t-small bench-status" role="status" aria-live="polite" aria-busy="true">Loading the saved scores</p>
+        <div id="error" class="bench-error" role="alert"></div>
+        <div id="app" class="bench"></div>
+        <noscript><p>The case bench needs JavaScript. Every result above is in the page text.</p></noscript>
+      </div>
+      <div class="group" id="bench-detail"></div>
+    </div>
+  </section>
+
+  <section class="section" id="checks" aria-labelledby="checks-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="checks-h">Checks on the MiniCheck rerun. <span class="muted">And what limits the reading.</span></h2>
+      </div>
+      <div class="grid grid--top fill-down">
+        <ul class="rows span-6">
+          <li><span class="rows__name">Reruns<small><span data-claim="C13">A fresh environment reproduced all 9,955 scores (largest difference 0.0), one pair of runs on one laptop.</span> <span data-claim="C14">MiniCheck's own code matched our scorer within 4.4e-6 on 170 scorings.</span></small></span></li>
+          <li><span class="rows__name">Second implementations<small><span data-claim="C24">Neither imports producer code; one workflow wrote both. One passed 489 of 489 checks on the second amendment and rejected 7 of 7 planted corruptions;</span> <span data-claim="C30">the other passed 1,159 of 1,159 on the third, rejected 7 of 7 and reran byte-identically.</span></small></span></li>
+          <li><span class="rows__name">Sealed average and chance baseline<small><span data-claim="C4">Averaging the three opposite-sign gaps gives +6.36 points (0.58 to 12.07, 10,000 resamples), below the predicted +10 without excluding it.</span> <span data-claim="C6">Weighted by natural errors it is -1.26 (-6.66 to 3.91).</span> <span data-claim="C12">A random checker's expected gap is 0.</span></small></span></li>
+          <li data-claim="C7"><span class="rows__name">Edit seeds as robustness draws<small>Five edit draws on one fixed set of natural errors gave average gaps of 6.36 to 8.03, every interval above 0; not replications.</small></span></li>
+        </ul>
+        <div class="span-5 start-8 disclosures">
+          <details id="limits" open>
+            <summary>Limits</summary>
+            <p data-claim="C25">In the SOTA files only 13 of 384 AggreFact-CNN, 15 of 483 AggreFact-XSum and 1 of 355 WiCE documents hold both kinds of error, so the dataset gaps compare datasets, not documents.</p>
+            <p data-claim="C26">In those few documents every dataset is below the sealed floor: +12.8 on AggreFact-CNN (-13.5 to 40.4) and +22.2 on AggreFact-XSum (-4.4 to 50.0) are descriptive. The full release gives the <a class="case-link" href="#documents">same-documents test</a>.</p>
+          </details>
+          <details id="methods" open>
+            <summary><svg class="lucide sum-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg>Methods</summary>
+            <p>Recall is the share of unsupported claims scored at or below 0.5; AUROC ranks all scores; intervals resample documents. Protocol and amendments were hash-sealed locally before their runs, the post-hoc contrasts after the sealed results. Nothing here tests code.</p>
+          </details>
+          <details id="evidence" open>
+            <summary>Evidence files</summary>
+            <p>Scores in results/, numbers in claims.json, errata in FINDINGS.md.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Compare errors by document</h2><p class="t-lead">Every case exports as JSON that the bundled checker rereads from the score files.</p></div>
+        <a class="btn btn--primary" href="#bench">Compare errors by document<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Seeded errors</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>Seeded errors</a>
+          <p class="footer__lede">A reproduction of MiniCheck and one test of seeded errors.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Paper</h3><ul><li><a href="#paper">Reproduction</a></li><li><a href="#unrun">Not run</a></li><li><a href="https://aclanthology.org/2024.emnlp-main.499/">ACL Anthology</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Study</h3><ul><li><a href="#documents">Same documents</a></li><li><a href="#selection">Selection</a></li><li><a href="#edits">Edits</a></li><li><a href="#misses">Misses</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Notes</h3><ul><li><a href="#bench">Cases</a></li><li><a href="#checks">Checks</a></li><li><a href="#methods">Methods</a></li></ul></div>
+        <div class="span-2 footer__col" id="sources"><h3>Sources</h3><ul><li><a href="/source/">Study code and saved evidence</a></li><li><a href="https://github.com/Liyan06/MiniCheck">MiniCheck code</a></li><li><a href="https://github.com/Liyan06/AggreFact">AggreFact data</a></li><li><a href="https://github.com/ryokamoi/wice">WiCE data</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <p>An independent study of MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents (Tang, Laban and Durrett, EMNLP 2024); not affiliated with or endorsed by its authors. Licences: MiniCheck Apache-2.0, WiCE ODC-BY, fonts OFL 1.1, tasteskill MIT. AggreFact has none, so no claim text is shown.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script type="module" src="/kit/system.js"></script>
+<script type="module" src="/kit/motion/motion.js"></script>
+</body>
+</html>

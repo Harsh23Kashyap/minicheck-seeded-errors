@@ -1,0 +1,42 @@
+{
+ "label": "clean rerun of AMENDMENT-3",
+ "environment": "fresh venv environment/.venv-rerun-5 built by uv sync --frozen --no-cache from environment/uv.lock; PYTHONDONTWRITEBYTECODE=1 and python -B (no bytecode cache), HF_HOME, TORCH_HOME and XDG_CACHE_HOME pointed at an empty directory, Hugging Face offline; output into a new directory",
+ "rerun_interpreter_outside_first_run_env": true,
+ "rerun_venv": "environment/.venv-rerun-5",
+ "first_run_venv": "environment/.venv",
+ "commands": [
+  "bash scripts/rerun_launch_5.sh",
+  "environment/.venv-rerun-5/bin/python -B scripts/analyse_amendment3.py --out results/rerun-5/test-amendment-3"
+ ],
+ "scope": "AMENDMENT-3 has no model call: its methods and controls are the within-document gaps (accepted-only, entity-excluded, rejected-inclusive upper bound), the dataset-level gaps with and without entity swaps, the AggreFact-CNN minus WiCE differences and the judge truncation rate; all are re-run here from the kept score files. The score files themselves were reproduced by the earlier clean reruns (results/rerun.json, results/rerun-amendment-2.json).",
+ "receipt": "results/rerun-5-analyse-receipt.json.gz",
+ "receipt_exit_code": 0,
+ "compared": [
+  "results/test-amendment-3/analysis.json (every field)",
+  "results/test-amendment-3/progress.jsonl (input hashes and stage order)"
+ ],
+ "excluded_fields": [
+  "progress.jsonl seconds (timings)",
+  "receipt stdout, stderr and timings"
+ ],
+ "tolerances": {
+  "counts, verdicts, strings and booleans": "exact",
+  "numbers": 1e-12
+ },
+ "n_exact_fields": 162,
+ "n_numeric_fields": 1046,
+ "max_abs_numeric_diff": 0.0,
+ "first_run_sha256": "1e37c01be4c4e318c99bde8bda9feab989aea3fb40d4d2bc7f197ae5b44fbf34",
+ "rerun_sha256": "1e37c01be4c4e318c99bde8bda9feab989aea3fb40d4d2bc7f197ae5b44fbf34",
+ "byte_identical": true,
+ "matched": true,
+ "differences": [],
+ "n_differences": 0,
+ "comparator": "validate/compare_rerun_amendment3.py",
+ "driver_sha256": {
+  "scripts/rerun_launch_5.sh": "2469f20eb9080c1c66e85843b7c1f19176a4b48792a9c08b2c0bc83354709a72",
+  "validate/compare_rerun_amendment3.py": "531c010820ce381b952333e5f17fcc03a883be6caeaf6191e720d8d1f5573c96",
+  "scripts/analyse_amendment3.py": "ae5ec1e3ece7f169acabf0b780c1602e27810d76daeb42062d9bf3dedb45e219"
+ },
+ "launch_log": "results/logs/rerun-5-launch.log"
+}

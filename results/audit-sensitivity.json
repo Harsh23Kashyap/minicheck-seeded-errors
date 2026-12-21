@@ -1,0 +1,98 @@
+{
+ "auditor": "stage agent (Claude), blind to checker scores; not a human audit",
+ "validity": {
+  "number": {
+   "n": 50,
+   "valid": 50,
+   "share": 1.0,
+   "wilson95": [
+    0.9286523998213857,
+    0.9999999999999999
+   ],
+   "borderline_valid": 2,
+   "borderline_invalid": 0,
+   "share_range_if_borderline_flipped": [
+    0.96,
+    1.0
+   ]
+  },
+  "date": {
+   "n": 50,
+   "valid": 50,
+   "share": 1.0,
+   "wilson95": [
+    0.9286523998213857,
+    0.9999999999999999
+   ],
+   "borderline_valid": 3,
+   "borderline_invalid": 0,
+   "share_range_if_borderline_flipped": [
+    0.94,
+    1.0
+   ]
+  },
+  "entity": {
+   "n": 50,
+   "valid": 39,
+   "share": 0.78,
+   "wilson95": [
+    0.6475845030451719,
+    0.8724608408548042
+   ],
+   "borderline_valid": 5,
+   "borderline_invalid": 4,
+   "share_range_if_borderline_flipped": [
+    0.68,
+    0.86
+   ]
+  },
+  "negation": {
+   "n": 50,
+   "valid": 47,
+   "share": 0.94,
+   "wilson95": [
+    0.8378290820312557,
+    0.9793850298115638
+   ],
+   "borderline_valid": 2,
+   "borderline_invalid": 3,
+   "share_range_if_borderline_flipped": [
+    0.9,
+    1.0
+   ]
+  }
+ },
+ "rule": "drop any type with audit validity below 0.80",
+ "dropped": [
+  "entity"
+ ],
+ "seed": 0,
+ "n_boot": 10000,
+ "gap_macro_without_dropped": 0.1587199910733604,
+ "gap_macro_without_dropped_ci95": [
+  0.09874907168893957,
+  0.217259464909007
+ ],
+ "gap_natural_without_dropped": 0.08559352831347163,
+ "gap_natural_without_dropped_ci95": [
+  0.02958884751662342,
+  0.13987669856340498
+ ],
+ "per_dataset_without_dropped": {
+  "AggreFact-CNN": {
+   "natural_n": 57,
+   "seeded_n": 764,
+   "gap": 0.38258932671994117
+  },
+  "AggreFact-XSum": {
+   "natural_n": 273,
+   "seeded_n": 265,
+   "gap": 0.17184325108853415
+  },
+  "WiCE": {
+   "natural_n": 247,
+   "seeded_n": 78,
+   "gap": -0.07827260458839413
+  }
+ }
+}

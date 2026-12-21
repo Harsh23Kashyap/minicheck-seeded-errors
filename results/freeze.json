@@ -1,0 +1,20 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-09T09:20:25+0530",
+ "files": {
+  "PROTOCOL.md": "5dd6dfed45a9aac16285124d849f4161effb44e3bf1c81a88fc41484991bb1a4",
+  "environment/pyproject.toml": "13b5cc9e479f1453846bd20446103634794716b28ffc4ac6bd51a4f078ec5ce4",
+  "environment/uv.lock": "e8505d268792fa102e3ecc58c72c680b70f81725bcf05d43b846398b3418e3a9",
+  "scripts/receipt.py": "2e373581fed5a00842bd55fd870cec188496dde2afe963a77e46db0429d78c0e",
+  "scripts/run_test.py": "8932cfbc5336d7ea0cbce6f0d899512ea2055dd7237027db01bfe61c09b7d36f",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/data.py": "f73e410f0f4db6a5c084286625675c3a104579cb8629d74bb616b949c1fad0f5",
+  "src/pipeline.py": "d573a88e46a9f1de8bc3e914bac452882964fdf22f43cafb40187e14ce8b9bdc",
+  "src/scorer.py": "cf663900363bcf844cadf6813f04b651a847ef1d7aebfb707ccd85ec11aba675",
+  "src/seed.py": "03f9a3b1eea6879aa1d00502038dae7e8177484df4efd1a733f938c277b515c4",
+  "src/stats.py": "8dfe6209017b802e740f95bf2841a32ef507ee8b72eb4b6b2459615bbf102fa8",
+  "tests/test_runner_guards.py": "f4ad411d491f46e850ac9461a762f5cabc451581a2ca84d66a7c7f6215d3139b",
+  "tests/test_seed.py": "98cbaae736acdfa1fa10996b569c28d0056b22ce4b2f9816b281927ed4d7123b",
+  "tests/test_stats.py": "da2fd7734348f5c50aa6f4844fc2dae442dbe43b9d17b107398130050b6097e7"
+ }
+}

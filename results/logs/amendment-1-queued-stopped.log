@@ -1,0 +1,2 @@
+exit 143
+Queued 13:33 via PRT_HEAVY_GB=2 prt heavy; still waiting for a slot after about 7 minutes; stopped by the stage agent (own process, nothing started or written) and rerun directly, since a bootstrap analysis is a light job under the heavy-queue scope rule.

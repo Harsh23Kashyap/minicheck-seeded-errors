@@ -1,0 +1,44 @@
+{
+ "inputs": [
+  "results/test-amendment-1/summary.json",
+  "results/test-amendment-3/analysis.json",
+  "results/crosscheck-validation.json"
+ ],
+ "per_dataset": {
+  "AggreFact-CNN": {
+   "supported_n": 502,
+   "supported_rejected": 55,
+   "supported_rejection_rate": 0.10956175298804781,
+   "natural_recall": 0.5087719298245614,
+   "seeded_recall": 0.8003487358326068
+  },
+  "AggreFact-XSum": {
+   "supported_n": 285,
+   "supported_rejected": 59,
+   "supported_rejection_rate": 0.20701754385964913,
+   "natural_recall": 0.6923076923076923,
+   "seeded_recall": 0.7319347319347319
+  },
+  "WiCE": {
+   "supported_n": 111,
+   "supported_rejected": 49,
+   "supported_rejection_rate": 0.44144144144144143,
+   "natural_recall": 0.8987854251012146,
+   "seeded_recall": 0.7583333333333333
+  }
+ },
+ "cnn_minus_wice": {
+  "gap_difference": 0.4320288977759267,
+  "natural_recall_part": 0.3900134952766532,
+  "seeded_recall_part": 0.04201540249927349,
+  "parts_sum": 0.4320288977759267
+ },
+ "range_over_datasets": {
+  "natural_recall_min": 0.5087719298245614,
+  "natural_recall_max": 0.8987854251012146,
+  "natural_recall_span": 0.3900134952766532,
+  "seeded_recall_min": 0.7319347319347319,
+  "seeded_recall_max": 0.8003487358326068,
+  "seeded_recall_span": 0.06841400389787489
+ }
+}

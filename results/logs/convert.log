@@ -1,0 +1,12 @@
+{
+ "source": "https://huggingface.co/lytang/MiniCheck-Flan-T5-Large/resolve/96eafd01cee2d16cf81aaa2fb226b14f422a37b3/pytorch_model.bin",
+ "pickle_sha256": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+ "pickle_bytes": 3132786242,
+ "safetensors_sha256": "bd72a771027ea375c6a47002fe1cb1c8b64120217b493f45db3003c03f24883e",
+ "safetensors_bytes": 3395861592,
+ "tensors": 560,
+ "dtypes": [
+  "torch.float32"
+ ],
+ "all_equal": true
+}

@@ -1,0 +1,1295 @@
+{
+ "n_boot": 10000,
+ "threshold": 0.5,
+ "floor": {
+  "documents": 20,
+  "natural_errors": 30,
+  "seeded_edits": 30
+ },
+ "cohort": {
+  "AggreFact-CNN": {
+   "rows": 1792,
+   "documents": 330,
+   "natural_errors": 589,
+   "supported_claims": 1203,
+   "rows_in_sota_file": 307,
+   "supported_accepted": 1082
+  },
+  "AggreFact-XSum": {
+   "rows": 228,
+   "documents": 80,
+   "natural_errors": 133,
+   "supported_claims": 95,
+   "rows_in_sota_file": 37,
+   "supported_accepted": 59
+  }
+ },
+ "seeds": {
+  "0": {
+   "AggreFact-CNN": {
+    "all_groups|accepted": {
+     "overlap_documents": 310,
+     "natural_errors": 550,
+     "natural_caught": 302,
+     "seeded_edits": 2555,
+     "seeded_caught": 2132,
+     "above_floor": true,
+     "natural_recall": 0.5490909090909091,
+     "seeded_recall": 0.8344422700587084,
+     "gap_doc_weighted": 0.2467708505933744,
+     "gap_doc_weighted_ci95": [
+      0.1969941026981796,
+      0.29651539468015303
+     ],
+     "gap_pooled": 0.28535136096779934,
+     "gap_pooled_ci95": [
+      0.23792058939671135,
+      0.3325264335205606
+     ],
+     "reference_sota_dataset_level_gap": 0.29157680600804536,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 827,
+      "negation": 801
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 299,
+     "natural_errors": 528,
+     "natural_caught": 293,
+     "seeded_edits": 1728,
+     "seeded_caught": 1594,
+     "above_floor": true,
+     "natural_recall": 0.5549242424242424,
+     "seeded_recall": 0.9224537037037037,
+     "gap_doc_weighted": 0.3411294052745951,
+     "gap_doc_weighted_ci95": [
+      0.2912534926792009,
+      0.39139401861773004
+     ],
+     "gap_pooled": 0.3675294612794613,
+     "gap_pooled_ci95": [
+      0.3195312431183492,
+      0.41394716854872937
+     ],
+     "reference_sota_dataset_level_gap": 0.29157680600804536,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 0,
+      "negation": 801
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 290,
+     "natural_errors": 488,
+     "natural_caught": 274,
+     "seeded_edits": 1943,
+     "seeded_caught": 1643,
+     "above_floor": true,
+     "natural_recall": 0.5614754098360656,
+     "seeded_recall": 0.8455995882655687,
+     "gap_doc_weighted": 0.25978191596316746,
+     "gap_doc_weighted_ci95": [
+      0.2068915000854363,
+      0.31268128262831485
+     ],
+     "gap_pooled": 0.2841241784295031,
+     "gap_pooled_ci95": [
+      0.23388760290913216,
+      0.33327817089498857
+     ],
+     "reference_sota_dataset_level_gap": 0.29157680600804536,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 561,
+      "date": 149,
+      "entity": 634,
+      "negation": 627
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 13,
+     "natural_errors": 13,
+     "natural_caught": 9,
+     "seeded_edits": 36,
+     "seeded_caught": 29,
+     "above_floor": false,
+     "natural_recall": 0.6923076923076923,
+     "seeded_recall": 0.8055555555555556,
+     "gap_doc_weighted": 0.1282051282051282,
+     "gap_doc_weighted_ci95": [
+      -0.14102564102564102,
+      0.40384615384615385
+     ],
+     "gap_pooled": 0.11324786324786329,
+     "gap_pooled_ci95": [
+      -0.15164835164835166,
+      0.38461538461538464
+     ],
+     "reference_sota_dataset_level_gap": 0.29157680600804536,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 162,
+      "date": 55,
+      "entity": 193,
+      "negation": 174
+     }
+    }
+   },
+   "AggreFact-XSum": {
+    "all_groups|accepted": {
+     "overlap_documents": 52,
+     "natural_errors": 85,
+     "natural_caught": 52,
+     "seeded_edits": 92,
+     "seeded_caught": 63,
+     "above_floor": true,
+     "natural_recall": 0.611764705882353,
+     "seeded_recall": 0.6847826086956522,
+     "gap_doc_weighted": 0.1217948717948718,
+     "gap_doc_weighted_ci95": [
+      -0.03846153846153844,
+      0.28525641025641024
+     ],
+     "gap_pooled": 0.07301790281329923,
+     "gap_pooled_ci95": [
+      -0.09967786012568516,
+      0.24693978641719255
+     ],
+     "reference_sota_dataset_level_gap": 0.03962703962703962,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 28,
+      "negation": 55
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 50,
+     "natural_errors": 83,
+     "natural_caught": 52,
+     "seeded_edits": 64,
+     "seeded_caught": 53,
+     "above_floor": true,
+     "natural_recall": 0.6265060240963856,
+     "seeded_recall": 0.828125,
+     "gap_doc_weighted": 0.23000000000000004,
+     "gap_doc_weighted_ci95": [
+      0.06666666666666668,
+      0.39
+     ],
+     "gap_pooled": 0.20161897590361444,
+     "gap_pooled_ci95": [
+      0.025466150238763183,
+      0.37647298393041423
+     ],
+     "reference_sota_dataset_level_gap": 0.03962703962703962,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 0,
+      "negation": 55
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 37,
+     "natural_errors": 70,
+     "natural_caught": 45,
+     "seeded_edits": 68,
+     "seeded_caught": 48,
+     "above_floor": true,
+     "natural_recall": 0.6428571428571429,
+     "seeded_recall": 0.7058823529411765,
+     "gap_doc_weighted": 0.0810810810810811,
+     "gap_doc_weighted_ci95": [
+      -0.11711711711711711,
+      0.27027027027027023
+     ],
+     "gap_pooled": 0.06302521008403361,
+     "gap_pooled_ci95": [
+      -0.1439735204287443,
+      0.2587030929615849
+     ],
+     "reference_sota_dataset_level_gap": 0.03962703962703962,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 6,
+      "date": 1,
+      "entity": 20,
+      "negation": 41
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 15,
+     "natural_errors": 15,
+     "natural_caught": 7,
+     "seeded_edits": 22,
+     "seeded_caught": 14,
+     "above_floor": false,
+     "natural_recall": 0.4666666666666667,
+     "seeded_recall": 0.6363636363636364,
+     "gap_doc_weighted": 0.2222222222222222,
+     "gap_doc_weighted_ci95": [
+      -0.03333333333333333,
+      0.5
+     ],
+     "gap_pooled": 0.16969696969696968,
+     "gap_pooled_ci95": [
+      -0.09999999999999998,
+      0.470191885964912
+     ],
+     "reference_sota_dataset_level_gap": 0.03962703962703962,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 2,
+      "date": 0,
+      "entity": 8,
+      "negation": 14
+     }
+    }
+   }
+  },
+  "1": {
+   "AggreFact-CNN": {
+    "all_groups|accepted": {
+     "overlap_documents": 310,
+     "natural_errors": 550,
+     "natural_caught": 302,
+     "seeded_edits": 2555,
+     "seeded_caught": 2129,
+     "above_floor": true,
+     "natural_recall": 0.5490909090909091,
+     "seeded_recall": 0.8332681017612524,
+     "gap_doc_weighted": 0.24733660904986884,
+     "gap_doc_weighted_ci95": [
+      0.19820643006758146,
+      0.29728754764019366
+     ],
+     "gap_pooled": 0.28417719267034336,
+     "gap_pooled_ci95": [
+      0.23813648240869026,
+      0.33103951013193467
+     ],
+     "reference_sota_dataset_level_gap": 0.2854739289374264,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 827,
+      "negation": 801
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 299,
+     "natural_errors": 528,
+     "natural_caught": 293,
+     "seeded_edits": 1728,
+     "seeded_caught": 1596,
+     "above_floor": true,
+     "natural_recall": 0.5549242424242424,
+     "seeded_recall": 0.9236111111111112,
+     "gap_doc_weighted": 0.34346176862899275,
+     "gap_doc_weighted_ci95": [
+      0.2930622003646669,
+      0.39362283433771733
+     ],
+     "gap_pooled": 0.36868686868686873,
+     "gap_pooled_ci95": [
+      0.3213282479418801,
+      0.4157558699156151
+     ],
+     "reference_sota_dataset_level_gap": 0.2854739289374264,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 0,
+      "negation": 801
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 290,
+     "natural_errors": 488,
+     "natural_caught": 274,
+     "seeded_edits": 1943,
+     "seeded_caught": 1645,
+     "above_floor": true,
+     "natural_recall": 0.5614754098360656,
+     "seeded_recall": 0.8466289243437982,
+     "gap_doc_weighted": 0.25709978039793396,
+     "gap_doc_weighted_ci95": [
+      0.2045282904099696,
+      0.30895795278354077
+     ],
+     "gap_pooled": 0.28515351450773263,
+     "gap_pooled_ci95": [
+      0.23674256696440793,
+      0.3333924012050798
+     ],
+     "reference_sota_dataset_level_gap": 0.2854739289374264,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 561,
+      "date": 149,
+      "entity": 634,
+      "negation": 627
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 13,
+     "natural_errors": 13,
+     "natural_caught": 9,
+     "seeded_edits": 36,
+     "seeded_caught": 30,
+     "above_floor": false,
+     "natural_recall": 0.6923076923076923,
+     "seeded_recall": 0.8333333333333334,
+     "gap_doc_weighted": 0.1346153846153846,
+     "gap_doc_weighted_ci95": [
+      -0.17307692307692307,
+      0.46153846153846156
+     ],
+     "gap_pooled": 0.14102564102564108,
+     "gap_pooled_ci95": [
+      -0.17307692307692313,
+      0.4634615384615385
+     ],
+     "reference_sota_dataset_level_gap": 0.2854739289374264,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 162,
+      "date": 55,
+      "entity": 193,
+      "negation": 174
+     }
+    }
+   },
+   "AggreFact-XSum": {
+    "all_groups|accepted": {
+     "overlap_documents": 52,
+     "natural_errors": 85,
+     "natural_caught": 52,
+     "seeded_edits": 92,
+     "seeded_caught": 64,
+     "above_floor": true,
+     "natural_recall": 0.611764705882353,
+     "seeded_recall": 0.6956521739130435,
+     "gap_doc_weighted": 0.14423076923076922,
+     "gap_doc_weighted_ci95": [
+      -0.016025641025641017,
+      0.30448717948717946
+     ],
+     "gap_pooled": 0.08388746803069047,
+     "gap_pooled_ci95": [
+      -0.08101850548831976,
+      0.25551572712418297
+     ],
+     "reference_sota_dataset_level_gap": 0.044289044289044344,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 28,
+      "negation": 55
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 50,
+     "natural_errors": 83,
+     "natural_caught": 52,
+     "seeded_edits": 64,
+     "seeded_caught": 53,
+     "above_floor": true,
+     "natural_recall": 0.6265060240963856,
+     "seeded_recall": 0.828125,
+     "gap_doc_weighted": 0.23000000000000004,
+     "gap_doc_weighted_ci95": [
+      0.06666666666666668,
+      0.39
+     ],
+     "gap_pooled": 0.20161897590361444,
+     "gap_pooled_ci95": [
+      0.024255070771924687,
+      0.3754543408442836
+     ],
+     "reference_sota_dataset_level_gap": 0.044289044289044344,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 0,
+      "negation": 55
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 37,
+     "natural_errors": 70,
+     "natural_caught": 45,
+     "seeded_edits": 68,
+     "seeded_caught": 48,
+     "above_floor": true,
+     "natural_recall": 0.6428571428571429,
+     "seeded_recall": 0.7058823529411765,
+     "gap_doc_weighted": 0.0855855855855856,
+     "gap_doc_weighted_ci95": [
+      -0.1036036036036036,
+      0.2702702702702703
+     ],
+     "gap_pooled": 0.06302521008403361,
+     "gap_pooled_ci95": [
+      -0.1337504327891557,
+      0.257577954357159
+     ],
+     "reference_sota_dataset_level_gap": 0.044289044289044344,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 6,
+      "date": 1,
+      "entity": 20,
+      "negation": 41
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 15,
+     "natural_errors": 15,
+     "natural_caught": 7,
+     "seeded_edits": 22,
+     "seeded_caught": 15,
+     "above_floor": false,
+     "natural_recall": 0.4666666666666667,
+     "seeded_recall": 0.6818181818181818,
+     "gap_doc_weighted": 0.28888888888888886,
+     "gap_doc_weighted_ci95": [
+      0.011111111111111101,
+      0.5666666666666667
+     ],
+     "gap_pooled": 0.2151515151515151,
+     "gap_pooled_ci95": [
+      -0.07999999999999996,
+      0.5333333333333333
+     ],
+     "reference_sota_dataset_level_gap": 0.044289044289044344,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 2,
+      "date": 0,
+      "entity": 8,
+      "negation": 14
+     }
+    }
+   }
+  },
+  "2": {
+   "AggreFact-CNN": {
+    "all_groups|accepted": {
+     "overlap_documents": 310,
+     "natural_errors": 550,
+     "natural_caught": 302,
+     "seeded_edits": 2555,
+     "seeded_caught": 2159,
+     "above_floor": true,
+     "natural_recall": 0.5490909090909091,
+     "seeded_recall": 0.8450097847358121,
+     "gap_doc_weighted": 0.26113968459026254,
+     "gap_doc_weighted_ci95": [
+      0.2116177910683694,
+      0.3119098727348249
+     ],
+     "gap_pooled": 0.29591887564490305,
+     "gap_pooled_ci95": [
+      0.25039408719418266,
+      0.3422574418524517
+     ],
+     "reference_sota_dataset_level_gap": 0.30988543721990236,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 827,
+      "negation": 801
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 299,
+     "natural_errors": 528,
+     "natural_caught": 293,
+     "seeded_edits": 1728,
+     "seeded_caught": 1601,
+     "above_floor": true,
+     "natural_recall": 0.5549242424242424,
+     "seeded_recall": 0.9265046296296297,
+     "gap_doc_weighted": 0.3459093104307544,
+     "gap_doc_weighted_ci95": [
+      0.2951755587107496,
+      0.3966678237685763
+     ],
+     "gap_pooled": 0.3715803872053872,
+     "gap_pooled_ci95": [
+      0.32374938924431834,
+      0.4181901684680315
+     ],
+     "reference_sota_dataset_level_gap": 0.30988543721990236,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 0,
+      "negation": 801
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 290,
+     "natural_errors": 488,
+     "natural_caught": 274,
+     "seeded_edits": 1943,
+     "seeded_caught": 1660,
+     "above_floor": true,
+     "natural_recall": 0.5614754098360656,
+     "seeded_recall": 0.8543489449305198,
+     "gap_doc_weighted": 0.26408089192996664,
+     "gap_doc_weighted_ci95": [
+      0.21118266568110786,
+      0.317049337529151
+     ],
+     "gap_pooled": 0.29287353509445424,
+     "gap_pooled_ci95": [
+      0.24354115720334682,
+      0.3413909286114512
+     ],
+     "reference_sota_dataset_level_gap": 0.30988543721990236,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 561,
+      "date": 149,
+      "entity": 634,
+      "negation": 627
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 13,
+     "natural_errors": 13,
+     "natural_caught": 9,
+     "seeded_edits": 36,
+     "seeded_caught": 30,
+     "above_floor": false,
+     "natural_recall": 0.6923076923076923,
+     "seeded_recall": 0.8333333333333334,
+     "gap_doc_weighted": 0.15384615384615385,
+     "gap_doc_weighted_ci95": [
+      -0.12820512820512822,
+      0.4487179487179487
+     ],
+     "gap_pooled": 0.14102564102564108,
+     "gap_pooled_ci95": [
+      -0.14027149321266963,
+      0.4337972334682856
+     ],
+     "reference_sota_dataset_level_gap": 0.30988543721990236,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 162,
+      "date": 55,
+      "entity": 193,
+      "negation": 174
+     }
+    }
+   },
+   "AggreFact-XSum": {
+    "all_groups|accepted": {
+     "overlap_documents": 52,
+     "natural_errors": 85,
+     "natural_caught": 52,
+     "seeded_edits": 92,
+     "seeded_caught": 62,
+     "above_floor": true,
+     "natural_recall": 0.611764705882353,
+     "seeded_recall": 0.6739130434782609,
+     "gap_doc_weighted": 0.1121794871794872,
+     "gap_doc_weighted_ci95": [
+      -0.038461538461538464,
+      0.266025641025641
+     ],
+     "gap_pooled": 0.06214833759590788,
+     "gap_pooled_ci95": [
+      -0.09593683932346718,
+      0.22158243965084365
+     ],
+     "reference_sota_dataset_level_gap": 0.034965034965035,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 28,
+      "negation": 55
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 50,
+     "natural_errors": 83,
+     "natural_caught": 52,
+     "seeded_edits": 64,
+     "seeded_caught": 53,
+     "above_floor": true,
+     "natural_recall": 0.6265060240963856,
+     "seeded_recall": 0.828125,
+     "gap_doc_weighted": 0.23000000000000004,
+     "gap_doc_weighted_ci95": [
+      0.06333333333333334,
+      0.39333333333333337
+     ],
+     "gap_pooled": 0.20161897590361444,
+     "gap_pooled_ci95": [
+      0.02200842575077586,
+      0.37891778491012124
+     ],
+     "reference_sota_dataset_level_gap": 0.034965034965035,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 0,
+      "negation": 55
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 37,
+     "natural_errors": 70,
+     "natural_caught": 45,
+     "seeded_edits": 68,
+     "seeded_caught": 46,
+     "above_floor": true,
+     "natural_recall": 0.6428571428571429,
+     "seeded_recall": 0.6764705882352942,
+     "gap_doc_weighted": 0.054054054054054064,
+     "gap_doc_weighted_ci95": [
+      -0.13063063063063063,
+      0.24774774774774774
+     ],
+     "gap_pooled": 0.03361344537815125,
+     "gap_pooled_ci95": [
+      -0.15978318471924605,
+      0.22285867931656303
+     ],
+     "reference_sota_dataset_level_gap": 0.034965034965035,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 6,
+      "date": 1,
+      "entity": 20,
+      "negation": 41
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 15,
+     "natural_errors": 15,
+     "natural_caught": 7,
+     "seeded_edits": 22,
+     "seeded_caught": 15,
+     "above_floor": false,
+     "natural_recall": 0.4666666666666667,
+     "seeded_recall": 0.6818181818181818,
+     "gap_doc_weighted": 0.25555555555555554,
+     "gap_doc_weighted_ci95": [
+      -0.011111111111111117,
+      0.5333333333333333
+     ],
+     "gap_pooled": 0.2151515151515151,
+     "gap_pooled_ci95": [
+      -0.06666666666666665,
+      0.5087719298245614
+     ],
+     "reference_sota_dataset_level_gap": 0.034965034965035,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 2,
+      "date": 0,
+      "entity": 8,
+      "negation": 14
+     }
+    }
+   }
+  },
+  "3": {
+   "AggreFact-CNN": {
+    "all_groups|accepted": {
+     "overlap_documents": 310,
+     "natural_errors": 550,
+     "natural_caught": 302,
+     "seeded_edits": 2555,
+     "seeded_caught": 2138,
+     "above_floor": true,
+     "natural_recall": 0.5490909090909091,
+     "seeded_recall": 0.8367906066536204,
+     "gap_doc_weighted": 0.2546386288022529,
+     "gap_doc_weighted_ci95": [
+      0.20439656999576777,
+      0.3049811628289242
+     ],
+     "gap_pooled": 0.2876996975627113,
+     "gap_pooled_ci95": [
+      0.2406779207537455,
+      0.3339409258348535
+     ],
+     "reference_sota_dataset_level_gap": 0.29332048517107934,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 827,
+      "negation": 801
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 299,
+     "natural_errors": 528,
+     "natural_caught": 293,
+     "seeded_edits": 1728,
+     "seeded_caught": 1598,
+     "above_floor": true,
+     "natural_recall": 0.5549242424242424,
+     "seeded_recall": 0.9247685185185185,
+     "gap_doc_weighted": 0.3447776257558866,
+     "gap_doc_weighted_ci95": [
+      0.29412055080742366,
+      0.39529903752416296
+     ],
+     "gap_pooled": 0.36984427609427606,
+     "gap_pooled_ci95": [
+      0.32175305338216736,
+      0.4168412098056986
+     ],
+     "reference_sota_dataset_level_gap": 0.29332048517107934,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 0,
+      "negation": 801
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 290,
+     "natural_errors": 488,
+     "natural_caught": 274,
+     "seeded_edits": 1943,
+     "seeded_caught": 1655,
+     "above_floor": true,
+     "natural_recall": 0.5614754098360656,
+     "seeded_recall": 0.851775604734946,
+     "gap_doc_weighted": 0.2631609295149429,
+     "gap_doc_weighted_ci95": [
+      0.21174772368497669,
+      0.3160297107022923
+     ],
+     "gap_pooled": 0.29030019489888037,
+     "gap_pooled_ci95": [
+      0.2414013407336028,
+      0.3384902203824938
+     ],
+     "reference_sota_dataset_level_gap": 0.29332048517107934,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 561,
+      "date": 149,
+      "entity": 634,
+      "negation": 627
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 13,
+     "natural_errors": 13,
+     "natural_caught": 9,
+     "seeded_edits": 36,
+     "seeded_caught": 28,
+     "above_floor": false,
+     "natural_recall": 0.6923076923076923,
+     "seeded_recall": 0.7777777777777778,
+     "gap_doc_weighted": 0.05128205128205128,
+     "gap_doc_weighted_ci95": [
+      -0.3076923076923077,
+      0.40384615384615385
+     ],
+     "gap_pooled": 0.0854700854700855,
+     "gap_pooled_ci95": [
+      -0.2564102564102565,
+      0.4089217670874015
+     ],
+     "reference_sota_dataset_level_gap": 0.29332048517107934,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 162,
+      "date": 55,
+      "entity": 193,
+      "negation": 174
+     }
+    }
+   },
+   "AggreFact-XSum": {
+    "all_groups|accepted": {
+     "overlap_documents": 52,
+     "natural_errors": 85,
+     "natural_caught": 52,
+     "seeded_edits": 92,
+     "seeded_caught": 65,
+     "above_floor": true,
+     "natural_recall": 0.611764705882353,
+     "seeded_recall": 0.7065217391304348,
+     "gap_doc_weighted": 0.15064102564102566,
+     "gap_doc_weighted_ci95": [
+      -0.006410256410256405,
+      0.3108974358974359
+     ],
+     "gap_pooled": 0.09475703324808182,
+     "gap_pooled_ci95": [
+      -0.07109019594862977,
+      0.26496767482996586
+     ],
+     "reference_sota_dataset_level_gap": 0.06293706293706292,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 28,
+      "negation": 55
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 50,
+     "natural_errors": 83,
+     "natural_caught": 52,
+     "seeded_edits": 64,
+     "seeded_caught": 53,
+     "above_floor": true,
+     "natural_recall": 0.6265060240963856,
+     "seeded_recall": 0.828125,
+     "gap_doc_weighted": 0.23000000000000004,
+     "gap_doc_weighted_ci95": [
+      0.06666666666666668,
+      0.39
+     ],
+     "gap_pooled": 0.20161897590361444,
+     "gap_pooled_ci95": [
+      0.022790639904610523,
+      0.37411372061607095
+     ],
+     "reference_sota_dataset_level_gap": 0.06293706293706292,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 0,
+      "negation": 55
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 37,
+     "natural_errors": 70,
+     "natural_caught": 45,
+     "seeded_edits": 68,
+     "seeded_caught": 48,
+     "above_floor": true,
+     "natural_recall": 0.6428571428571429,
+     "seeded_recall": 0.7058823529411765,
+     "gap_doc_weighted": 0.0810810810810811,
+     "gap_doc_weighted_ci95": [
+      -0.1036036036036036,
+      0.26576576576576577
+     ],
+     "gap_pooled": 0.06302521008403361,
+     "gap_pooled_ci95": [
+      -0.13352964462610678,
+      0.2560387800605192
+     ],
+     "reference_sota_dataset_level_gap": 0.06293706293706292,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 6,
+      "date": 1,
+      "entity": 20,
+      "negation": 41
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 15,
+     "natural_errors": 15,
+     "natural_caught": 7,
+     "seeded_edits": 22,
+     "seeded_caught": 16,
+     "above_floor": false,
+     "natural_recall": 0.4666666666666667,
+     "seeded_recall": 0.7272727272727273,
+     "gap_doc_weighted": 0.3222222222222222,
+     "gap_doc_weighted_ci95": [
+      0.022222222222222216,
+      0.6
+     ],
+     "gap_pooled": 0.2606060606060606,
+     "gap_pooled_ci95": [
+      -0.05798007246376803,
+      0.6
+     ],
+     "reference_sota_dataset_level_gap": 0.06293706293706292,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 2,
+      "date": 0,
+      "entity": 8,
+      "negation": 14
+     }
+    }
+   }
+  },
+  "4": {
+   "AggreFact-CNN": {
+    "all_groups|accepted": {
+     "overlap_documents": 310,
+     "natural_errors": 550,
+     "natural_caught": 302,
+     "seeded_edits": 2555,
+     "seeded_caught": 2150,
+     "above_floor": true,
+     "natural_recall": 0.5490909090909091,
+     "seeded_recall": 0.8414872798434442,
+     "gap_doc_weighted": 0.2483249120723759,
+     "gap_doc_weighted_ci95": [
+      0.20002542381032726,
+      0.29653873912106654
+     ],
+     "gap_pooled": 0.2923963707525351,
+     "gap_pooled_ci95": [
+      0.2471523092501433,
+      0.3366386890937319
+     ],
+     "reference_sota_dataset_level_gap": 0.2968078434971474,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 827,
+      "negation": 801
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 299,
+     "natural_errors": 528,
+     "natural_caught": 293,
+     "seeded_edits": 1728,
+     "seeded_caught": 1602,
+     "above_floor": true,
+     "natural_recall": 0.5549242424242424,
+     "seeded_recall": 0.9270833333333334,
+     "gap_doc_weighted": 0.3459696704261922,
+     "gap_doc_weighted_ci95": [
+      0.29620715439799894,
+      0.3969609709085043
+     ],
+     "gap_pooled": 0.37215909090909094,
+     "gap_pooled_ci95": [
+      0.3251320534848437,
+      0.41898239787044966
+     ],
+     "reference_sota_dataset_level_gap": 0.2968078434971474,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 723,
+      "date": 204,
+      "entity": 0,
+      "negation": 801
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 290,
+     "natural_errors": 488,
+     "natural_caught": 274,
+     "seeded_edits": 1943,
+     "seeded_caught": 1655,
+     "above_floor": true,
+     "natural_recall": 0.5614754098360656,
+     "seeded_recall": 0.851775604734946,
+     "gap_doc_weighted": 0.24920722662945588,
+     "gap_doc_weighted_ci95": [
+      0.19837076867819087,
+      0.29968358910945475
+     ],
+     "gap_pooled": 0.29030019489888037,
+     "gap_pooled_ci95": [
+      0.24407291821529148,
+      0.33691440834760733
+     ],
+     "reference_sota_dataset_level_gap": 0.2968078434971474,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 561,
+      "date": 149,
+      "entity": 634,
+      "negation": 627
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 13,
+     "natural_errors": 13,
+     "natural_caught": 9,
+     "seeded_edits": 36,
+     "seeded_caught": 30,
+     "above_floor": false,
+     "natural_recall": 0.6923076923076923,
+     "seeded_recall": 0.8333333333333334,
+     "gap_doc_weighted": 0.1346153846153846,
+     "gap_doc_weighted_ci95": [
+      -0.16666666666666669,
+      0.46153846153846156
+     ],
+     "gap_pooled": 0.14102564102564108,
+     "gap_pooled_ci95": [
+      -0.16970313073254242,
+      0.46153846153846156
+     ],
+     "reference_sota_dataset_level_gap": 0.2968078434971474,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 162,
+      "date": 55,
+      "entity": 193,
+      "negation": 174
+     }
+    }
+   },
+   "AggreFact-XSum": {
+    "all_groups|accepted": {
+     "overlap_documents": 52,
+     "natural_errors": 85,
+     "natural_caught": 52,
+     "seeded_edits": 92,
+     "seeded_caught": 67,
+     "above_floor": true,
+     "natural_recall": 0.611764705882353,
+     "seeded_recall": 0.7282608695652174,
+     "gap_doc_weighted": 0.15705128205128208,
+     "gap_doc_weighted_ci95": [
+      0.006410256410256405,
+      0.3076923076923077
+     ],
+     "gap_pooled": 0.11649616368286442,
+     "gap_pooled_ci95": [
+      -0.04710742368177612,
+      0.28023046622756037
+     ],
+     "reference_sota_dataset_level_gap": 0.046620046620046596,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 28,
+      "negation": 55
+     }
+    },
+    "all_groups|accepted_entity_excluded": {
+     "overlap_documents": 50,
+     "natural_errors": 83,
+     "natural_caught": 52,
+     "seeded_edits": 64,
+     "seeded_caught": 53,
+     "above_floor": true,
+     "natural_recall": 0.6265060240963856,
+     "seeded_recall": 0.828125,
+     "gap_doc_weighted": 0.23000000000000004,
+     "gap_doc_weighted_ci95": [
+      0.07,
+      0.39
+     ],
+     "gap_pooled": 0.20161897590361444,
+     "gap_pooled_ci95": [
+      0.026891821629557087,
+      0.37446010912769373
+     ],
+     "reference_sota_dataset_level_gap": 0.046620046620046596,
+     "verdict": "holds the dataset sign",
+     "edit_types": {
+      "number": 8,
+      "date": 1,
+      "entity": 0,
+      "negation": 55
+     }
+    },
+    "not_in_sota_file|accepted": {
+     "overlap_documents": 37,
+     "natural_errors": 70,
+     "natural_caught": 45,
+     "seeded_edits": 68,
+     "seeded_caught": 52,
+     "above_floor": true,
+     "natural_recall": 0.6428571428571429,
+     "seeded_recall": 0.7647058823529411,
+     "gap_doc_weighted": 0.13063063063063066,
+     "gap_doc_weighted_ci95": [
+      -0.04504504504504505,
+      0.3063063063063063
+     ],
+     "gap_pooled": 0.12184873949579822,
+     "gap_pooled_ci95": [
+      -0.06146006066203473,
+      0.3002491818606826
+     ],
+     "reference_sota_dataset_level_gap": 0.046620046620046596,
+     "verdict": "interval includes 0",
+     "edit_types": {
+      "number": 6,
+      "date": 1,
+      "entity": 20,
+      "negation": 41
+     }
+    },
+    "in_sota_file|accepted": {
+     "overlap_documents": 15,
+     "natural_errors": 15,
+     "natural_caught": 7,
+     "seeded_edits": 22,
+     "seeded_caught": 14,
+     "above_floor": false,
+     "natural_recall": 0.4666666666666667,
+     "seeded_recall": 0.6363636363636364,
+     "gap_doc_weighted": 0.2222222222222222,
+     "gap_doc_weighted_ci95": [
+      -0.033611111111110856,
+      0.4888888888888889
+     ],
+     "gap_pooled": 0.16969696969696968,
+     "gap_pooled_ci95": [
+      -0.10666666666666658,
+      0.46060606060606063
+     ],
+     "reference_sota_dataset_level_gap": 0.046620046620046596,
+     "verdict": "below floor, descriptive only",
+     "edit_types": {
+      "number": 2,
+      "date": 0,
+      "entity": 8,
+      "negation": 14
+     }
+    }
+   }
+  }
+ },
+ "seed_stability": {
+  "AggreFact-CNN|all_groups|accepted": {
+   "verdicts": [
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.2467708505933744,
+   "gap_max": 0.26113968459026254
+  },
+  "AggreFact-CNN|all_groups|accepted_entity_excluded": {
+   "verdicts": [
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.3411294052745951,
+   "gap_max": 0.3459696704261922
+  },
+  "AggreFact-CNN|not_in_sota_file|accepted": {
+   "verdicts": [
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.24920722662945588,
+   "gap_max": 0.26408089192996664
+  },
+  "AggreFact-CNN|in_sota_file|accepted": {
+   "verdicts": [
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.05128205128205128,
+   "gap_max": 0.15384615384615385
+  },
+  "AggreFact-XSum|all_groups|accepted": {
+   "verdicts": [
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": false,
+   "gap_min": 0.1121794871794872,
+   "gap_max": 0.15705128205128208
+  },
+  "AggreFact-XSum|all_groups|accepted_entity_excluded": {
+   "verdicts": [
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.23000000000000004,
+   "gap_max": 0.23000000000000004
+  },
+  "AggreFact-XSum|not_in_sota_file|accepted": {
+   "verdicts": [
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.054054054054054064,
+   "gap_max": 0.13063063063063066
+  },
+  "AggreFact-XSum|in_sota_file|accepted": {
+   "verdicts": [
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only",
+    "below floor, descriptive only"
+   ],
+   "same_verdict_all_seeds": true,
+   "gap_min": 0.2222222222222222,
+   "gap_max": 0.3222222222222222
+  }
+ },
+ "inputs": {
+  "cohort.jsonl": "be4c9e64fe2141d315f664ae69bab9502222518ccd21748203ce5b54a222402c",
+  "base-scores.jsonl": "71536c036026a92566dbf96a2160e1ba66a85296a346b620c34f2e8476d97f4f",
+  "sota-rescore-check.json": "00f40b5a6e8e6d94711222782b069401cba5212ce3949902491546336e0f59cb",
+  "seeded-scores-s0.jsonl": "d01db0b1a9039179365eafe432549096dcbc295945b6fd3bd649b7c15769222e",
+  "seeded-scores-s1.jsonl": "9fce5777311ad2ef28c31dda4dbfd915a5441f5b3a947286422ce7aed98afba5",
+  "seeded-scores-s2.jsonl": "1dc44c73a1bf0e1e35278e89235d3ef1cc2da3c107589ead2d3cdc3df18c1c70",
+  "seeded-scores-s3.jsonl": "787ac71f963891078c0c90a946980edb4191e415850792a50565f36d63addd7a",
+  "seeded-scores-s4.jsonl": "cb251ffd4b01fe8e7b72fed43b8c427edae147f1b1157adaf01e9794966be16e",
+  "results/test-amendment-2/analysis.json": "0a06e210b300e7c76ce78321170e6724fcce54af95d031717eb6b8da921e82b0"
+ },
+ "sota_rescore_check": {
+  "n_compared": 344,
+  "max_abs_diff": 2.9206275939941406e-06,
+  "n_above_tolerance": 0,
+  "tolerance": 0.0001,
+  "decision_flips": 0
+ }
+}

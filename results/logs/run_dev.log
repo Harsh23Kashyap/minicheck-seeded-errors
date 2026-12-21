@@ -1,0 +1,2 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"avg_bacc": 0.6808710544571678, "gap": 0.13076845018147787, "ci": [0.07312194075702784, 0.18879584768592697], "timing": {"base_claims": 1585, "base_seconds": 1124.4, "seeded_claims": 1600, "seeded_seconds": 892.1, "device": "mps", "chunks_base": 2676, "chunks_seeded": 2281}}

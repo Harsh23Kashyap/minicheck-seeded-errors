@@ -1,0 +1,301 @@
+launch 2026-12-12T08:05:55+0530 pid 7574
+Using CPython 3.12.13
+Creating virtual environment at: ./environment/.venv-rerun-8
+Downloading tokenizers (2.8MiB)
+Downloading pygments (1.2MiB)
+Downloading hf-xet (3.5MiB)
+Downloading sentencepiece (1.1MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading scipy (19.9MiB)
+Downloading blis (1.3MiB)
+Downloading numpy (4.8MiB)
+Downloading torch (70.2MiB)
+Downloading sympy (6.0MiB)
+Downloading transformers (11.1MiB)
+Downloading networkx (2.0MiB)
+Downloading spacy (5.6MiB)
+Downloading nltk (1.4MiB)
+Downloading pandas (10.2MiB)
+Downloading en-core-web-sm (12.2MiB)
+ Downloaded en-core-web-sm
+ Downloaded sentencepiece
+ Downloaded blis
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded tokenizers
+ Downloaded nltk
+ Downloaded hf-xet
+ Downloaded networkx
+ Downloaded numpy
+ Downloaded spacy
+ Downloaded sympy
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded scipy
+ Downloaded torch
+Prepared 68 packages in 29.71s
+Installed 68 packages in 7.62s
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + blis==1.3.4
+ + catalogue==2.0.10
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpathlib==0.26.0
+ + cloudpickle==3.1.3
+ + confection==0.1.5
+ + cymem==2.0.16
+ + en-core-web-sm==3.8.0 (from https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl)
+ + filelock==4.3.3
+ + fsspec==2026.9.0
+ + hf-xet==1.8.2
+ + huggingface-hub==0.36.2
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + langcodes==3.5.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + murmurhash==1.0.16
+ + networkx==3.7
+ + nltk==3.9.2
+ + numpy==2.2.6
+ + packaging==26.4
+ + pandas==2.3.3
+ + pluggy==1.7.0
+ + preshed==3.0.16
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + regex==2026.12.6
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.6.2
+ + scipy==1.16.3
+ + sentencepiece==0.2.0
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smart-open==7.7.1
+ + spacy==3.8.7
+ + spacy-legacy==3.0.12
+ + spacy-loggers==1.0.5
+ + srsly==2.5.6
+ + sympy==1.14.0
+ + thinc==8.3.11
+ + tokenizers==0.22.2
+ + torch==2.8.0
+ + tqdm==4.70.1
+ + transformers==4.56.2
+ + typer==0.29.3
+ + typer-slim==0.24.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wasabi==1.1.3
+ + weasel==0.4.3
+ + wrapt==2.5.2
+env build exit 0 at 2026-12-12T08:30:30+0530
+env 3.12.13 numpy 2.2.6 ./environment/.venv-rerun-8/bin/python
+./scripts/analyse_amendment6.py:90: RuntimeWarning: divide by zero encountered in matmul
+  Cc = onehot(xc, K).T @ I @ onehot(sc, K)
+./scripts/analyse_amendment6.py:90: RuntimeWarning: overflow encountered in matmul
+  Cc = onehot(xc, K).T @ I @ onehot(sc, K)
+./scripts/analyse_amendment6.py:90: RuntimeWarning: invalid value encountered in matmul
+  Cc = onehot(xc, K).T @ I @ onehot(sc, K)
+./scripts/analyse_amendment6.py:92: RuntimeWarning: divide by zero encountered in matmul
+  num = ((Wf @ Cc) * Wf).sum(axis=1)
+./scripts/analyse_amendment6.py:92: RuntimeWarning: overflow encountered in matmul
+  num = ((Wf @ Cc) * Wf).sum(axis=1)
+./scripts/analyse_amendment6.py:92: RuntimeWarning: invalid value encountered in matmul
+  num = ((Wf @ Cc) * Wf).sum(axis=1)
+./scripts/analyse_amendment6.py:95: RuntimeWarning: divide by zero encountered in matmul
+  return a2.div(num, (Wf @ nx) * (Wf @ ns))
+./scripts/analyse_amendment6.py:95: RuntimeWarning: overflow encountered in matmul
+  return a2.div(num, (Wf @ nx) * (Wf @ ns))
+./scripts/analyse_amendment6.py:95: RuntimeWarning: invalid value encountered in matmul
+  return a2.div(num, (Wf @ nx) * (Wf @ ns))
+./scripts/analyse_amendment3.py:86: RuntimeWarning: divide by zero encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: overflow encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: invalid value encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: divide by zero encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: overflow encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: invalid value encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+ded_recall": 0.6708860759493671,
+   "gap": -0.2278993491518475,
+   "gap_ci95": [
+    -0.33885187236428144,
+    -0.1199451764269438
+   ]
+  }
+ },
+ "negation_excluded_macro_seed0": {
+  "macro": -0.04647932129143458,
+  "macro_ci95": [
+   -0.11176153096157522,
+   0.020545456505034827
+  ]
+ },
+ "within_document_seed0": {
+  "AggreFact-CNN": {
+   "accepted": {
+    "overlap_documents": 310,
+    "natural_errors": 550,
+    "seeded_edits": 2555,
+    "gap_doc_weighted": 0.2467708505933744,
+    "gap_doc_weighted_ci95": [
+     0.1969941026981796,
+     0.29651539468015303
+    ],
+    "gap_pooled": 0.28535136096779934,
+    "gap_pooled_ci95": [
+     0.23792058939671135,
+     0.3325264335205606
+    ],
+    "natural_recall": 0.5490909090909091,
+    "seeded_recall": 0.8344422700587084,
+    "verdict": "holds the dataset sign"
+   },
+   "negation_excluded": {
+    "overlap_documents": 305,
+    "natural_errors": 545,
+    "natural_caught": 297,
+    "seeded_edits": 1754,
+    "seeded_caught": 1371,
+    "above_floor": true,
+    "natural_recall": 0.544954128440367,
+    "seeded_recall": 0.7816419612314709,
+    "gap_doc_weighted": 0.19578824538653544,
+    "gap_doc_weighted_ci95": [
+     0.14249525115931952,
+     0.25009566021683693
+    ],
+    "gap_pooled": 0.23668783279110395,
+    "gap_pooled_ci95": [
+     0.1878471197502937,
+     0.2870672006520161
+    ],
+    "reference_sota_negation_excluded_gap": 0.2433859000151426,
+    "verdict": "holds the dataset sign"
+   },
+   "entity_excluded_from_amendment5": {
+    "overlap_documents": 299,
+    "natural_errors": 528,
+    "seeded_edits": 1728,
+    "gap_doc_weighted": 0.3411294052745951,
+    "gap_doc_weighted_ci95": [
+     0.2912534926792009,
+     0.39139401861773004
+    ],
+    "gap_pooled": 0.3675294612794613,
+    "gap_pooled_ci95": [
+     0.3195312431183492,
+     0.41394716854872937
+    ],
+    "verdict": "holds the dataset sign"
+   }
+  },
+  "AggreFact-XSum": {
+   "accepted": {
+    "overlap_documents": 52,
+    "natural_errors": 85,
+    "seeded_edits": 92,
+    "gap_doc_weighted": 0.1217948717948718,
+    "gap_doc_weighted_ci95": [
+     -0.03846153846153844,
+     0.28525641025641024
+    ],
+    "gap_pooled": 0.07301790281329923,
+    "gap_pooled_ci95": [
+     -0.09967786012568516,
+     0.24693978641719255
+    ],
+    "natural_recall": 0.611764705882353,
+    "seeded_recall": 0.6847826086956522,
+    "verdict": "interval includes 0"
+   },
+   "negation_excluded": {
+    "overlap_documents": 32,
+    "natural_errors": 56,
+    "natural_caught": 35,
+    "seeded_edits": 37,
+    "seeded_caught": 14,
+    "above_floor": true,
+    "natural_recall": 0.625,
+    "seeded_recall": 0.3783783783783784,
+    "gap_doc_weighted": -0.22395833333333331,
+    "gap_doc_weighted_ci95": [
+     -0.4427083333333333,
+     -0.005208333333333329
+    ],
+    "gap_pooled": -0.2466216216216216,
+    "gap_pooled_ci95": [
+     -0.46794871794871795,
+     -0.013519656019655964
+    ],
+    "reference_sota_negation_excluded_gap": -0.15492451473759883,
+    "verdict": "holds the dataset sign"
+   },
+   "entity_excluded_from_amendment5": {
+    "overlap_documents": 50,
+    "natural_errors": 83,
+    "seeded_edits": 64,
+    "gap_doc_weighted": 0.23000000000000004,
+    "gap_doc_weighted_ci95": [
+     0.06666666666666668,
+     0.39
+    ],
+    "gap_pooled": 0.20161897590361444,
+    "gap_pooled_ci95": [
+     0.025466150238763183,
+     0.37647298393041423
+    ],
+    "verdict": "holds the dataset sign"
+   }
+  }
+ },
+ "document_overlap": {
+  "AggreFact-CNN": {
+   "not_in_sota_file_overlap_documents": 290,
+   "of_which_hold_a_row_in_the_sota_test_file": 203,
+   "of_which_are_clusters_of_results_test_base_scores": 203,
+   "cohort_documents": 330,
+   "cohort_documents_in_results_test_base_scores": 236
+  },
+  "AggreFact-XSum": {
+   "not_in_sota_file_overlap_documents": 37,
+   "of_which_hold_a_row_in_the_sota_test_file": 1,
+   "of_which_are_clusters_of_results_test_base_scores": 1,
+   "cohort_documents": 80,
+   "cohort_documents_in_results_test_base_scores": 19
+  }
+ },
+ "checks_passed": true
+}
+analyse exit 0 at 2026-12-12T08:31:13+0530
+matched=True differences=0 numeric=2164 max_abs=0.0
+compare exit 0 at 2026-12-12T08:31:13+0530
+passed=True checks=2206 failed=0 corruptions rejected=8/8
+corruption True 0 row reorder: SOTA base rows reversed ['input sha256 results/test/base-scores.jsonl']
+corruption True 95 score change: one WiCE supported score moved across 0.5 ['input sha256 results/test/base-scores.jsonl', 'A s0 every edit has an accepted supported source in the same document']
+corruption True 30 membership change: first seed-0 edit dropped ['input sha256 results/test/seeded-scores-s0.jsonl', 'A s0 AggreFact-CNN seeded_edits']
+corruption True 9 membership change: first cohort edit of seed 0 dropped ['input sha256 results/test-amendment-5/seeded-scores-s0.jsonl', 'B s0 threshold_free AggreFact-XSum seeded_edits']
+corruption True 210 label flip: one AggreFact-CNN natural error relabelled supported ['input sha256 results/test/base-scores.jsonl', 'A s0 AggreFact-CNN supported']
+corruption True 1 report: AggreFact-CNN AUROC gap lower endpoint moved by 0.01 ['A s0 AggreFact-CNN auroc_gap_ci95']
+corruption True 1 report: AggreFact-XSum q0.10 verdict changed ['A s0 AggreFact-XSum matched_specificity 0.10 verdict']
+corruption True 1 report: overlap count set to 0 ['B overlap AggreFact-CNN of_which_hold_a_row_in_the_sota_test_file']
+rerun validation exit 0 at 2026-12-12T08:32:18+0530

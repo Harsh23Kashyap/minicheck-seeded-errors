@@ -1,0 +1,123 @@
+{
+ "label": "clean rerun",
+ "attempt": 2,
+ "prior_attempts": [
+  {
+   "log": "results/logs/rerun-launch.log",
+   "sha256": "79dd21c6698bc2066e254389819320a9f15dce9c484cca6e1c704a63b9011cde",
+   "first_line": "launch 2026-12-09T13:54:01+0530 pid 2683",
+   "exit_lines": [
+    "hint: `regex` (v2026.12.6) was included because `seeded-vs-natural-minicheck` (v0.1.0) depends on `transformers` (v4.56.2) which depends on `regex`env build exit 1 at 2026-12-09T15:53:42+0530"
+   ],
+   "finished": false
+  }
+ ],
+ "environment": "fresh venv environment/.venv-rerun-2 built by uv sync --frozen --no-cache from environment/uv.lock; PYTHONDONTWRITEBYTECODE=1 and python -B, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, HF_HOME/TORCH_HOME/XDG_CACHE_HOME set to an empty package directory; model weights and public data read from their pinned files",
+ "environment_recorded": {
+  "stage": "env",
+  "python": "./environment/.venv-rerun-2/bin/python",
+  "pycache_off": true,
+  "hf_offline": "1",
+  "hf_home": "./private/rerun-2-empty-cache/hf"
+ },
+ "rerun_interpreter_outside_first_run_env": true,
+ "commands": [
+  "scripts/rerun_launch_2.sh (see results/logs/rerun-2-launch.log)",
+  [
+   "./environment/.venv-rerun-2/bin/python",
+   "-B",
+   "./scripts/rerun_clean.py",
+   "--out",
+   "results/rerun-2/test",
+   "--private",
+   "private/rerun-2"
+  ]
+ ],
+ "receipt": {
+  "returncode": 0,
+  "seconds": 18131.955,
+  "timed_out": false,
+  "cmd": [
+   "./environment/.venv-rerun-2/bin/python",
+   "-B",
+   "./scripts/rerun_clean.py",
+   "--out",
+   "results/rerun-2/test",
+   "--private",
+   "private/rerun-2"
+  ]
+ },
+ "compared": [
+  "results/rerun-2/test/base-scores.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test/seeded-scores-s0.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test/seeded-scores-s1.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test/seeded-scores-s2.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test/seeded-scores-s3.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test/seeded-scores-s4.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid exact; score within 0.0001",
+  "results/rerun-2/test-amendment-1/summary.json: every field (449); integer counts exact, fractions within 0.005 absolute (primary gap rule of PROTOCOL.md), values above 1 within 0.005 relative",
+  "results/rerun-2/test-amendment-1/reproduction.json: BAcc within 0.5 points, within-tolerance flags exact",
+  "private audit sheet: uid draw exact (only the boolean is recorded here)",
+  "private seeded claim texts per seed: sha256 exact (only the boolean is recorded here)"
+ ],
+ "excluded_fields": [
+  "timings and batch_seconds in progress.jsonl",
+  "receipt stdout and stderr"
+ ],
+ "tolerances": {
+  "base and seeded scores": 0.0001,
+  "primary gap (fraction)": 0.005,
+  "other summary values (fraction)": 0.005,
+  "identities and counts": "exact"
+ },
+ "score_stats": {
+  "base-scores.jsonl": {
+   "rows": 1475,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-scores-s0.jsonl": {
+   "rows": 1696,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-scores-s1.jsonl": {
+   "rows": 1696,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-scores-s2.jsonl": {
+   "rows": 1696,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-scores-s3.jsonl": {
+   "rows": 1696,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-scores-s4.jsonl": {
+   "rows": 1696,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  }
+ },
+ "primary_gap_abs_diff_max": 0.0,
+ "first_run_min_distance_to_threshold": 0.0004731416702270508,
+ "audit_sheet_identical": true,
+ "seeded_claim_texts_identical": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true
+ },
+ "matched": true,
+ "differences": [],
+ "n_differences": 0,
+ "comparator": "validate/compare_rerun.py",
+ "driver_sha256": {
+  "scripts/rerun_clean.py": "d218b6dbc7ec4b4cc07964cd5c60dfcc903b8655a5bb6757fcd20b35acc2cd09",
+  "scripts/rerun_launch_2.sh": "cdaf7b4784342646977049c5774c04c505828026a3ce81ff24b97ef570668842",
+  "validate/compare_rerun.py": "3e332fe8802683ff496f4040ab576d4899296438cd340313593ae923bfb6d3b1"
+ }
+}

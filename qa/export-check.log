@@ -1,0 +1,4 @@
+$ python3 website/tools/check_case.py "qa/exports/minicheck-case-aggrefact-cnn-0afa14e9.json"
+exit 0
+case check PASS
+

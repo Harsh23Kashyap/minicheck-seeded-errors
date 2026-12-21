@@ -1,0 +1,174 @@
+{
+ "label": "clean rerun of the AMENDMENT-2 steps",
+ "attempt": 2,
+ "prior_attempts": [
+  {
+   "log": "results/logs/rerun-3-launch.log",
+   "sha256": "ae36b7730046cf9fbea131d9014206a36f11228d65a97aff53f1dfcde103f156",
+   "first_line": "launch 2026-12-10T23:36:55+0530 pid 27835",
+   "exit_lines": [
+    "env build exit 0 at 2026-12-10T23:37:19+0530",
+    "judge exit 1 at 2026-12-10T23:38:11+0530",
+    "compare skipped: judge did not finish"
+   ],
+   "finished": false
+  }
+ ],
+ "environment": "fresh venv environment/.venv-rerun-4 built by uv sync --frozen --no-cache from environment/uv.lock; python -B with PYTHONDONTWRITEBYTECODE=1, HF_HUB_OFFLINE=1, TRANSFORMERS_OFFLINE=1, HF_HOME, TORCH_HOME and XDG_CACHE_HOME set to an empty package directory; judge on the shared ollama server (same model and options)",
+ "commands": [
+  "scripts/rerun_launch_4.sh (see results/logs/rerun-4-launch.log)",
+  [
+   "./environment/.venv-rerun-4/bin/python",
+   "-B",
+   "./scripts/rerun_amendment2.py",
+   "judge",
+   "--out",
+   "results/rerun-4/test-amendment-2",
+   "--private",
+   "private/rerun-4"
+  ],
+  [
+   "./environment/.venv-rerun-4/bin/python",
+   "-B",
+   "./scripts/rerun_amendment2.py",
+   "score",
+   "--out",
+   "results/rerun-4/test-amendment-2",
+   "--private",
+   "private/rerun-4"
+  ],
+  [
+   "./environment/.venv-rerun-4/bin/python",
+   "-B",
+   "./scripts/rerun_amendment2.py",
+   "analyse",
+   "--out",
+   "results/rerun-4/test-amendment-2",
+   "--private",
+   "private/rerun-4"
+  ]
+ ],
+ "receipts": {
+  "results/rerun-4-judge-receipt.json.gz": {
+   "returncode": 0,
+   "seconds": 1009.403,
+   "timed_out": false,
+   "cmd": [
+    "./environment/.venv-rerun-4/bin/python",
+    "-B",
+    "./scripts/rerun_amendment2.py",
+    "judge",
+    "--out",
+    "results/rerun-4/test-amendment-2",
+    "--private",
+    "private/rerun-4"
+   ]
+  },
+  "results/rerun-4-score-receipt.json.gz": {
+   "returncode": 0,
+   "seconds": 2398.637,
+   "timed_out": false,
+   "cmd": [
+    "./environment/.venv-rerun-4/bin/python",
+    "-B",
+    "./scripts/rerun_amendment2.py",
+    "score",
+    "--out",
+    "results/rerun-4/test-amendment-2",
+    "--private",
+    "private/rerun-4"
+   ]
+  },
+  "results/rerun-4-analyse-receipt.json.gz": {
+   "returncode": 0,
+   "seconds": 6.57,
+   "timed_out": false,
+   "cmd": [
+    "./environment/.venv-rerun-4/bin/python",
+    "-B",
+    "./scripts/rerun_amendment2.py",
+    "analyse",
+    "--out",
+    "results/rerun-4/test-amendment-2",
+    "--private",
+    "private/rerun-4"
+   ]
+  }
+ },
+ "compared": [
+  "results/rerun-4/test-amendment-2/seeded-rejected-scores-s0.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid, source exact; score within 0.0001",
+  "results/rerun-4/test-amendment-2/seeded-rejected-scores-s1.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid, source exact; score within 0.0001",
+  "results/rerun-4/test-amendment-2/seeded-rejected-scores-s2.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid, source exact; score within 0.0001",
+  "results/rerun-4/test-amendment-2/seeded-rejected-scores-s3.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid, source exact; score within 0.0001",
+  "results/rerun-4/test-amendment-2/seeded-rejected-scores-s4.jsonl: uid, dataset, cluster, label, n_chunks, edit, source_uid, source exact; score within 0.0001",
+  "results/rerun-4/test-amendment-2/generator-check.json: counts and passed exact",
+  "private/rerun-4/test-seeded-rejected-s{0..4}.jsonl: byte-identical to the first run's edited claims",
+  "results/rerun-4/test-amendment-2/judge-marks.jsonl: uid, edit, verdict, valid_error, parse_ok, doc_truncated exact",
+  "results/rerun-4/test-amendment-2/analysis.json: every field except inputs; integers exact, other numbers within 0.005 absolute or 0.5% relative"
+ ],
+ "excluded_fields": [
+  "analysis.json inputs (keys name the first run's paths)",
+  "timings in *-progress.jsonl",
+  "judge prompt_tokens",
+  "receipt stdout and stderr"
+ ],
+ "tolerances": {
+  "scores": 0.0001,
+  "analysis numbers": "0.005 absolute or 0.5% relative",
+  "identities, counts, judge verdicts": "exact"
+ },
+ "score_stats": {
+  "seeded-rejected-scores-s0.jsonl": {
+   "rows_first": 375,
+   "rows_rerun": 375,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-rejected-scores-s1.jsonl": {
+   "rows_first": 375,
+   "rows_rerun": 375,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-rejected-scores-s2.jsonl": {
+   "rows_first": 375,
+   "rows_rerun": 375,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-rejected-scores-s3.jsonl": {
+   "rows_first": 375,
+   "rows_rerun": 375,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  },
+  "seeded-rejected-scores-s4.jsonl": {
+   "rows_first": 375,
+   "rows_rerun": 375,
+   "max_abs_score_diff": 0.0,
+   "threshold_crossings": 0
+  }
+ },
+ "judge_rows_differing_fields": 0,
+ "analysis_comparison": {
+  "fields_compared": 1379,
+  "max_abs_diff": 0.0,
+  "max_abs_diff_field": ""
+ },
+ "edited_claim_texts_identical": {
+  "0": true,
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true
+ },
+ "matched": true,
+ "differences": [],
+ "n_differences": 0,
+ "comparator": "validate/compare_rerun_amendment2.py",
+ "driver_sha256": {
+  "scripts/rerun_amendment2.py": "e241e1e0c7ef1b75aff0bbdbddd24ddcb809d3c3af0780e2a0adf38b36b7dce4",
+  "scripts/rerun_launch_4.sh": "0f70df37075659e9a8974ab18268143452defb4704179713d225f440c38c1455",
+  "validate/compare_rerun_amendment2.py": "f7358b225dac0de1faf57c38fdc57fb36e4a9eca548b1100a612d908bdd26b3f"
+ }
+}

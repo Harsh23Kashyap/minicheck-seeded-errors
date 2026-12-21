@@ -1,0 +1,56 @@
+./validate/validate_amendment2.py:354: RuntimeWarning: divide by zero encountered in matmul
+  return W @ cols[key].astype(np.float32)
+./validate/validate_amendment2.py:354: RuntimeWarning: overflow encountered in matmul
+  return W @ cols[key].astype(np.float32)
+./validate/validate_amendment2.py:354: RuntimeWarning: invalid value encountered in matmul
+  return W @ cols[key].astype(np.float32)
+{
+ "passed": true,
+ "n_checks": 489,
+ "n_failed": 0,
+ "failed": [],
+ "corruptions": [
+  [
+   "reorder rows of seeded-rejected-scores-s0 (hash)",
+   true,
+   "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   null
+  ],
+  [
+   "move one rejected-source edit from caught to missed (score change 0.1)",
+   true,
+   "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "seed 0 AggreFact-CNN: rejected seeded recall"
+  ],
+  [
+   "drop one rejected-source edit (membership change)",
+   true,
+   "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "seed 0: 375 rejected-source edits"
+  ],
+  [
+   "flip one WiCE natural error label to supported (label flip)",
+   true,
+   "hash results/test/base-scores.jsonl",
+   "rejected supported claims 55, 59, 49 (163)"
+  ],
+  [
+   "flip one judge verdict",
+   true,
+   "hash results/test-amendment-2/judge-marks.jsonl",
+   "judge: agreement count"
+  ],
+  [
+   "add 0.01 to the reported WiCE unfiltered gap",
+   true,
+   "seed 0 WiCE: unfiltered gap",
+   "seed 0 WiCE: unfiltered gap"
+  ],
+  [
+   "move one rejected-source edit into the accepted arm (membership change)",
+   true,
+   "hash results/test/seeded-scores-s0.jsonl",
+   "seed 0: edit identities (uid form, source, dataset, cluster, label, score range, source arm)"
+  ]
+ ]
+}

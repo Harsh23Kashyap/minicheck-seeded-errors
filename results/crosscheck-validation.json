@@ -1,0 +1,2776 @@
+{
+ "validator": "validate/validate_crosscheck.py",
+ "label": "separately implemented local validation",
+ "environment": {
+  "python": "3.12.13",
+  "scikit-learn": "1.7.2",
+  "numpy": "2.2.6",
+  "venv": "environment/.venv-validate (environment/validate/uv.lock)"
+ },
+ "inputs": {
+  "results/test/base-scores.jsonl": "1477385e5b4b44eae16e8fa402f7f1ddb1154e038b591b07564bdb998c073340",
+  "results/test/seeded-scores-s0.jsonl": "fbc7d32bbfae6c5f13bd830f55c2b8ea4050498e56dbd85ce270840051c27991",
+  "results/test/seeded-scores-s1.jsonl": "57628ac358ac22cb15b23d7c7e518769b05f8acac64fd67cea07b7214afb0bcd",
+  "results/test/seeded-scores-s2.jsonl": "30c6687b9243e154f1ecf78781115c3072a0e91cbcc8a846e3f54d631ea3ae7c",
+  "results/test/seeded-scores-s3.jsonl": "87e825c7bdf56db3487e242a39dced4d561ced91b037b88f2c6e238ab8f32a3f",
+  "results/test/seeded-scores-s4.jsonl": "6ffb10ede11d3301f7e2502ed91cff1a9acd08ccea8529642cc33d736f3bfe5b",
+  "results/test-amendment-1/summary.json": "bbd4fd9e58f29b7eeced49a8ac87596fdef37a0d9d6350b4dd1d812256239762",
+  "results/test-amendment-1/reproduction.json": "eb6816c3163ff58662262261ecfbe718829427b46c340b204b6e78567e320a05",
+  "results/test-amendment-1/progress.jsonl": "f17f66805e5e64d88c0eac296ba6307ecdcafcc38902eafaa772f67434e72ca6",
+  "results/audit-sensitivity.json": "a552005f8efa735834f3a7781bb1e7187b4918e494e2759316a4710997104a91",
+  "results/extension-validation.json": "0c11204882730facbd071a97c492df671d426e4b71b9d6ce3b9cfb7946334faa",
+  "results/extension-run.json": "ae4a2df5df959796c6a73e5aacf34e5bf15e3b5957173fc627274e1ce918c33b",
+  "results/crosscheck/upstream-scores.jsonl": "88f11c2ddce61a486c241e38d13bf4f6a90a552c7bf8bbefc4e90b8434b81af7",
+  "results/crosscheck/run.json": "9d273f9d356238fe3feb90ecc5e8086b0ee383af71d35e20d9430f1beb76cd70"
+ },
+ "private_inputs_sha256": {
+  "private/audit-sheet.jsonl": "2cb019dd56347edb3ac1df75ea2d3e30d9e278b6a44358f9603e94acfa4d5972",
+  "private/audit-sheet-marked.jsonl": "52dbf842ecd2712e72ff0e1c7ff9a9bab3a738412e10899e5127a42883532bfd"
+ },
+ "passed": true,
+ "n_checks": 432,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "source sha256 aggre_fact_sota.csv equals PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "source sha256 test.jsonl equals PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/base-scores.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/seeded-scores-s0.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/seeded-scores-s1.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/seeded-scores-s2.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/seeded-scores-s3.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results/test/seeded-scores-s4.jsonl sha256 equals the hash AMENDMENT-1 recorded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validation record passed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/base-scores.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/seeded-scores-s0.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/seeded-scores-s1.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/seeded-scores-s2.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/seeded-scores-s3.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test/seeded-scores-s4.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test-amendment-1/summary.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "unchanged since the first validation: results/test-amendment-1/reproduction.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "validate_extension.py run again reproduces results/extension-validation.json exactly",
+   "ok": true,
+   "detail": "compared with private/validate-recheck/extension-validation.json"
+  },
+  {
+   "name": "extension-run.json: sealed run exit 1 kept as a failure, amendment exit 0, every listed output exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "base uids, order, datasets, labels and clusters equal the public test splits (csv reader)",
+   "ok": true,
+   "detail": "1475 rows against 1475"
+  },
+  {
+   "name": "split sizes 559 / 558 / 358",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "natural errors 57 / 273 / 247",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: every seeded cluster is its source's cluster and every source an accepted supported claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: every seeded cluster is its source's cluster and every source an accepted supported claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: every seeded cluster is its source's cluster and every source an accepted supported claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: every seeded cluster is its source's cluster and every source an accepted supported claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: every seeded cluster is its source's cluster and every source an accepted supported claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: AggreFact-CNN n",
+   "ok": true,
+   "detail": "recomputed 559, reported 559"
+  },
+  {
+   "name": "s0: AggreFact-CNN n_unsupported",
+   "ok": true,
+   "detail": "recomputed 57, reported 57"
+  },
+  {
+   "name": "s0: AggreFact-CNN seeded_n",
+   "ok": true,
+   "detail": "recomputed 1147, reported 1147"
+  },
+  {
+   "name": "s0: AggreFact-CNN true_misses",
+   "ok": true,
+   "detail": "recomputed 28, reported 28"
+  },
+  {
+   "name": "s0: AggreFact-CNN bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6996050884182567, reported 0.6996050884182567, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.5087719298245614, reported 0.5087719298245614, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8003487358326068, reported 0.8003487358326068, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 7.234204793028326, reported 7.234204793028326, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 42.55546247959137, reported 42.55546247959137, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-CNN natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.3825989849761273, 0.6338371758159258], reported [0.38259898403961834, 0.6338371767360632], tolerance 1e-06"
+  },
+  {
+   "name": "s0: AggreFact-CNN seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.7762295389187925, 0.8224628306679282], reported [0.7762295387209551, 0.8224628308342393], tolerance 1e-06"
+  },
+  {
+   "name": "s0: AggreFact-CNN bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.63366565823249, 0.765803606075755], reported [0.6350621422731723, 0.7638618355991137], tolerance 0.01"
+  },
+  {
+   "name": "s0: AggreFact-XSum n",
+   "ok": true,
+   "detail": "recomputed 558, reported 558"
+  },
+  {
+   "name": "s0: AggreFact-XSum n_unsupported",
+   "ok": true,
+   "detail": "recomputed 273, reported 273"
+  },
+  {
+   "name": "s0: AggreFact-XSum seeded_n",
+   "ok": true,
+   "detail": "recomputed 429, reported 429"
+  },
+  {
+   "name": "s0: AggreFact-XSum true_misses",
+   "ok": true,
+   "detail": "recomputed 84, reported 84"
+  },
+  {
+   "name": "s0: AggreFact-XSum bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7426450742240216, reported 0.7426450742240216, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-XSum natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6923076923076923, reported 0.6923076923076923, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-XSum seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7319347319347319, reported 0.7319347319347319, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-XSum mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 69.21974522292993, reported 69.21974522292993, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-XSum probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 27.297324776649475, reported 27.297324776649475, tolerance 1e-09"
+  },
+  {
+   "name": "s0: AggreFact-XSum natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6352061459243494, 0.7440723062528833], reported [0.6352061454584157, 0.7440723066357913], tolerance 1e-06"
+  },
+  {
+   "name": "s0: AggreFact-XSum seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6880963726257179, 0.7716562595324608], reported [0.6880963722661101, 0.7716562598276987], tolerance 1e-06"
+  },
+  {
+   "name": "s0: AggreFact-XSum bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7050647407880923, 0.7793149410872646], reported [0.7054310659582744, 0.779311571972021], tolerance 0.01"
+  },
+  {
+   "name": "s0: WiCE n",
+   "ok": true,
+   "detail": "recomputed 358, reported 358"
+  },
+  {
+   "name": "s0: WiCE n_unsupported",
+   "ok": true,
+   "detail": "recomputed 247, reported 247"
+  },
+  {
+   "name": "s0: WiCE seeded_n",
+   "ok": true,
+   "detail": "recomputed 120, reported 120"
+  },
+  {
+   "name": "s0: WiCE true_misses",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "s0: WiCE bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7286719918298865, reported 0.7286719918298865, tolerance 1e-09"
+  },
+  {
+   "name": "s0: WiCE natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8987854251012146, reported 0.8987854251012146, tolerance 1e-09"
+  },
+  {
+   "name": "s0: WiCE seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7583333333333333, reported 0.7583333333333333, tolerance 1e-09"
+  },
+  {
+   "name": "s0: WiCE mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 70.74725274725273, reported 70.74725274725273, tolerance 1e-09"
+  },
+  {
+   "name": "s0: WiCE probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 8.186782717704773, reported 8.186782717704773, tolerance 1e-09"
+  },
+  {
+   "name": "s0: WiCE natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.8548571428944114, 0.930499476087856], reported [0.8548571424981234, 0.9304994762944064], tolerance 1e-06"
+  },
+  {
+   "name": "s0: WiCE seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.674498509525689, 0.8261415878246474], reported [0.6744985088172029, 0.8261415882881451], tolerance 1e-06"
+  },
+  {
+   "name": "s0: WiCE bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6783388016199774, 0.7798668067338709], reported [0.6777532127715952, 0.777364571511112], tolerance 0.01"
+  },
+  {
+   "name": "s0: type number n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: type number recall",
+   "ok": true,
+   "detail": "recomputed 0.8201634877384196, reported 0.8201634877384196, tolerance 1e-09"
+  },
+  {
+   "name": "s0: type number Wilson",
+   "ok": true,
+   "detail": "recomputed [0.7776185761466843, 0.8560754038827305], reported [0.777618575786494, 0.8560754041393643], tolerance 1e-06"
+  },
+  {
+   "name": "s0: type date n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: type date recall",
+   "ok": true,
+   "detail": "recomputed 0.8648648648648649, reported 0.8648648648648649, tolerance 1e-09"
+  },
+  {
+   "name": "s0: type date Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8004796785440644, 0.9107885142064713], reported [0.8004796779662042, 0.9107885145004553], tolerance 1e-06"
+  },
+  {
+   "name": "s0: type entity n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: type entity recall",
+   "ok": true,
+   "detail": "recomputed 0.5925297113752123, reported 0.5925297113752123, tolerance 1e-09"
+  },
+  {
+   "name": "s0: type entity Wilson",
+   "ok": true,
+   "detail": "recomputed [0.5523723786428616, 0.6314879070679718], reported [0.5523723783233883, 0.6314879073686503], tolerance 1e-06"
+  },
+  {
+   "name": "s0: type negation n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: type negation recall",
+   "ok": true,
+   "detail": "recomputed 0.9206081081081081, reported 0.9206081081081081, tolerance 1e-09"
+  },
+  {
+   "name": "s0: type negation Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8960202603500611, 0.939772537595982], reported [0.8960202601334798, 0.9397725377275566], tolerance 1e-06"
+  },
+  {
+   "name": "s0: gap_macro",
+   "ok": true,
+   "detail": "recomputed 0.06358391795573455, reported 0.06358391795573455, tolerance 1e-09"
+  },
+  {
+   "name": "s0: gap_natural",
+   "ok": true,
+   "detail": "recomputed -0.012571242471449364, reported -0.012571242471449367, tolerance 1e-09"
+  },
+  {
+   "name": "s0: primary gap is the macro gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: gap_macro_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.005198540558995671, 0.12138608593107014], reported [0.005821991845113258, 0.1207026848894563], tolerance 0.01"
+  },
+  {
+   "name": "s0: gap_natural_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [-0.06580190952301837, 0.038390475473363994], reported [-0.06660409169874203, 0.03905096812527246], tolerance 0.01"
+  },
+  {
+   "name": "s0: gap_macro_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.02932274474038518, reported 0.029162304484014655, tolerance 0.002"
+  },
+  {
+   "name": "s0: gap_natural_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.02645341272247648, reported 0.02686145776438244, tolerance 0.002"
+  },
+  {
+   "name": "s0: true misses",
+   "ok": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "name": "s0: misses mills",
+   "ok": true,
+   "detail": "recomputed 147.20120276321097, reported 147.20120276321097, tolerance 1e-09"
+  },
+  {
+   "name": "s0: misses probability",
+   "ok": true,
+   "detail": "recomputed 78.03956997394562, reported 78.03956997394562, tolerance 1e-09"
+  },
+  {
+   "name": "s0: misses mills_ratio",
+   "ok": true,
+   "detail": "recomputed 1.0744613340380362, reported 1.0744613340380362, tolerance 1e-09"
+  },
+  {
+   "name": "s0: misses probability_ratio",
+   "ok": true,
+   "detail": "recomputed 0.569631897620041, reported 0.569631897620041, tolerance 1e-09"
+  },
+  {
+   "name": "s0: misses mills_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.8010098697499765, 1.45899581151007], reported [0.7992868797707526, 1.4585291533131548], tolerance 0.05"
+  },
+  {
+   "name": "s0: misses probability_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.48799366883735124, 0.6745550692856344], reported [0.4860237293536701, 0.6784319519819001], tolerance 0.05"
+  },
+  {
+   "name": "s0: avg_bacc",
+   "ok": true,
+   "detail": "recomputed 0.7236407181573883, reported 0.7236407181573883, tolerance 1e-09"
+  },
+  {
+   "name": "s0: decision rule from own interval equals the one from the reported interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: AggreFact-CNN n",
+   "ok": true,
+   "detail": "recomputed 559, reported 559"
+  },
+  {
+   "name": "s1: AggreFact-CNN n_unsupported",
+   "ok": true,
+   "detail": "recomputed 57, reported 57"
+  },
+  {
+   "name": "s1: AggreFact-CNN seeded_n",
+   "ok": true,
+   "detail": "recomputed 1147, reported 1147"
+  },
+  {
+   "name": "s1: AggreFact-CNN true_misses",
+   "ok": true,
+   "detail": "recomputed 28, reported 28"
+  },
+  {
+   "name": "s1: AggreFact-CNN bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6996050884182567, reported 0.6996050884182567, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.5087719298245614, reported 0.5087719298245614, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7942458587619878, reported 0.7942458587619878, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 7.51262349066959, reported 7.512623490669597, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 42.55546247959137, reported 42.55546247959137, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-CNN natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.3825989849761273, 0.6338371758159258], reported [0.38259898403961834, 0.6338371767360632], tolerance 1e-06"
+  },
+  {
+   "name": "s1: AggreFact-CNN seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.7698873777381691, 0.8166399799846707], reported [0.7698873775386279, 0.8166399801533262], tolerance 1e-06"
+  },
+  {
+   "name": "s1: AggreFact-CNN bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.63366565823249, 0.765803606075755], reported [0.6350103904779205, 0.7638479015175299], tolerance 0.01"
+  },
+  {
+   "name": "s1: AggreFact-XSum n",
+   "ok": true,
+   "detail": "recomputed 558, reported 558"
+  },
+  {
+   "name": "s1: AggreFact-XSum n_unsupported",
+   "ok": true,
+   "detail": "recomputed 273, reported 273"
+  },
+  {
+   "name": "s1: AggreFact-XSum seeded_n",
+   "ok": true,
+   "detail": "recomputed 429, reported 429"
+  },
+  {
+   "name": "s1: AggreFact-XSum true_misses",
+   "ok": true,
+   "detail": "recomputed 84, reported 84"
+  },
+  {
+   "name": "s1: AggreFact-XSum bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7426450742240216, reported 0.7426450742240216, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-XSum natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6923076923076923, reported 0.6923076923076923, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-XSum seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7365967365967366, reported 0.7365967365967366, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-XSum mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 67.5854430379747, reported 67.5854430379747, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-XSum probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 27.297324776649475, reported 27.297324776649475, tolerance 1e-09"
+  },
+  {
+   "name": "s1: AggreFact-XSum natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6352061459243494, 0.7440723062528833], reported [0.6352061454584157, 0.7440723066357913], tolerance 1e-06"
+  },
+  {
+   "name": "s1: AggreFact-XSum seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6929475756176942, 0.7760463154783375], reported [0.6929475752592053, 0.7760463157711627], tolerance 1e-06"
+  },
+  {
+   "name": "s1: AggreFact-XSum bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7050647407880923, 0.7793149410872646], reported [0.7047263751604912, 0.7793839249414202], tolerance 0.01"
+  },
+  {
+   "name": "s1: WiCE n",
+   "ok": true,
+   "detail": "recomputed 358, reported 358"
+  },
+  {
+   "name": "s1: WiCE n_unsupported",
+   "ok": true,
+   "detail": "recomputed 247, reported 247"
+  },
+  {
+   "name": "s1: WiCE seeded_n",
+   "ok": true,
+   "detail": "recomputed 120, reported 120"
+  },
+  {
+   "name": "s1: WiCE true_misses",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "s1: WiCE bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7286719918298865, reported 0.7286719918298865, tolerance 1e-09"
+  },
+  {
+   "name": "s1: WiCE natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8987854251012146, reported 0.8987854251012146, tolerance 1e-09"
+  },
+  {
+   "name": "s1: WiCE seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.775, reported 0.775, tolerance 1e-09"
+  },
+  {
+   "name": "s1: WiCE mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 64.4516129032258, reported 64.4516129032258, tolerance 1e-09"
+  },
+  {
+   "name": "s1: WiCE probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 8.186782717704773, reported 8.186782717704773, tolerance 1e-09"
+  },
+  {
+   "name": "s1: WiCE natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.8548571428944114, 0.930499476087856], reported [0.8548571424981234, 0.9304994762944064], tolerance 1e-06"
+  },
+  {
+   "name": "s1: WiCE seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6924310051535484, 0.8405084533161647], reported [0.6924310044497469, 0.8405084537591719], tolerance 1e-06"
+  },
+  {
+   "name": "s1: WiCE bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6783388016199774, 0.7798668067338709], reported [0.6788085041888703, 0.7782135023906972], tolerance 0.01"
+  },
+  {
+   "name": "s1: type number n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: type number recall",
+   "ok": true,
+   "detail": "recomputed 0.8256130790190735, reported 0.8256130790190735, tolerance 1e-09"
+  },
+  {
+   "name": "s1: type number Wilson",
+   "ok": true,
+   "detail": "recomputed [0.7834742776220693, 0.8610059829184844], reported [0.7834742772645062, 0.8610059831707284], tolerance 1e-06"
+  },
+  {
+   "name": "s1: type date n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: type date recall",
+   "ok": true,
+   "detail": "recomputed 0.8716216216216216, reported 0.8716216216216216, tolerance 1e-09"
+  },
+  {
+   "name": "s1: type date Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8081893685662679, 0.9162504573833518], reported [0.8081893679937195, 0.9162504576667669], tolerance 1e-06"
+  },
+  {
+   "name": "s1: type entity n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: type entity recall",
+   "ok": true,
+   "detail": "recomputed 0.5823429541595926, reported 0.5823429541595926, tolerance 1e-09"
+  },
+  {
+   "name": "s1: type entity Wilson",
+   "ok": true,
+   "detail": "recomputed [0.5421069394873926, 0.6215118468791289], reported [0.5421069391678349, 0.6215118471819608], tolerance 1e-06"
+  },
+  {
+   "name": "s1: type negation n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: type negation recall",
+   "ok": true,
+   "detail": "recomputed 0.9206081081081081, reported 0.9206081081081081, tolerance 1e-09"
+  },
+  {
+   "name": "s1: type negation Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8960202603500611, 0.939772537595982], reported [0.8960202601334798, 0.9397725377275566], tolerance 1e-06"
+  },
+  {
+   "name": "s1: gap_macro",
+   "ok": true,
+   "detail": "recomputed 0.06865918270841871, reported 0.06865918270841871, tolerance 1e-09"
+  },
+  {
+   "name": "s1: gap_natural",
+   "ok": true,
+   "detail": "recomputed -0.003833755562664811, reported -0.003833755562664814, tolerance 1e-09"
+  },
+  {
+   "name": "s1: primary gap is the macro gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: gap_macro_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.009833281237070201, 0.12615121116677844], reported [0.011183818071772813, 0.1264642319507348], tolerance 0.01"
+  },
+  {
+   "name": "s1: gap_natural_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [-0.05607121650442667, 0.04724198348817698], reported [-0.057264009340354534, 0.047986829836104514], tolerance 0.01"
+  },
+  {
+   "name": "s1: gap_macro_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.029487428391191655, reported 0.029648234341279445, tolerance 0.002"
+  },
+  {
+   "name": "s1: gap_natural_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.026440670088067064, reported 0.026759675135784845, tolerance 0.002"
+  },
+  {
+   "name": "s1: true misses",
+   "ok": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "name": "s1: misses mills",
+   "ok": true,
+   "detail": "recomputed 139.5496794318701, reported 139.5496794318701, tolerance 1e-09"
+  },
+  {
+   "name": "s1: misses probability",
+   "ok": true,
+   "detail": "recomputed 78.03956997394562, reported 78.03956997394562, tolerance 1e-09"
+  },
+  {
+   "name": "s1: misses mills_ratio",
+   "ok": true,
+   "detail": "recomputed 1.0186107987727744, reported 1.0186107987727744, tolerance 1e-09"
+  },
+  {
+   "name": "s1: misses probability_ratio",
+   "ok": true,
+   "detail": "recomputed 0.569631897620041, reported 0.569631897620041, tolerance 1e-09"
+  },
+  {
+   "name": "s1: misses mills_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7571859732402793, 1.3816783147322345], reported [0.7598269552453227, 1.3913102453645465], tolerance 0.05"
+  },
+  {
+   "name": "s1: misses probability_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.48799366883735124, 0.6745550692856344], reported [0.485491156901576, 0.6786006621763867], tolerance 0.05"
+  },
+  {
+   "name": "s1: avg_bacc",
+   "ok": true,
+   "detail": "recomputed 0.7236407181573883, reported 0.7236407181573883, tolerance 1e-09"
+  },
+  {
+   "name": "s1: decision rule from own interval equals the one from the reported interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: AggreFact-CNN n",
+   "ok": true,
+   "detail": "recomputed 559, reported 559"
+  },
+  {
+   "name": "s2: AggreFact-CNN n_unsupported",
+   "ok": true,
+   "detail": "recomputed 57, reported 57"
+  },
+  {
+   "name": "s2: AggreFact-CNN seeded_n",
+   "ok": true,
+   "detail": "recomputed 1147, reported 1147"
+  },
+  {
+   "name": "s2: AggreFact-CNN true_misses",
+   "ok": true,
+   "detail": "recomputed 28, reported 28"
+  },
+  {
+   "name": "s2: AggreFact-CNN bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6996050884182567, reported 0.6996050884182567, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.5087719298245614, reported 0.5087719298245614, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8186573670444638, reported 0.8186573670444638, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 6.423855165069227, reported 6.42385516506922, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 42.55546247959137, reported 42.55546247959137, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-CNN natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.3825989849761273, 0.6338371758159258], reported [0.38259898403961834, 0.6338371767360632], tolerance 1e-06"
+  },
+  {
+   "name": "s2: AggreFact-CNN seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.7953074733773174, 0.8398799318010467], reported [0.7953074731849901, 0.8398799319599259], tolerance 1e-06"
+  },
+  {
+   "name": "s2: AggreFact-CNN bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.63366565823249, 0.765803606075755], reported [0.6344472396027168, 0.7637225476016941], tolerance 0.01"
+  },
+  {
+   "name": "s2: AggreFact-XSum n",
+   "ok": true,
+   "detail": "recomputed 558, reported 558"
+  },
+  {
+   "name": "s2: AggreFact-XSum n_unsupported",
+   "ok": true,
+   "detail": "recomputed 273, reported 273"
+  },
+  {
+   "name": "s2: AggreFact-XSum seeded_n",
+   "ok": true,
+   "detail": "recomputed 429, reported 429"
+  },
+  {
+   "name": "s2: AggreFact-XSum true_misses",
+   "ok": true,
+   "detail": "recomputed 84, reported 84"
+  },
+  {
+   "name": "s2: AggreFact-XSum bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7426450742240216, reported 0.7426450742240216, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-XSum natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6923076923076923, reported 0.6923076923076923, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-XSum seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7272727272727273, reported 0.7272727272727273, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-XSum mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 70.875, reported 70.875, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-XSum probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 27.297324776649475, reported 27.297324776649475, tolerance 1e-09"
+  },
+  {
+   "name": "s2: AggreFact-XSum natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6352061459243494, 0.7440723062528833], reported [0.6352061454584157, 0.7440723066357913], tolerance 1e-06"
+  },
+  {
+   "name": "s2: AggreFact-XSum seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6832509862844343, 0.7672603869358916], reported [0.6832509859237519, 0.767260387233498], tolerance 1e-06"
+  },
+  {
+   "name": "s2: AggreFact-XSum bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7050647407880923, 0.7793149410872646], reported [0.7046477725705668, 0.7801726533681352], tolerance 0.01"
+  },
+  {
+   "name": "s2: WiCE n",
+   "ok": true,
+   "detail": "recomputed 358, reported 358"
+  },
+  {
+   "name": "s2: WiCE n_unsupported",
+   "ok": true,
+   "detail": "recomputed 247, reported 247"
+  },
+  {
+   "name": "s2: WiCE seeded_n",
+   "ok": true,
+   "detail": "recomputed 120, reported 120"
+  },
+  {
+   "name": "s2: WiCE true_misses",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "s2: WiCE bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7286719918298865, reported 0.7286719918298865, tolerance 1e-09"
+  },
+  {
+   "name": "s2: WiCE natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8987854251012146, reported 0.8987854251012146, tolerance 1e-09"
+  },
+  {
+   "name": "s2: WiCE seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7666666666666667, reported 0.7666666666666667, tolerance 1e-09"
+  },
+  {
+   "name": "s2: WiCE mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 67.56521739130432, reported 67.56521739130437, tolerance 1e-09"
+  },
+  {
+   "name": "s2: WiCE probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 8.186782717704773, reported 8.186782717704773, tolerance 1e-09"
+  },
+  {
+   "name": "s2: WiCE natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.8548571428944114, 0.930499476087856], reported [0.8548571424981234, 0.9304994762944064], tolerance 1e-06"
+  },
+  {
+   "name": "s2: WiCE seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.683445529241854, 0.833344248668171], reported [0.6834455285355779, 0.8333442491215556], tolerance 1e-06"
+  },
+  {
+   "name": "s2: WiCE bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6783388016199774, 0.7798668067338709], reported [0.6785714285714286, 0.7776260255624737], tolerance 0.01"
+  },
+  {
+   "name": "s2: type number n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: type number recall",
+   "ok": true,
+   "detail": "recomputed 0.8310626702997275, reported 0.8310626702997275, tolerance 1e-09"
+  },
+  {
+   "name": "s2: type number Wilson",
+   "ok": true,
+   "detail": "recomputed [0.7893435158662448, 0.8659230251854478], reported [0.7893435155114101, 0.8659230254332007], tolerance 1e-06"
+  },
+  {
+   "name": "s2: type date n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: type date recall",
+   "ok": true,
+   "detail": "recomputed 0.8783783783783784, reported 0.8783783783783784, tolerance 1e-09"
+  },
+  {
+   "name": "s2: type date Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8159442304391774, 0.9216672287095263], reported [0.8159442298722387, 0.9216672289820748], tolerance 1e-06"
+  },
+  {
+   "name": "s2: type entity n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: type entity recall",
+   "ok": true,
+   "detail": "recomputed 0.6162988115449916, reported 0.6162988115449916, tolerance 1e-09"
+  },
+  {
+   "name": "s2: type entity Wilson",
+   "ok": true,
+   "detail": "recomputed [0.5763934457589814, 0.6546970050885796], reported [0.5763934454402333, 0.6546970053837051], tolerance 1e-06"
+  },
+  {
+   "name": "s2: type negation n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: type negation recall",
+   "ok": true,
+   "detail": "recomputed 0.9206081081081081, reported 0.9206081081081081, tolerance 1e-09"
+  },
+  {
+   "name": "s2: type negation Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8960202603500611, 0.939772537595982], reported [0.8960202601334798, 0.9397725377275566], tolerance 1e-06"
+  },
+  {
+   "name": "s2: gap_macro",
+   "ok": true,
+   "detail": "recomputed 0.07091057125012983, reported 0.07091057125012983, tolerance 1e-09"
+  },
+  {
+   "name": "s2: gap_natural",
+   "ok": true,
+   "detail": "recomputed -0.009401055227633175, reported -0.009401055227633178, tolerance 1e-09"
+  },
+  {
+   "name": "s2: primary gap is the macro gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: gap_macro_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.013263084822094753, 0.12874433380314101], reported [0.012370760717313785, 0.1291088090056426], tolerance 0.01"
+  },
+  {
+   "name": "s2: gap_natural_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [-0.06198784597744622, 0.04201885875943867], reported [-0.0641767827279627, 0.044157113186447175], tolerance 0.01"
+  },
+  {
+   "name": "s2: gap_macro_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.029394880449876492, reported 0.029701824803526948, tolerance 0.002"
+  },
+  {
+   "name": "s2: gap_natural_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.026610160805283924, reported 0.02747898732469679, tolerance 0.002"
+  },
+  {
+   "name": "s2: true misses",
+   "ok": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "name": "s2: misses mills",
+   "ok": true,
+   "detail": "recomputed 144.86407255637354, reported 144.8640725563736, tolerance 1e-09"
+  },
+  {
+   "name": "s2: misses probability",
+   "ok": true,
+   "detail": "recomputed 78.03956997394562, reported 78.03956997394562, tolerance 1e-09"
+  },
+  {
+   "name": "s2: misses mills_ratio",
+   "ok": true,
+   "detail": "recomputed 1.0574019894625806, reported 1.057401989462581, tolerance 1e-09"
+  },
+  {
+   "name": "s2: misses probability_ratio",
+   "ok": true,
+   "detail": "recomputed 0.569631897620041, reported 0.569631897620041, tolerance 1e-09"
+  },
+  {
+   "name": "s2: misses mills_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7889739354197743, 1.4327061227474656], reported [0.7852948177027612, 1.4471321475104024], tolerance 0.05"
+  },
+  {
+   "name": "s2: misses probability_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.48799366883735124, 0.6745550692856344], reported [0.48575525536519915, 0.6821644169217674], tolerance 0.05"
+  },
+  {
+   "name": "s2: avg_bacc",
+   "ok": true,
+   "detail": "recomputed 0.7236407181573883, reported 0.7236407181573883, tolerance 1e-09"
+  },
+  {
+   "name": "s2: decision rule from own interval equals the one from the reported interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: AggreFact-CNN n",
+   "ok": true,
+   "detail": "recomputed 559, reported 559"
+  },
+  {
+   "name": "s3: AggreFact-CNN n_unsupported",
+   "ok": true,
+   "detail": "recomputed 57, reported 57"
+  },
+  {
+   "name": "s3: AggreFact-CNN seeded_n",
+   "ok": true,
+   "detail": "recomputed 1147, reported 1147"
+  },
+  {
+   "name": "s3: AggreFact-CNN true_misses",
+   "ok": true,
+   "detail": "recomputed 28, reported 28"
+  },
+  {
+   "name": "s3: AggreFact-CNN bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6996050884182567, reported 0.6996050884182567, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.5087719298245614, reported 0.5087719298245614, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8020924149956408, reported 0.8020924149956408, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 7.155434782608694, reported 7.155434782608694, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 42.55546247959137, reported 42.55546247959137, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-CNN natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.3825989849761273, 0.6338371758159258], reported [0.38259898403961834, 0.6338371767360632], tolerance 1e-06"
+  },
+  {
+   "name": "s3: AggreFact-CNN seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.7780431101165762, 0.8241249771455391], reported [0.7780431099192373, 0.8241249773111687], tolerance 1e-06"
+  },
+  {
+   "name": "s3: AggreFact-CNN bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.63366565823249, 0.765803606075755], reported [0.6351322530582251, 0.7637802760534286], tolerance 0.01"
+  },
+  {
+   "name": "s3: AggreFact-XSum n",
+   "ok": true,
+   "detail": "recomputed 558, reported 558"
+  },
+  {
+   "name": "s3: AggreFact-XSum n_unsupported",
+   "ok": true,
+   "detail": "recomputed 273, reported 273"
+  },
+  {
+   "name": "s3: AggreFact-XSum seeded_n",
+   "ok": true,
+   "detail": "recomputed 429, reported 429"
+  },
+  {
+   "name": "s3: AggreFact-XSum true_misses",
+   "ok": true,
+   "detail": "recomputed 84, reported 84"
+  },
+  {
+   "name": "s3: AggreFact-XSum bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7426450742240216, reported 0.7426450742240216, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-XSum natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6923076923076923, reported 0.6923076923076923, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-XSum seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7552447552447552, reported 0.7552447552447552, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-XSum mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 61.25, reported 61.25, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-XSum probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 27.297324776649475, reported 27.297324776649475, tolerance 1e-09"
+  },
+  {
+   "name": "s3: AggreFact-XSum natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6352061459243494, 0.7440723062528833], reported [0.6352061454584157, 0.7440723066357913], tolerance 1e-06"
+  },
+  {
+   "name": "s3: AggreFact-XSum seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.712412575208854, 0.7935463516385887], reported [0.7124125748552991, 0.7935463519213045], tolerance 1e-06"
+  },
+  {
+   "name": "s3: AggreFact-XSum bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7050647407880923, 0.7793149410872646], reported [0.7037985648055637, 0.7792121657558653], tolerance 0.01"
+  },
+  {
+   "name": "s3: WiCE n",
+   "ok": true,
+   "detail": "recomputed 358, reported 358"
+  },
+  {
+   "name": "s3: WiCE n_unsupported",
+   "ok": true,
+   "detail": "recomputed 247, reported 247"
+  },
+  {
+   "name": "s3: WiCE seeded_n",
+   "ok": true,
+   "detail": "recomputed 120, reported 120"
+  },
+  {
+   "name": "s3: WiCE true_misses",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "s3: WiCE bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7286719918298865, reported 0.7286719918298865, tolerance 1e-09"
+  },
+  {
+   "name": "s3: WiCE natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8987854251012146, reported 0.8987854251012146, tolerance 1e-09"
+  },
+  {
+   "name": "s3: WiCE seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7833333333333333, reported 0.7833333333333333, tolerance 1e-09"
+  },
+  {
+   "name": "s3: WiCE mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 61.404255319148945, reported 61.404255319148945, tolerance 1e-09"
+  },
+  {
+   "name": "s3: WiCE probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 8.186782717704773, reported 8.186782717704773, tolerance 1e-09"
+  },
+  {
+   "name": "s3: WiCE natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.8548571428944114, 0.930499476087856], reported [0.8548571424981234, 0.9304994762944064], tolerance 1e-06"
+  },
+  {
+   "name": "s3: WiCE seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.7014563746709164, 0.8476327643584851], reported [0.7014563739698626, 0.8476327647908416], tolerance 1e-06"
+  },
+  {
+   "name": "s3: WiCE bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6783388016199774, 0.7798668067338709], reported [0.6779007267696365, 0.7775169638013308], tolerance 0.01"
+  },
+  {
+   "name": "s3: type number n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: type number recall",
+   "ok": true,
+   "detail": "recomputed 0.8256130790190735, reported 0.8256130790190735, tolerance 1e-09"
+  },
+  {
+   "name": "s3: type number Wilson",
+   "ok": true,
+   "detail": "recomputed [0.7834742776220693, 0.8610059829184844], reported [0.7834742772645062, 0.8610059831707284], tolerance 1e-06"
+  },
+  {
+   "name": "s3: type date n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: type date recall",
+   "ok": true,
+   "detail": "recomputed 0.8783783783783784, reported 0.8783783783783784, tolerance 1e-09"
+  },
+  {
+   "name": "s3: type date Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8159442304391774, 0.9216672287095263], reported [0.8159442298722387, 0.9216672289820748], tolerance 1e-06"
+  },
+  {
+   "name": "s3: type entity n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: type entity recall",
+   "ok": true,
+   "detail": "recomputed 0.6112054329371817, reported 0.6112054329371817, tolerance 1e-09"
+  },
+  {
+   "name": "s3: type entity Wilson",
+   "ok": true,
+   "detail": "recomputed [0.5712379182750467, 0.6497317829003584], reported [0.57123791795608, 0.6497317831967369], tolerance 1e-06"
+  },
+  {
+   "name": "s3: type negation n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: type negation recall",
+   "ok": true,
+   "detail": "recomputed 0.9206081081081081, reported 0.9206081081081081, tolerance 1e-09"
+  },
+  {
+   "name": "s3: type negation Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8960202603500611, 0.939772537595982], reported [0.8960202601334798, 0.9397725377275566], tolerance 1e-06"
+  },
+  {
+   "name": "s3: gap_macro",
+   "ok": true,
+   "detail": "recomputed 0.08026848544675365, reported 0.08026848544675365, tolerance 1e-09"
+  },
+  {
+   "name": "s3: gap_natural",
+   "ok": true,
+   "detail": "recomputed 0.009331748994632615, reported 0.009331748994632615, tolerance 1e-09"
+  },
+  {
+   "name": "s3: primary gap is the macro gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: gap_macro_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.0218447077478788, 0.1395387597637226], reported [0.021447460238637594, 0.13887694251487723], tolerance 0.01"
+  },
+  {
+   "name": "s3: gap_natural_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [-0.043890048872152844, 0.06088253155054232], reported [-0.04401804216441131, 0.06113168577245131], tolerance 0.01"
+  },
+  {
+   "name": "s3: gap_macro_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.02967860513760573, reported 0.029627284992875844, tolerance 0.002"
+  },
+  {
+   "name": "s3: gap_natural_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.02660241359479661, reported 0.026851494784382906, tolerance 0.002"
+  },
+  {
+   "name": "s3: true misses",
+   "ok": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "name": "s3: misses mills",
+   "ok": true,
+   "detail": "recomputed 129.80969010175764, reported 129.80969010175764, tolerance 1e-09"
+  },
+  {
+   "name": "s3: misses probability",
+   "ok": true,
+   "detail": "recomputed 78.03956997394562, reported 78.03956997394562, tolerance 1e-09"
+  },
+  {
+   "name": "s3: misses mills_ratio",
+   "ok": true,
+   "detail": "recomputed 0.9475159861442164, reported 0.9475159861442164, tolerance 1e-09"
+  },
+  {
+   "name": "s3: misses probability_ratio",
+   "ok": true,
+   "detail": "recomputed 0.569631897620041, reported 0.569631897620041, tolerance 1e-09"
+  },
+  {
+   "name": "s3: misses mills_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6955012830773598, 1.3026518610714772], reported [0.6867932841254706, 1.3017529966158132], tolerance 0.05"
+  },
+  {
+   "name": "s3: misses probability_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.48799366883735124, 0.6745550692856344], reported [0.4856035603710605, 0.6762252458426388], tolerance 0.05"
+  },
+  {
+   "name": "s3: avg_bacc",
+   "ok": true,
+   "detail": "recomputed 0.7236407181573883, reported 0.7236407181573883, tolerance 1e-09"
+  },
+  {
+   "name": "s3: decision rule from own interval equals the one from the reported interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: AggreFact-CNN n",
+   "ok": true,
+   "detail": "recomputed 559, reported 559"
+  },
+  {
+   "name": "s4: AggreFact-CNN n_unsupported",
+   "ok": true,
+   "detail": "recomputed 57, reported 57"
+  },
+  {
+   "name": "s4: AggreFact-CNN seeded_n",
+   "ok": true,
+   "detail": "recomputed 1147, reported 1147"
+  },
+  {
+   "name": "s4: AggreFact-CNN true_misses",
+   "ok": true,
+   "detail": "recomputed 28, reported 28"
+  },
+  {
+   "name": "s4: AggreFact-CNN bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6996050884182567, reported 0.6996050884182567, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.5087719298245614, reported 0.5087719298245614, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8055797733217088, reported 0.8055797733217088, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 6.998917748917748, reported 6.998917748917748, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 42.55546247959137, reported 42.55546247959137, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-CNN natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.3825989849761273, 0.6338371758159258], reported [0.38259898403961834, 0.6338371767360632], tolerance 1e-06"
+  },
+  {
+   "name": "s4: AggreFact-CNN seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.781672329618887, 0.8274471929940177], reported [0.7816723294225614, 0.8274471931582679], tolerance 1e-06"
+  },
+  {
+   "name": "s4: AggreFact-CNN bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.63366565823249, 0.765803606075755], reported [0.6337019088700825, 0.7656032733933837], tolerance 0.01"
+  },
+  {
+   "name": "s4: AggreFact-XSum n",
+   "ok": true,
+   "detail": "recomputed 558, reported 558"
+  },
+  {
+   "name": "s4: AggreFact-XSum n_unsupported",
+   "ok": true,
+   "detail": "recomputed 273, reported 273"
+  },
+  {
+   "name": "s4: AggreFact-XSum seeded_n",
+   "ok": true,
+   "detail": "recomputed 429, reported 429"
+  },
+  {
+   "name": "s4: AggreFact-XSum true_misses",
+   "ok": true,
+   "detail": "recomputed 84, reported 84"
+  },
+  {
+   "name": "s4: AggreFact-XSum bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7426450742240216, reported 0.7426450742240216, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-XSum natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.6923076923076923, reported 0.6923076923076923, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-XSum seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7389277389277389, reported 0.7389277389277389, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-XSum mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 66.77602523659309, reported 66.77602523659306, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-XSum probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 27.297324776649475, reported 27.297324776649475, tolerance 1e-09"
+  },
+  {
+   "name": "s4: AggreFact-XSum natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6352061459243494, 0.7440723062528833], reported [0.6352061454584157, 0.7440723066357913], tolerance 1e-06"
+  },
+  {
+   "name": "s4: AggreFact-XSum seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.6953753886092211, 0.7782391319557367], reported [0.6953753882513085, 0.7782391322473388], tolerance 1e-06"
+  },
+  {
+   "name": "s4: AggreFact-XSum bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.7050647407880923, 0.7793149410872646], reported [0.7049166326852497, 0.7782939153043709], tolerance 0.01"
+  },
+  {
+   "name": "s4: WiCE n",
+   "ok": true,
+   "detail": "recomputed 358, reported 358"
+  },
+  {
+   "name": "s4: WiCE n_unsupported",
+   "ok": true,
+   "detail": "recomputed 247, reported 247"
+  },
+  {
+   "name": "s4: WiCE seeded_n",
+   "ok": true,
+   "detail": "recomputed 120, reported 120"
+  },
+  {
+   "name": "s4: WiCE true_misses",
+   "ok": true,
+   "detail": "recomputed 25, reported 25"
+  },
+  {
+   "name": "s4: WiCE bacc (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.7286719918298865, reported 0.7286719918298865, tolerance 1e-09"
+  },
+  {
+   "name": "s4: WiCE natural_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.8987854251012146, reported 0.8987854251012146, tolerance 1e-09"
+  },
+  {
+   "name": "s4: WiCE seeded_recall (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 0.75, reported 0.75, tolerance 1e-09"
+  },
+  {
+   "name": "s4: WiCE mills_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 74.0, reported 74.0, tolerance 1e-09"
+  },
+  {
+   "name": "s4: WiCE probability_estimated_misses (scikit-learn where it applies)",
+   "ok": true,
+   "detail": "recomputed 8.186782717704773, reported 8.186782717704773, tolerance 1e-09"
+  },
+  {
+   "name": "s4: WiCE natural_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.8548571428944114, 0.930499476087856], reported [0.8548571424981234, 0.9304994762944064], tolerance 1e-06"
+  },
+  {
+   "name": "s4: WiCE seeded_recall_wilson",
+   "ok": true,
+   "detail": "recomputed [0.665588633358744, 0.8189017834319043], reported [0.6655886326483037, 0.8189017839052589], tolerance 1e-06"
+  },
+  {
+   "name": "s4: WiCE bacc_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.6783388016199774, 0.7798668067338709], reported [0.6784931990845546, 0.7779944684774129], tolerance 0.01"
+  },
+  {
+   "name": "s4: type number n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: type number recall",
+   "ok": true,
+   "detail": "recomputed 0.8256130790190735, reported 0.8256130790190735, tolerance 1e-09"
+  },
+  {
+   "name": "s4: type number Wilson",
+   "ok": true,
+   "detail": "recomputed [0.7834742776220693, 0.8610059829184844], reported [0.7834742772645062, 0.8610059831707284], tolerance 1e-06"
+  },
+  {
+   "name": "s4: type date n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: type date recall",
+   "ok": true,
+   "detail": "recomputed 0.8918918918918919, reported 0.8918918918918919, tolerance 1e-09"
+  },
+  {
+   "name": "s4: type date Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8316021691644995, 0.9323525563823722], reported [0.8316021686097448, 0.9323525566322228], tolerance 1e-06"
+  },
+  {
+   "name": "s4: type entity n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: type entity recall",
+   "ok": true,
+   "detail": "recomputed 0.5959252971137521, reported 0.5959252971137521, tolerance 1e-09"
+  },
+  {
+   "name": "s4: type entity Wilson",
+   "ok": true,
+   "detail": "recomputed [0.5557980670724069, 0.6348093850865303], reported [0.5557980667529916, 0.6348093853864611], tolerance 1e-06"
+  },
+  {
+   "name": "s4: type negation n and reported flag (n at least 20)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: type negation recall",
+   "ok": true,
+   "detail": "recomputed 0.9206081081081081, reported 0.9206081081081081, tolerance 1e-09"
+  },
+  {
+   "name": "s4: type negation Wilson",
+   "ok": true,
+   "detail": "recomputed [0.8960202603500611, 0.939772537595982], reported [0.8960202601334798, 0.9397725377275566], tolerance 1e-06"
+  },
+  {
+   "name": "s4: gap_macro",
+   "ok": true,
+   "detail": "recomputed 0.06488082167199312, reported 0.06488082167199312, tolerance 1e-09"
+  },
+  {
+   "name": "s4: gap_natural",
+   "ok": true,
+   "detail": "recomputed -0.012313137250242445, reported -0.012313137250242441, tolerance 1e-09"
+  },
+  {
+   "name": "s4: primary gap is the macro gap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: gap_macro_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.0062395817595597555, 0.12238725059253368], reported [0.007750142768539997, 0.12290858765872605], tolerance 0.01"
+  },
+  {
+   "name": "s4: gap_natural_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [-0.06502061282066285, 0.03857100321450482], reported [-0.06601777574343268, 0.03972485940365024], tolerance 0.01"
+  },
+  {
+   "name": "s4: gap_macro_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.02949642862277632, reported 0.02971293902836569, tolerance 0.002"
+  },
+  {
+   "name": "s4: gap_natural_boot_sd against own bootstrap",
+   "ok": true,
+   "detail": "recomputed 0.026550801399187425, reported 0.02717904637152826, tolerance 0.002"
+  },
+  {
+   "name": "s4: true misses",
+   "ok": true,
+   "detail": "137 vs 137"
+  },
+  {
+   "name": "s4: misses mills",
+   "ok": true,
+   "detail": "recomputed 147.77494298551085, reported 147.7749429855108, tolerance 1e-09"
+  },
+  {
+   "name": "s4: misses probability",
+   "ok": true,
+   "detail": "recomputed 78.03956997394562, reported 78.03956997394562, tolerance 1e-09"
+  },
+  {
+   "name": "s4: misses mills_ratio",
+   "ok": true,
+   "detail": "recomputed 1.078649218872342, reported 1.0786492188723416, tolerance 1e-09"
+  },
+  {
+   "name": "s4: misses probability_ratio",
+   "ok": true,
+   "detail": "recomputed 0.569631897620041, reported 0.569631897620041, tolerance 1e-09"
+  },
+  {
+   "name": "s4: misses mills_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.8033637022239873, 1.462920261546499], reported [0.799860227406756, 1.462685225593529], tolerance 0.05"
+  },
+  {
+   "name": "s4: misses probability_ratio_ci95 against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.48799366883735124, 0.6745550692856344], reported [0.4856449875711865, 0.6773799622172977], tolerance 0.05"
+  },
+  {
+   "name": "s4: avg_bacc",
+   "ok": true,
+   "detail": "recomputed 0.7236407181573883, reported 0.7236407181573883, tolerance 1e-09"
+  },
+  {
+   "name": "s4: decision rule from own interval equals the one from the reported interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary seed is 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed spread min and max",
+   "ok": true,
+   "detail": "recomputed [0.06358391795573455, 0.08026848544675365], reported [0.06358391795573455, 0.08026848544675365], tolerance 1e-09"
+  },
+  {
+   "name": "seed spread mean",
+   "ok": true,
+   "detail": "recomputed 0.06966059580660597, reported 0.06966059580660597, tolerance 1e-09"
+  },
+  {
+   "name": "seed spread entries",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "reproduction AggreFact-CNN: ours, reported, diff and within flag",
+   "ok": true,
+   "detail": "69.9605: {'ours': 69.96, 'reported': 69.9, 'diff': 0.06, 'within': True}"
+  },
+  {
+   "name": "reproduction AggreFact-XSum: ours, reported, diff and within flag",
+   "ok": true,
+   "detail": "74.2645: {'ours': 74.26, 'reported': 74.3, 'diff': -0.04, 'within': True}"
+  },
+  {
+   "name": "reproduction WiCE: ours, reported, diff and within flag",
+   "ok": true,
+   "detail": "72.8672: {'ours': 72.87, 'reported': 72.2, 'diff': 0.67, 'within': True}"
+  },
+  {
+   "name": "reproduction mean: ours, reported, diff and within flag",
+   "ok": true,
+   "detail": "72.3641: {'ours': 72.36, 'reported': 72.1, 'diff': 0.26, 'within': True}"
+  },
+  {
+   "name": "upstream: clone commit, model hash and Inferencer settings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream: samples redrawn from seed 3840 equal the scored samples",
+   "ok": true,
+   "detail": "{\"base-random\": 50, \"seeded-random\": 50, \"base-near\": 10, \"seeded-near\": 10}"
+  },
+  {
+   "name": "upstream base-random@mps: rows are the sample, in order",
+   "ok": true,
+   "detail": "50 rows"
+  },
+  {
+   "name": "upstream base-random@mps: every score within 0.001 of the first run",
+   "ok": true,
+   "detail": "max abs difference 3.099e-06"
+  },
+  {
+   "name": "upstream base-random@mps: chunk counts equal the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-random@mps: accept or reject decision equal to the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-random@mps: score is the maximum over chunks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-random@mps: rows are the sample, in order",
+   "ok": true,
+   "detail": "50 rows"
+  },
+  {
+   "name": "upstream seeded-random@mps: every score within 0.001 of the first run",
+   "ok": true,
+   "detail": "max abs difference 1.460e-06"
+  },
+  {
+   "name": "upstream seeded-random@mps: chunk counts equal the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-random@mps: accept or reject decision equal to the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-random@mps: score is the maximum over chunks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-near@mps: rows are the sample, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "upstream base-near@mps: every score within 0.001 of the first run",
+   "ok": true,
+   "detail": "max abs difference 3.159e-06"
+  },
+  {
+   "name": "upstream base-near@mps: chunk counts equal the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-near@mps: accept or reject decision equal to the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-near@mps: score is the maximum over chunks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-near@mps: rows are the sample, in order",
+   "ok": true,
+   "detail": "10 rows"
+  },
+  {
+   "name": "upstream seeded-near@mps: every score within 0.001 of the first run",
+   "ok": true,
+   "detail": "max abs difference 4.441e-06"
+  },
+  {
+   "name": "upstream seeded-near@mps: chunk counts equal the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-near@mps: accept or reject decision equal to the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream seeded-near@mps: score is the maximum over chunks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-random@cpu: rows are the sample, in order",
+   "ok": true,
+   "detail": "50 rows"
+  },
+  {
+   "name": "upstream base-random@cpu: every score within 0.001 of the first run",
+   "ok": true,
+   "detail": "max abs difference 3.606e-06"
+  },
+  {
+   "name": "upstream base-random@cpu: chunk counts equal the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-random@cpu: accept or reject decision equal to the first run",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream base-random@cpu: score is the maximum over chunks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "upstream: CPU and MPS scores agree within 1e-3",
+   "ok": true,
+   "detail": "max abs difference 3.129e-06"
+  },
+  {
+   "name": "audit sheet: 200 rows, 50 per edit type",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit sheet: unmarked copy carries no marks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit sheet: marked copy has the same uids and edit types in the same order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit sheet: every mark and borderline flag is a boolean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit sheet: draw reproduced from seed 20261209 over the seed-0 edits in file order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "audit number: n, valid and borderline counts",
+   "ok": true,
+   "detail": "recomputed (50, 50, 2, 0)"
+  },
+  {
+   "name": "audit number: share",
+   "ok": true,
+   "detail": "recomputed 1.0, reported 1.0, tolerance 1e-09"
+  },
+  {
+   "name": "audit number: Wilson 95%",
+   "ok": true,
+   "detail": "recomputed [0.9286524008666414, 1.0], reported [0.9286523998213857, 0.9999999999999999], tolerance 1e-06"
+  },
+  {
+   "name": "audit number: share range if borderline marks flip",
+   "ok": true,
+   "detail": "recomputed [0.96, 1.0], reported [0.96, 1.0], tolerance 1e-09"
+  },
+  {
+   "name": "audit date: n, valid and borderline counts",
+   "ok": true,
+   "detail": "recomputed (50, 50, 3, 0)"
+  },
+  {
+   "name": "audit date: share",
+   "ok": true,
+   "detail": "recomputed 1.0, reported 1.0, tolerance 1e-09"
+  },
+  {
+   "name": "audit date: Wilson 95%",
+   "ok": true,
+   "detail": "recomputed [0.9286524008666414, 1.0], reported [0.9286523998213857, 0.9999999999999999], tolerance 1e-06"
+  },
+  {
+   "name": "audit date: share range if borderline marks flip",
+   "ok": true,
+   "detail": "recomputed [0.94, 1.0], reported [0.94, 1.0], tolerance 1e-09"
+  },
+  {
+   "name": "audit entity: n, valid and borderline counts",
+   "ok": true,
+   "detail": "recomputed (50, 39, 5, 4)"
+  },
+  {
+   "name": "audit entity: share",
+   "ok": true,
+   "detail": "recomputed 0.78, reported 0.78, tolerance 1e-09"
+  },
+  {
+   "name": "audit entity: Wilson 95%",
+   "ok": true,
+   "detail": "recomputed [0.6475845041874634, 0.8724608402978559], reported [0.6475845030451719, 0.8724608408548042], tolerance 1e-06"
+  },
+  {
+   "name": "audit entity: share range if borderline marks flip",
+   "ok": true,
+   "detail": "recomputed [0.68, 0.86], reported [0.68, 0.86], tolerance 1e-09"
+  },
+  {
+   "name": "audit negation: n, valid and borderline counts",
+   "ok": true,
+   "detail": "recomputed (50, 47, 2, 3)"
+  },
+  {
+   "name": "audit negation: share",
+   "ok": true,
+   "detail": "recomputed 0.94, reported 0.94, tolerance 1e-09"
+  },
+  {
+   "name": "audit negation: Wilson 95%",
+   "ok": true,
+   "detail": "recomputed [0.8378290831116182, 0.979385029651026], reported [0.8378290820312557, 0.9793850298115638], tolerance 1e-06"
+  },
+  {
+   "name": "audit negation: share range if borderline marks flip",
+   "ok": true,
+   "detail": "recomputed [0.9, 1.0], reported [0.9, 1.0], tolerance 1e-09"
+  },
+  {
+   "name": "audit: types below 80% validity",
+   "ok": true,
+   "detail": "recomputed ['entity'], reported ['entity']"
+  },
+  {
+   "name": "sensitivity: macro gap without dropped types",
+   "ok": true,
+   "detail": "recomputed 0.1587199910733604, reported 0.1587199910733604, tolerance 1e-09"
+  },
+  {
+   "name": "sensitivity: natural-count-weighted gap without dropped types",
+   "ok": true,
+   "detail": "recomputed 0.08559352831347161, reported 0.08559352831347163, tolerance 1e-09"
+  },
+  {
+   "name": "sensitivity: macro interval against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.09877146411131739, 0.2190796776855324], reported [0.09874907168893957, 0.217259464909007], tolerance 0.01"
+  },
+  {
+   "name": "sensitivity: weighted interval against own bootstrap",
+   "ok": true,
+   "detail": "recomputed [0.029933531078821334, 0.13872151871019825], reported [0.02958884751662342, 0.13987669856340498], tolerance 0.01"
+  },
+  {
+   "name": "sensitivity AggreFact-CNN: natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sensitivity AggreFact-CNN: gap",
+   "ok": true,
+   "detail": "recomputed 0.38258932671994117, reported 0.38258932671994117, tolerance 1e-09"
+  },
+  {
+   "name": "sensitivity AggreFact-XSum: natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sensitivity AggreFact-XSum: gap",
+   "ok": true,
+   "detail": "recomputed 0.17184325108853415, reported 0.17184325108853415, tolerance 1e-09"
+  },
+  {
+   "name": "sensitivity WiCE: natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sensitivity WiCE: gap",
+   "ok": true,
+   "detail": "recomputed -0.07827260458839413, reported -0.07827260458839413, tolerance 1e-09"
+  },
+  {
+   "name": "s0: seeded rows = sum of per-dataset counts = sum of per-type counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: seeded rows = sum of per-dataset counts = sum of per-type counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: seeded rows = sum of per-dataset counts = sum of per-type counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: seeded rows = sum of per-dataset counts = sum of per-type counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: seeded rows = sum of per-dataset counts = sum of per-type counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validator: same primary gap",
+   "ok": true,
+   "detail": "recomputed 0.06358391795573455, reported 0.06358391795573455, tolerance 1e-09"
+  },
+  {
+   "name": "first validator: same weighted gap",
+   "ok": true,
+   "detail": "recomputed -0.012571242471449364, reported -0.012571242471449364, tolerance 1e-09"
+  },
+  {
+   "name": "first validator: same true misses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validator AggreFact-CNN: same natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validator AggreFact-CNN: same gap",
+   "ok": true,
+   "detail": "recomputed 0.29157680600804536, reported 0.29157680600804536, tolerance 1e-09"
+  },
+  {
+   "name": "first validator AggreFact-CNN: gap interval within 1 point (different random streams)",
+   "ok": true,
+   "detail": "recomputed [0.15720288725353063, 0.4243037352161598], reported [0.16121177671469536, 0.4273909483842439], tolerance 0.01"
+  },
+  {
+   "name": "first validator AggreFact-XSum: same natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validator AggreFact-XSum: same gap",
+   "ok": true,
+   "detail": "recomputed 0.03962703962703962, reported 0.03962703962703962, tolerance 1e-09"
+  },
+  {
+   "name": "first validator AggreFact-XSum: gap interval within 1 point (different random streams)",
+   "ok": true,
+   "detail": "recomputed [-0.030718521454379748, 0.10846525158350304], reported [-0.030660433810141826, 0.10981244577267904], tolerance 0.01"
+  },
+  {
+   "name": "first validator WiCE: same natural and seeded counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "first validator WiCE: same gap",
+   "ok": true,
+   "detail": "recomputed -0.14045209176788132, reported -0.14045209176788132, tolerance 1e-09"
+  },
+  {
+   "name": "first validator WiCE: gap interval within 1 point (different random streams)",
+   "ok": true,
+   "detail": "recomputed [-0.23035149600765256, -0.05603082388418276], reported [-0.23146386400088492, -0.05603384744702477], tolerance 0.01"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two base rows",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "base uids, order, datasets, labels and clusters equal the public test splits (csv reader)"
+   ]
+  },
+  {
+   "name": "score change: a caught natural error moved above 0.5",
+   "rejected": true,
+   "n_failed": 84,
+   "failed_checks": [
+    "s0: AggreFact-CNN true_misses",
+    "s0: AggreFact-CNN bacc (scikit-learn where it applies)",
+    "s0: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+    "s0: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+    "s0: AggreFact-CNN probability_estimated_misses (scikit-learn where it applies)",
+    "s0: AggreFact-CNN natural_recall_wilson"
+   ]
+  },
+  {
+   "name": "score change: one upstream score plus 0.002",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "upstream seeded-random@mps: every score within 0.001 of the first run"
+   ]
+  },
+  {
+   "name": "score change: a cross-checked first-run seeded score plus 0.002 (no threshold crossing)",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "upstream seeded-random@mps: every score within 0.001 of the first run"
+   ]
+  },
+  {
+   "name": "membership change: drop one upstream row",
+   "rejected": true,
+   "n_failed": 2,
+   "failed_checks": [
+    "upstream base-random@mps: rows are the sample, in order",
+    "upstream: CPU and MPS scores agree within 1e-3"
+   ]
+  },
+  {
+   "name": "membership change: one seed-0 number edit relabelled as a date edit",
+   "rejected": true,
+   "n_failed": 9,
+   "failed_checks": [
+    "s0: type number n and reported flag (n at least 20)",
+    "s0: type number recall",
+    "s0: type number Wilson",
+    "s0: type date n and reported flag (n at least 20)",
+    "s0: type date recall",
+    "s0: type date Wilson"
+   ]
+  },
+  {
+   "name": "membership change: drop one seed-3 edit",
+   "rejected": true,
+   "n_failed": 14,
+   "failed_checks": [
+    "s3: AggreFact-CNN seeded_n",
+    "s3: AggreFact-CNN seeded_recall (scikit-learn where it applies)",
+    "s3: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)",
+    "s3: AggreFact-CNN seeded_recall_wilson",
+    "s3: type number n and reported flag (n at least 20)",
+    "s3: type number recall"
+   ]
+  },
+  {
+   "name": "label flip: one base label 0 to 1",
+   "rejected": true,
+   "n_failed": 65,
+   "failed_checks": [
+    "base uids, order, datasets, labels and clusters equal the public test splits (csv reader)",
+    "natural errors 57 / 273 / 247",
+    "s0: AggreFact-CNN n_unsupported",
+    "s0: AggreFact-CNN bacc (scikit-learn where it applies)",
+    "s0: AggreFact-CNN natural_recall (scikit-learn where it applies)",
+    "s0: AggreFact-CNN mills_estimated_misses (scikit-learn where it applies)"
+   ]
+  },
+  {
+   "name": "audit mark flip: an invalid entity edit marked valid",
+   "rejected": true,
+   "n_failed": 15,
+   "failed_checks": [
+    "audit entity: n, valid and borderline counts",
+    "audit entity: share",
+    "audit entity: Wilson 95%",
+    "audit entity: share range if borderline marks flip",
+    "audit: types below 80% validity",
+    "sensitivity: macro gap without dropped types"
+   ]
+  },
+  {
+   "name": "split change: a CNN row tagged as XSum",
+   "rejected": true,
+   "n_failed": 45,
+   "failed_checks": [
+    "base uids, order, datasets, labels and clusters equal the public test splits (csv reader)",
+    "split sizes 559 / 558 / 358",
+    "s0: every seeded cluster is its source's cluster and every source an accepted supported claim",
+    "s1: every seeded cluster is its source's cluster and every source an accepted supported claim",
+    "s2: every seeded cluster is its source's cluster and every source an accepted supported claim",
+    "s3: every seeded cluster is its source's cluster and every source an accepted supported claim"
+   ]
+  },
+  {
+   "name": "cluster change: a WiCE row moved to another document",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "base uids, order, datasets, labels and clusters equal the public test splits (csv reader)"
+   ]
+  },
+  {
+   "name": "summary change: seed-3 macro interval upper end plus 0.02",
+   "rejected": true,
+   "n_failed": 2,
+   "failed_checks": [
+    "s3: primary gap is the macro gap",
+    "s3: gap_macro_ci95 against own bootstrap"
+   ]
+  },
+  {
+   "name": "summary change: AggreFact-XSum BAcc interval lower end minus 0.02",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: AggreFact-XSum bacc_ci95 against own bootstrap"
+   ]
+  },
+  {
+   "name": "summary change: WiCE seeded-recall Wilson upper end plus 0.001",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: WiCE seeded_recall_wilson"
+   ]
+  },
+  {
+   "name": "sensitivity change: entity-free macro gap plus 0.001",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "sensitivity: macro gap without dropped types"
+   ]
+  },
+  {
+   "name": "sample change: a base-random uid replaced by another WiCE claim",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "upstream: samples redrawn from seed 3840 equal the scored samples"
+   ]
+  }
+ ],
+ "notes": [
+  "BAcc, natural and seeded recall, per-type recall and the confusion counts come from scikit-learn (balanced_accuracy_score, recall_score with pos_label 0, confusion_matrix); recall is the share of unsupported claims scored at or below 0.5",
+  "own stratified document-cluster bootstrap: per dataset, multinomial weights over its documents (k draws from k), 10000 resamples, numpy default_rng seed 3840, the same weights for every edit seed; percentile intervals; ends compared with the producer's at 0.01 (gaps, BAcc), 0.05 (miss ratios), SDs at 0.002",
+  "upstream cross-check: validate/upstream_rescore.py ran the upstream Inferencer code (commit b58b9fa) on the local model files; tolerance 1e-3 from PROTOCOL.md, Validation scope",
+  "Wilson ends are compared at 1e-06: this file uses z = 1.959963984540054, and the reported ends back-solve to z = 1.959964",
+  "audit counts are recomputed from the private marked sheet; only counts enter this record. The marks were made by a stage agent, not a human (results/audit-sensitivity.json, auditor field)",
+  "corruption tests run every check except the file-hash checks, which would reject any edit on their own"
+ ],
+ "recomputed": {
+  "scikit_learn": {
+   "AggreFact-CNN": {
+    "balanced_accuracy_score": 0.6996050884182567,
+    "bacc_x100": 69.96050884182567,
+    "table2": 69.9,
+    "confusion": {
+     "tp": 447,
+     "fn": 55,
+     "fp": 28,
+     "tn": 29
+    },
+    "supported_rejection_rate": 0.10956175298804781
+   },
+   "AggreFact-XSum": {
+    "balanced_accuracy_score": 0.7426450742240216,
+    "bacc_x100": 74.26450742240216,
+    "table2": 74.3,
+    "confusion": {
+     "tp": 226,
+     "fn": 59,
+     "fp": 84,
+     "tn": 189
+    },
+    "supported_rejection_rate": 0.20701754385964913
+   },
+   "WiCE": {
+    "balanced_accuracy_score": 0.7286719918298865,
+    "bacc_x100": 72.86719918298866,
+    "table2": 72.2,
+    "confusion": {
+     "tp": 62,
+     "fn": 49,
+     "fp": 25,
+     "tn": 222
+    },
+    "supported_rejection_rate": 0.44144144144144143
+   }
+  },
+  "scikit_learn_mean_bacc_x100": 72.36407181573882,
+  "supported_rejection_rate_note": "share of label-1 claims scored at or below 0.5; a checker rejecting claims at random at this rate would catch natural and seeded errors at this same rate (recall baseline)",
+  "primary_endpoint": 0.06358391795573455,
+  "primary_endpoint_ci95_own_bootstrap": [
+   0.005198540558995671,
+   0.12138608593107014
+  ],
+  "decision": "smaller effect, predicted direction",
+  "per_seed": {
+   "0": {
+    "gap_macro": 0.06358391795573455,
+    "gap_macro_ci95": [
+     0.005198540558995671,
+     0.12138608593107014
+    ],
+    "gap_natural": -0.012571242471449364,
+    "gap_natural_ci95": [
+     -0.06580190952301837,
+     0.038390475473363994
+    ],
+    "per_dataset": {
+     "AggreFact-CNN": {
+      "natural_recall": 0.5087719298245614,
+      "seeded_recall": 0.8003487358326068,
+      "natural_n": 57,
+      "seeded_n": 1147,
+      "gap": 0.29157680600804536,
+      "gap_ci95": [
+       0.15720288725353063,
+       0.4243037352161598
+      ]
+     },
+     "AggreFact-XSum": {
+      "natural_recall": 0.6923076923076923,
+      "seeded_recall": 0.7319347319347319,
+      "natural_n": 273,
+      "seeded_n": 429,
+      "gap": 0.03962703962703962,
+      "gap_ci95": [
+       -0.030718521454379748,
+       0.10846525158350304
+      ]
+     },
+     "WiCE": {
+      "natural_recall": 0.8987854251012146,
+      "seeded_recall": 0.7583333333333333,
+      "natural_n": 247,
+      "seeded_n": 120,
+      "gap": -0.14045209176788132,
+      "gap_ci95": [
+       -0.23035149600765256,
+       -0.05603082388418276
+      ]
+     }
+    }
+   },
+   "1": {
+    "gap_macro": 0.06865918270841871,
+    "gap_macro_ci95": [
+     0.009833281237070201,
+     0.12615121116677844
+    ],
+    "gap_natural": -0.003833755562664811,
+    "gap_natural_ci95": [
+     -0.05607121650442667,
+     0.04724198348817698
+    ],
+    "per_dataset": {
+     "AggreFact-CNN": {
+      "natural_recall": 0.5087719298245614,
+      "seeded_recall": 0.7942458587619878,
+      "natural_n": 57,
+      "seeded_n": 1147,
+      "gap": 0.2854739289374264,
+      "gap_ci95": [
+       0.15096098480043663,
+       0.41773746545332197
+      ]
+     },
+     "AggreFact-XSum": {
+      "natural_recall": 0.6923076923076923,
+      "seeded_recall": 0.7365967365967366,
+      "natural_n": 273,
+      "seeded_n": 429,
+      "gap": 0.044289044289044344,
+      "gap_ci95": [
+       -0.025426335869509136,
+       0.11426835656232276
+      ]
+     },
+     "WiCE": {
+      "natural_recall": 0.8987854251012146,
+      "seeded_recall": 0.775,
+      "natural_n": 247,
+      "seeded_n": 120,
+      "gap": -0.1237854251012146,
+      "gap_ci95": [
+       -0.21265382468971789,
+       -0.03963522122327336
+      ]
+     }
+    }
+   },
+   "2": {
+    "gap_macro": 0.07091057125012983,
+    "gap_macro_ci95": [
+     0.013263084822094753,
+     0.12874433380314101
+    ],
+    "gap_natural": -0.009401055227633175,
+    "gap_natural_ci95": [
+     -0.06198784597744622,
+     0.04201885875943867
+    ],
+    "per_dataset": {
+     "AggreFact-CNN": {
+      "natural_recall": 0.5087719298245614,
+      "seeded_recall": 0.8186573670444638,
+      "natural_n": 57,
+      "seeded_n": 1147,
+      "gap": 0.30988543721990236,
+      "gap_ci95": [
+       0.17485924762999455,
+       0.4429311126005127
+      ]
+     },
+     "AggreFact-XSum": {
+      "natural_recall": 0.6923076923076923,
+      "seeded_recall": 0.7272727272727273,
+      "natural_n": 273,
+      "seeded_n": 429,
+      "gap": 0.034965034965035,
+      "gap_ci95": [
+       -0.03466368618602628,
+       0.10616323058174038
+      ]
+     },
+     "WiCE": {
+      "natural_recall": 0.8987854251012146,
+      "seeded_recall": 0.7666666666666667,
+      "natural_n": 247,
+      "seeded_n": 120,
+      "gap": -0.1321187584345479,
+      "gap_ci95": [
+       -0.22171481678924407,
+       -0.04678362573099415
+      ]
+     }
+    }
+   },
+   "3": {
+    "gap_macro": 0.08026848544675365,
+    "gap_macro_ci95": [
+     0.0218447077478788,
+     0.1395387597637226
+    ],
+    "gap_natural": 0.009331748994632615,
+    "gap_natural_ci95": [
+     -0.043890048872152844,
+     0.06088253155054232
+    ],
+    "per_dataset": {
+     "AggreFact-CNN": {
+      "natural_recall": 0.5087719298245614,
+      "seeded_recall": 0.8020924149956408,
+      "natural_n": 57,
+      "seeded_n": 1147,
+      "gap": 0.29332048517107934,
+      "gap_ci95": [
+       0.15803790694631842,
+       0.4267082879428102
+      ]
+     },
+     "AggreFact-XSum": {
+      "natural_recall": 0.6923076923076923,
+      "seeded_recall": 0.7552447552447552,
+      "natural_n": 273,
+      "seeded_n": 429,
+      "gap": 0.06293706293706292,
+      "gap_ci95": [
+       -0.007303479064940488,
+       0.13139181923969143
+      ]
+     },
+     "WiCE": {
+      "natural_recall": 0.8987854251012146,
+      "seeded_recall": 0.7833333333333333,
+      "natural_n": 247,
+      "seeded_n": 120,
+      "gap": -0.11545209176788129,
+      "gap_ci95": [
+       -0.20451151809591026,
+       -0.030801369732222826
+      ]
+     }
+    }
+   },
+   "4": {
+    "gap_macro": 0.06488082167199312,
+    "gap_macro_ci95": [
+     0.0062395817595597555,
+     0.12238725059253368
+    ],
+    "gap_natural": -0.012313137250242445,
+    "gap_natural_ci95": [
+     -0.06502061282066285,
+     0.03857100321450482
+    ],
+    "per_dataset": {
+     "AggreFact-CNN": {
+      "natural_recall": 0.5087719298245614,
+      "seeded_recall": 0.8055797733217088,
+      "natural_n": 57,
+      "seeded_n": 1147,
+      "gap": 0.2968078434971474,
+      "gap_ci95": [
+       0.1619550207550947,
+       0.4298623994045681
+      ]
+     },
+     "AggreFact-XSum": {
+      "natural_recall": 0.6923076923076923,
+      "seeded_recall": 0.7389277389277389,
+      "natural_n": 273,
+      "seeded_n": 429,
+      "gap": 0.046620046620046596,
+      "gap_ci95": [
+       -0.023688016455638047,
+       0.11637693365191194
+      ]
+     },
+     "WiCE": {
+      "natural_recall": 0.8987854251012146,
+      "seeded_recall": 0.75,
+      "natural_n": 247,
+      "seeded_n": 120,
+      "gap": -0.14878542510121462,
+      "gap_ci95": [
+       -0.23736769157703114,
+       -0.06325110963519726
+      ]
+     }
+    }
+   }
+  },
+  "entity_free_seed0": {
+   "dropped": [
+    "entity"
+   ],
+   "gap_macro": 0.1587199910733604,
+   "gap_macro_ci95": [
+    0.09877146411131739,
+    0.2190796776855324
+   ],
+   "gap_natural": 0.08559352831347161,
+   "gap_natural_ci95": [
+    0.029933531078821334,
+    0.13872151871019825
+   ],
+   "per_dataset": {
+    "AggreFact-CNN": {
+     "natural_n": 57,
+     "seeded_n": 764,
+     "gap": 0.38258932671994117,
+     "gap_ci95": [
+      0.24802900220082202,
+      0.516052419101969
+     ]
+    },
+    "AggreFact-XSum": {
+     "natural_n": 273,
+     "seeded_n": 265,
+     "gap": 0.17184325108853415,
+     "gap_ci95": [
+      0.0984797839617602,
+      0.24360606482699917
+     ]
+    },
+    "WiCE": {
+     "natural_n": 247,
+     "seeded_n": 78,
+     "gap": -0.07827260458839413,
+     "gap_ci95": [
+      -0.1725520456909165,
+      0.011767896291222883
+     ]
+    }
+   }
+  },
+  "audit_validity": {
+   "number": {
+    "n": 50,
+    "valid": 50,
+    "share": 1.0,
+    "wilson95": [
+     0.9286524008666414,
+     1.0
+    ],
+    "borderline_valid": 2,
+    "borderline_invalid": 0
+   },
+   "date": {
+    "n": 50,
+    "valid": 50,
+    "share": 1.0,
+    "wilson95": [
+     0.9286524008666414,
+     1.0
+    ],
+    "borderline_valid": 3,
+    "borderline_invalid": 0
+   },
+   "entity": {
+    "n": 50,
+    "valid": 39,
+    "share": 0.78,
+    "wilson95": [
+     0.6475845041874634,
+     0.8724608402978559
+    ],
+    "borderline_valid": 5,
+    "borderline_invalid": 4
+   },
+   "negation": {
+    "n": 50,
+    "valid": 47,
+    "share": 0.94,
+    "wilson95": [
+     0.8378290831116182,
+     0.979385029651026
+    ],
+    "borderline_valid": 2,
+    "borderline_invalid": 3
+   }
+  },
+  "upstream_crosscheck": {
+   "by_sample": {
+    "base-random@mps": {
+     "n": 50,
+     "max_abs_diff": 3.0994415283203125e-06,
+     "decisions_equal": 50
+    },
+    "seeded-random@mps": {
+     "n": 50,
+     "max_abs_diff": 1.4603137969970703e-06,
+     "decisions_equal": 50
+    },
+    "base-near@mps": {
+     "n": 10,
+     "max_abs_diff": 3.159046173095703e-06,
+     "decisions_equal": 10
+    },
+    "seeded-near@mps": {
+     "n": 10,
+     "max_abs_diff": 4.4405460357666016e-06,
+     "decisions_equal": 10
+    },
+    "base-random@cpu": {
+     "n": 50,
+     "max_abs_diff": 3.606081008911133e-06,
+     "decisions_equal": 50
+    }
+   },
+   "cpu_vs_mps_max_abs_diff": 3.129243850708008e-06
+  },
+  "threshold_margin": {
+   "scores": 9955,
+   "min_abs_distance_to_0.5": 0.0004731416702270508,
+   "within_1e-3": 3,
+   "within_1e-4": 0
+  }
+ }
+}

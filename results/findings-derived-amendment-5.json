@@ -1,0 +1,19 @@
+{
+ "inputs": [
+  "results/test-amendment-5-analysis/analysis.json"
+ ],
+ "per_dataset": {
+  "AggreFact-CNN": {
+   "supported_n": 1203,
+   "supported_rejected": 121,
+   "supported_rejection_rate": 0.10058187863674148,
+   "within_minus_sota_dataset_gap": -0.04480595541467097
+  },
+  "AggreFact-XSum": {
+   "supported_n": 95,
+   "supported_rejected": 36,
+   "supported_rejection_rate": 0.37894736842105264,
+   "within_minus_sota_dataset_gap": 0.08216783216783219
+  }
+ }
+}

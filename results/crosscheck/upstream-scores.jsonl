@@ -1,0 +1,170 @@
+{"uid": "AggreFact-CNN:test:324", "sample": "base-random", "device": "mps", "score": 0.941525936126709, "n_chunks": 1, "chunk_probs": [0.941525936126709]}
+{"uid": "AggreFact-CNN:test:1440", "sample": "base-random", "device": "mps", "score": 0.943989634513855, "n_chunks": 2, "chunk_probs": [0.943989634513855, 0.026119273155927658]}
+{"uid": "AggreFact-CNN:test:465", "sample": "base-random", "device": "mps", "score": 0.6864285469055176, "n_chunks": 1, "chunk_probs": [0.6864285469055176]}
+{"uid": "AggreFact-CNN:test:491", "sample": "base-random", "device": "mps", "score": 0.5571902394294739, "n_chunks": 1, "chunk_probs": [0.5571902394294739]}
+{"uid": "AggreFact-CNN:test:635", "sample": "base-random", "device": "mps", "score": 0.9740567803382874, "n_chunks": 1, "chunk_probs": [0.9740567803382874]}
+{"uid": "AggreFact-CNN:test:1238", "sample": "base-random", "device": "mps", "score": 0.8708143830299377, "n_chunks": 2, "chunk_probs": [0.8708143830299377, 0.014133358374238014]}
+{"uid": "AggreFact-CNN:test:525", "sample": "base-random", "device": "mps", "score": 0.9746946096420288, "n_chunks": 1, "chunk_probs": [0.9746946096420288]}
+{"uid": "AggreFact-CNN:test:1230", "sample": "base-random", "device": "mps", "score": 0.9598953723907471, "n_chunks": 1, "chunk_probs": [0.9598953723907471]}
+{"uid": "AggreFact-CNN:test:623", "sample": "base-random", "device": "mps", "score": 0.9693750143051147, "n_chunks": 1, "chunk_probs": [0.9693750143051147]}
+{"uid": "AggreFact-CNN:test:323", "sample": "base-random", "device": "mps", "score": 0.8886176943778992, "n_chunks": 1, "chunk_probs": [0.8886176943778992]}
+{"uid": "AggreFact-CNN:test:1454", "sample": "base-random", "device": "mps", "score": 0.9606558084487915, "n_chunks": 1, "chunk_probs": [0.9606558084487915]}
+{"uid": "AggreFact-CNN:test:1542", "sample": "base-random", "device": "mps", "score": 0.967003345489502, "n_chunks": 2, "chunk_probs": [0.967003345489502, 0.04146929457783699]}
+{"uid": "AggreFact-CNN:test:567", "sample": "base-random", "device": "mps", "score": 0.8720808625221252, "n_chunks": 2, "chunk_probs": [0.8720808625221252, 0.008853022940456867]}
+{"uid": "AggreFact-CNN:test:551", "sample": "base-random", "device": "mps", "score": 0.2134425789117813, "n_chunks": 2, "chunk_probs": [0.2134425789117813, 0.04020485654473305]}
+{"uid": "AggreFact-CNN:test:1220", "sample": "base-random", "device": "mps", "score": 0.6760535836219788, "n_chunks": 3, "chunk_probs": [0.6760535836219788, 0.06658778339624405, 0.018639197573065758]}
+{"uid": "AggreFact-CNN:test:1190", "sample": "base-random", "device": "mps", "score": 0.6572057008743286, "n_chunks": 2, "chunk_probs": [0.6572057008743286, 0.045419394969940186]}
+{"uid": "AggreFact-CNN:test:683", "sample": "base-random", "device": "mps", "score": 0.9532226324081421, "n_chunks": 1, "chunk_probs": [0.9532226324081421]}
+{"uid": "AggreFact-XSum:test:2268", "sample": "base-random", "device": "mps", "score": 0.9159530997276306, "n_chunks": 1, "chunk_probs": [0.9159530997276306]}
+{"uid": "AggreFact-XSum:test:2264", "sample": "base-random", "device": "mps", "score": 0.13863235712051392, "n_chunks": 4, "chunk_probs": [0.034318964928388596, 0.13863235712051392, 0.028336746618151665, 0.008923234418034554]}
+{"uid": "AggreFact-XSum:test:2170", "sample": "base-random", "device": "mps", "score": 0.024492882192134857, "n_chunks": 1, "chunk_probs": [0.024492882192134857]}
+{"uid": "AggreFact-XSum:test:745", "sample": "base-random", "device": "mps", "score": 0.12928727269172668, "n_chunks": 1, "chunk_probs": [0.12928727269172668]}
+{"uid": "AggreFact-XSum:test:2123", "sample": "base-random", "device": "mps", "score": 0.4260384738445282, "n_chunks": 1, "chunk_probs": [0.4260384738445282]}
+{"uid": "AggreFact-XSum:test:2167", "sample": "base-random", "device": "mps", "score": 0.9708024859428406, "n_chunks": 1, "chunk_probs": [0.9708024859428406]}
+{"uid": "AggreFact-XSum:test:2332", "sample": "base-random", "device": "mps", "score": 0.021016908809542656, "n_chunks": 1, "chunk_probs": [0.021016908809542656]}
+{"uid": "AggreFact-XSum:test:2259", "sample": "base-random", "device": "mps", "score": 0.7144817113876343, "n_chunks": 1, "chunk_probs": [0.7144817113876343]}
+{"uid": "AggreFact-XSum:test:2133", "sample": "base-random", "device": "mps", "score": 0.19848601520061493, "n_chunks": 1, "chunk_probs": [0.19848601520061493]}
+{"uid": "AggreFact-XSum:test:903", "sample": "base-random", "device": "mps", "score": 0.14655686914920807, "n_chunks": 1, "chunk_probs": [0.14655686914920807]}
+{"uid": "AggreFact-XSum:test:1320", "sample": "base-random", "device": "mps", "score": 0.9708425998687744, "n_chunks": 1, "chunk_probs": [0.9708425998687744]}
+{"uid": "AggreFact-XSum:test:921", "sample": "base-random", "device": "mps", "score": 0.03502127155661583, "n_chunks": 1, "chunk_probs": [0.03502127155661583]}
+{"uid": "AggreFact-XSum:test:1022", "sample": "base-random", "device": "mps", "score": 0.043795760720968246, "n_chunks": 1, "chunk_probs": [0.043795760720968246]}
+{"uid": "AggreFact-XSum:test:1402", "sample": "base-random", "device": "mps", "score": 0.9875805377960205, "n_chunks": 1, "chunk_probs": [0.9875805377960205]}
+{"uid": "AggreFact-XSum:test:2261", "sample": "base-random", "device": "mps", "score": 0.6207707524299622, "n_chunks": 1, "chunk_probs": [0.6207707524299622]}
+{"uid": "AggreFact-XSum:test:1398", "sample": "base-random", "device": "mps", "score": 0.3569534420967102, "n_chunks": 1, "chunk_probs": [0.3569534420967102]}
+{"uid": "AggreFact-XSum:test:2299", "sample": "base-random", "device": "mps", "score": 0.09611721336841583, "n_chunks": 1, "chunk_probs": [0.09611721336841583]}
+{"uid": "WiCE:test:131", "sample": "base-random", "device": "mps", "score": 0.019880026578903198, "n_chunks": 13, "chunk_probs": [0.019880026578903198, 0.007860543206334114, 0.009339068084955215, 0.007248177193105221, 0.009131054393947124, 0.008121704682707787, 0.006541124079376459, 0.006808866281062365, 0.008059173822402954, 0.0074432906694710255, 0.0070916046388447285, 0.008012615144252777, 0.010189414024353027]}
+{"uid": "WiCE:test:12", "sample": "base-random", "device": "mps", "score": 0.040403932332992554, "n_chunks": 2, "chunk_probs": [0.040403932332992554, 0.025615932419896126]}
+{"uid": "WiCE:test:75", "sample": "base-random", "device": "mps", "score": 0.06420958787202835, "n_chunks": 1, "chunk_probs": [0.06420958787202835]}
+{"uid": "WiCE:test:328", "sample": "base-random", "device": "mps", "score": 0.016266707330942154, "n_chunks": 3, "chunk_probs": [0.009665203280746937, 0.006728789769113064, 0.016266707330942154]}
+{"uid": "WiCE:test:192", "sample": "base-random", "device": "mps", "score": 0.041320230811834335, "n_chunks": 2, "chunk_probs": [0.041320230811834335, 0.020482953637838364]}
+{"uid": "WiCE:test:197", "sample": "base-random", "device": "mps", "score": 0.29273733496665955, "n_chunks": 3, "chunk_probs": [0.29273733496665955, 0.09414120763540268, 0.07446267455816269]}
+{"uid": "WiCE:test:321", "sample": "base-random", "device": "mps", "score": 0.03573376312851906, "n_chunks": 2, "chunk_probs": [0.03573376312851906, 0.027462104335427284]}
+{"uid": "WiCE:test:202", "sample": "base-random", "device": "mps", "score": 0.025221407413482666, "n_chunks": 7, "chunk_probs": [0.025221407413482666, 0.007676553446799517, 0.005917796865105629, 0.009851782582700253, 0.006545693147927523, 0.005709982477128506, 0.008754056878387928]}
+{"uid": "WiCE:test:95", "sample": "base-random", "device": "mps", "score": 0.9678360819816589, "n_chunks": 2, "chunk_probs": [0.9678360819816589, 0.0119621017947793]}
+{"uid": "WiCE:test:54", "sample": "base-random", "device": "mps", "score": 0.1566011607646942, "n_chunks": 2, "chunk_probs": [0.1566011607646942, 0.01748865284025669]}
+{"uid": "WiCE:test:22", "sample": "base-random", "device": "mps", "score": 0.0225177351385355, "n_chunks": 3, "chunk_probs": [0.009893429465591908, 0.0225177351385355, 0.015153632499277592]}
+{"uid": "WiCE:test:77", "sample": "base-random", "device": "mps", "score": 0.03741087764501572, "n_chunks": 2, "chunk_probs": [0.0337257906794548, 0.03741087764501572]}
+{"uid": "WiCE:test:221", "sample": "base-random", "device": "mps", "score": 0.01861647330224514, "n_chunks": 2, "chunk_probs": [0.0149986632168293, 0.01861647330224514]}
+{"uid": "WiCE:test:87", "sample": "base-random", "device": "mps", "score": 0.019741039723157883, "n_chunks": 3, "chunk_probs": [0.019741039723157883, 0.006966180633753538, 0.007900268770754337]}
+{"uid": "WiCE:test:145", "sample": "base-random", "device": "mps", "score": 0.026694009080529213, "n_chunks": 1, "chunk_probs": [0.026694009080529213]}
+{"uid": "WiCE:test:162", "sample": "base-random", "device": "mps", "score": 0.029068170115351677, "n_chunks": 3, "chunk_probs": [0.017062462866306305, 0.029068170115351677, 0.019503658637404442]}
+{"uid": "AggreFact-CNN:test:1232:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.1057203859090805, "n_chunks": 2, "chunk_probs": [0.1057203859090805, 0.017845477908849716]}
+{"uid": "AggreFact-CNN:test:428:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.7015327215194702, "n_chunks": 1, "chunk_probs": [0.7015327215194702]}
+{"uid": "AggreFact-CNN:test:711:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.07485735416412354, "n_chunks": 1, "chunk_probs": [0.07485735416412354]}
+{"uid": "AggreFact-CNN:test:475:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.04302717000246048, "n_chunks": 1, "chunk_probs": [0.04302717000246048]}
+{"uid": "AggreFact-CNN:test:1506:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.07337537407875061, "n_chunks": 2, "chunk_probs": [0.07337537407875061, 0.01762404292821884]}
+{"uid": "AggreFact-CNN:test:513:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.06473603844642639, "n_chunks": 1, "chunk_probs": [0.06473603844642639]}
+{"uid": "AggreFact-XSum:test:1346:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.936835765838623, "n_chunks": 1, "chunk_probs": [0.936835765838623]}
+{"uid": "AggreFact-CNN:test:579:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.1766444891691208, "n_chunks": 2, "chunk_probs": [0.1766444891691208, 0.03717328980565071]}
+{"uid": "AggreFact-CNN:test:430:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.06408446282148361, "n_chunks": 2, "chunk_probs": [0.06408446282148361, 0.01058250479400158]}
+{"uid": "AggreFact-CNN:test:472:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.07895708829164505, "n_chunks": 1, "chunk_probs": [0.07895708829164505]}
+{"uid": "AggreFact-CNN:test:560:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.039429374039173126, "n_chunks": 1, "chunk_probs": [0.039429374039173126]}
+{"uid": "AggreFact-CNN:test:555:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.03188232332468033, "n_chunks": 1, "chunk_probs": [0.03188232332468033]}
+{"uid": "AggreFact-CNN:test:1136:number:s0", "sample": "seeded-random", "device": "mps", "score": 0.2955760955810547, "n_chunks": 1, "chunk_probs": [0.2955760955810547]}
+{"uid": "AggreFact-CNN:test:1108:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.8553282022476196, "n_chunks": 2, "chunk_probs": [0.8553282022476196, 0.7123265266418457]}
+{"uid": "AggreFact-CNN:test:608:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.039817824959754944, "n_chunks": 1, "chunk_probs": [0.039817824959754944]}
+{"uid": "AggreFact-CNN:test:370:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.1389305591583252, "n_chunks": 1, "chunk_probs": [0.1389305591583252]}
+{"uid": "AggreFact-CNN:test:435:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.025632794946432114, "n_chunks": 1, "chunk_probs": [0.025632794946432114]}
+{"uid": "AggreFact-XSum:test:2129:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.9306593537330627, "n_chunks": 1, "chunk_probs": [0.9306593537330627]}
+{"uid": "AggreFact-CNN:test:1130:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.939713716506958, "n_chunks": 2, "chunk_probs": [0.939713716506958, 0.013889004476368427]}
+{"uid": "AggreFact-CNN:test:509:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.03224935382604599, "n_chunks": 1, "chunk_probs": [0.03224935382604599]}
+{"uid": "AggreFact-CNN:test:315:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.024371804669499397, "n_chunks": 1, "chunk_probs": [0.024371804669499397]}
+{"uid": "AggreFact-CNN:test:1474:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.1369892805814743, "n_chunks": 1, "chunk_probs": [0.1369892805814743]}
+{"uid": "AggreFact-CNN:test:351:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.08604446798563004, "n_chunks": 1, "chunk_probs": [0.08604446798563004]}
+{"uid": "AggreFact-CNN:test:410:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.3397231996059418, "n_chunks": 1, "chunk_probs": [0.3397231996059418]}
+{"uid": "AggreFact-XSum:test:2233:date:s0", "sample": "seeded-random", "device": "mps", "score": 0.061241451650857925, "n_chunks": 1, "chunk_probs": [0.061241451650857925]}
+{"uid": "AggreFact-CNN:test:1186:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.0672721192240715, "n_chunks": 1, "chunk_probs": [0.0672721192240715]}
+{"uid": "AggreFact-CNN:test:1502:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.8581669926643372, "n_chunks": 3, "chunk_probs": [0.8581669926643372, 0.09899119287729263, 0.004997871816158295]}
+{"uid": "AggreFact-CNN:test:628:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.08081652969121933, "n_chunks": 2, "chunk_probs": [0.08081652969121933, 0.02453121542930603]}
+{"uid": "AggreFact-XSum:test:2173:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.4222826063632965, "n_chunks": 2, "chunk_probs": [0.4222826063632965, 0.016790321096777916]}
+{"uid": "AggreFact-CNN:test:479:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.05370277538895607, "n_chunks": 1, "chunk_probs": [0.05370277538895607]}
+{"uid": "AggreFact-CNN:test:380:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.04184574633836746, "n_chunks": 1, "chunk_probs": [0.04184574633836746]}
+{"uid": "AggreFact-CNN:test:345:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.06929857283830643, "n_chunks": 1, "chunk_probs": [0.06929857283830643]}
+{"uid": "AggreFact-CNN:test:327:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.03863254934549332, "n_chunks": 1, "chunk_probs": [0.03863254934549332]}
+{"uid": "AggreFact-XSum:test:2317:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.23878005146980286, "n_chunks": 1, "chunk_probs": [0.23878005146980286]}
+{"uid": "AggreFact-CNN:test:321:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.15516139566898346, "n_chunks": 2, "chunk_probs": [0.15516139566898346, 0.021328886970877647]}
+{"uid": "AggreFact-CNN:test:595:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.021719397976994514, "n_chunks": 1, "chunk_probs": [0.021719397976994514]}
+{"uid": "AggreFact-XSum:test:2145:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.025713998824357986, "n_chunks": 1, "chunk_probs": [0.025713998824357986]}
+{"uid": "AggreFact-XSum:test:2160:entity:s0", "sample": "seeded-random", "device": "mps", "score": 0.5759450793266296, "n_chunks": 1, "chunk_probs": [0.5759450793266296]}
+{"uid": "AggreFact-XSum:test:1040:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.036443598568439484, "n_chunks": 1, "chunk_probs": [0.036443598568439484]}
+{"uid": "WiCE:test:178:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.03740604221820831, "n_chunks": 2, "chunk_probs": [0.031986337155103683, 0.03740604221820831]}
+{"uid": "AggreFact-CNN:test:487:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.057276733219623566, "n_chunks": 1, "chunk_probs": [0.057276733219623566]}
+{"uid": "AggreFact-XSum:test:2114:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.06300394237041473, "n_chunks": 3, "chunk_probs": [0.06300394237041473, 0.058167871087789536, 0.03361826390028]}
+{"uid": "AggreFact-XSum:test:761:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.06072547286748886, "n_chunks": 1, "chunk_probs": [0.06072547286748886]}
+{"uid": "AggreFact-CNN:test:414:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.10713135451078415, "n_chunks": 1, "chunk_probs": [0.10713135451078415]}
+{"uid": "AggreFact-CNN:test:544:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.14428284764289856, "n_chunks": 2, "chunk_probs": [0.14428284764289856, 0.041922442615032196]}
+{"uid": "AggreFact-CNN:test:367:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.03556923568248749, "n_chunks": 1, "chunk_probs": [0.03556923568248749]}
+{"uid": "AggreFact-XSum:test:2322:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.09978119283914566, "n_chunks": 1, "chunk_probs": [0.09978119283914566]}
+{"uid": "AggreFact-CNN:test:644:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.18948763608932495, "n_chunks": 1, "chunk_probs": [0.18948763608932495]}
+{"uid": "AggreFact-CNN:test:1138:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.02187194488942623, "n_chunks": 1, "chunk_probs": [0.02187194488942623]}
+{"uid": "AggreFact-CNN:test:1480:negation:s0", "sample": "seeded-random", "device": "mps", "score": 0.08213935047388077, "n_chunks": 2, "chunk_probs": [0.08213935047388077, 0.04186755046248436]}
+{"uid": "AggreFact-XSum:test:1358", "sample": "base-near", "device": "mps", "score": 0.494351863861084, "n_chunks": 1, "chunk_probs": [0.494351863861084]}
+{"uid": "AggreFact-XSum:test:763", "sample": "base-near", "device": "mps", "score": 0.49325597286224365, "n_chunks": 1, "chunk_probs": [0.49325597286224365]}
+{"uid": "AggreFact-XSum:test:2329", "sample": "base-near", "device": "mps", "score": 0.49238908290863037, "n_chunks": 1, "chunk_probs": [0.49238908290863037]}
+{"uid": "AggreFact-XSum:test:2255", "sample": "base-near", "device": "mps", "score": 0.4852541387081146, "n_chunks": 2, "chunk_probs": [0.21096041798591614, 0.4852541387081146]}
+{"uid": "AggreFact-CNN:test:702", "sample": "base-near", "device": "mps", "score": 0.5198999047279358, "n_chunks": 1, "chunk_probs": [0.5198999047279358]}
+{"uid": "AggreFact-XSum:test:2190", "sample": "base-near", "device": "mps", "score": 0.5287207961082458, "n_chunks": 1, "chunk_probs": [0.5287207961082458]}
+{"uid": "WiCE:test:233", "sample": "base-near", "device": "mps", "score": 0.469677597284317, "n_chunks": 2, "chunk_probs": [0.469677597284317, 0.033503592014312744]}
+{"uid": "AggreFact-CNN:test:1244", "sample": "base-near", "device": "mps", "score": 0.46197232604026794, "n_chunks": 1, "chunk_probs": [0.46197232604026794]}
+{"uid": "AggreFact-CNN:test:557", "sample": "base-near", "device": "mps", "score": 0.45890989899635315, "n_chunks": 1, "chunk_probs": [0.45890989899635315]}
+{"uid": "AggreFact-XSum:test:2281", "sample": "base-near", "device": "mps", "score": 0.4573076367378235, "n_chunks": 2, "chunk_probs": [0.4573076367378235, 0.029001720249652863]}
+{"uid": "AggreFact-CNN:test:605:entity:s0", "sample": "seeded-near", "device": "mps", "score": 0.500473141670227, "n_chunks": 2, "chunk_probs": [0.500473141670227, 0.09302075952291489]}
+{"uid": "AggreFact-CNN:test:370:entity:s0", "sample": "seeded-near", "device": "mps", "score": 0.4963603615760803, "n_chunks": 1, "chunk_probs": [0.4963603615760803]}
+{"uid": "AggreFact-CNN:test:536:date:s0", "sample": "seeded-near", "device": "mps", "score": 0.4913155138492584, "n_chunks": 1, "chunk_probs": [0.4913155138492584]}
+{"uid": "AggreFact-CNN:test:490:negation:s0", "sample": "seeded-near", "device": "mps", "score": 0.5099001526832581, "n_chunks": 1, "chunk_probs": [0.5099001526832581]}
+{"uid": "AggreFact-XSum:test:2289:date:s0", "sample": "seeded-near", "device": "mps", "score": 0.4844183623790741, "n_chunks": 1, "chunk_probs": [0.4844183623790741]}
+{"uid": "AggreFact-CNN:test:539:negation:s0", "sample": "seeded-near", "device": "mps", "score": 0.482627272605896, "n_chunks": 1, "chunk_probs": [0.482627272605896]}
+{"uid": "AggreFact-CNN:test:491:number:s0", "sample": "seeded-near", "device": "mps", "score": 0.4824005365371704, "n_chunks": 1, "chunk_probs": [0.4824005365371704]}
+{"uid": "WiCE:test:253:negation:s0", "sample": "seeded-near", "device": "mps", "score": 0.5183725357055664, "n_chunks": 3, "chunk_probs": [0.5183725357055664, 0.016237812116742134, 0.01872578077018261]}
+{"uid": "AggreFact-CNN:test:345:number:s0", "sample": "seeded-near", "device": "mps", "score": 0.47921231389045715, "n_chunks": 1, "chunk_probs": [0.47921231389045715]}
+{"uid": "AggreFact-CNN:test:1108:negation:s0", "sample": "seeded-near", "device": "mps", "score": 0.5214126110076904, "n_chunks": 2, "chunk_probs": [0.07040818780660629, 0.5214126110076904]}
+{"uid": "AggreFact-CNN:test:324", "sample": "base-random", "device": "cpu", "score": 0.9415259957313538, "n_chunks": 1, "chunk_probs": [0.9415259957313538]}
+{"uid": "AggreFact-CNN:test:1440", "sample": "base-random", "device": "cpu", "score": 0.9439892768859863, "n_chunks": 2, "chunk_probs": [0.9439892768859863, 0.026119284331798553]}
+{"uid": "AggreFact-CNN:test:465", "sample": "base-random", "device": "cpu", "score": 0.6864294409751892, "n_chunks": 1, "chunk_probs": [0.6864294409751892]}
+{"uid": "AggreFact-CNN:test:491", "sample": "base-random", "device": "cpu", "score": 0.5571911334991455, "n_chunks": 1, "chunk_probs": [0.5571911334991455]}
+{"uid": "AggreFact-CNN:test:635", "sample": "base-random", "device": "cpu", "score": 0.9740566611289978, "n_chunks": 1, "chunk_probs": [0.9740566611289978]}
+{"uid": "AggreFact-CNN:test:1238", "sample": "base-random", "device": "cpu", "score": 0.8708135485649109, "n_chunks": 2, "chunk_probs": [0.8708135485649109, 0.014133365824818611]}
+{"uid": "AggreFact-CNN:test:525", "sample": "base-random", "device": "cpu", "score": 0.9746946096420288, "n_chunks": 1, "chunk_probs": [0.9746946096420288]}
+{"uid": "AggreFact-CNN:test:1230", "sample": "base-random", "device": "cpu", "score": 0.9598953723907471, "n_chunks": 1, "chunk_probs": [0.9598953723907471]}
+{"uid": "AggreFact-CNN:test:623", "sample": "base-random", "device": "cpu", "score": 0.9693750143051147, "n_chunks": 1, "chunk_probs": [0.9693750143051147]}
+{"uid": "AggreFact-CNN:test:323", "sample": "base-random", "device": "cpu", "score": 0.8886176943778992, "n_chunks": 1, "chunk_probs": [0.8886176943778992]}
+{"uid": "AggreFact-CNN:test:1454", "sample": "base-random", "device": "cpu", "score": 0.9606558084487915, "n_chunks": 1, "chunk_probs": [0.9606558084487915]}
+{"uid": "AggreFact-CNN:test:1542", "sample": "base-random", "device": "cpu", "score": 0.967003345489502, "n_chunks": 2, "chunk_probs": [0.967003345489502, 0.0414692685008049]}
+{"uid": "AggreFact-CNN:test:567", "sample": "base-random", "device": "cpu", "score": 0.8720813393592834, "n_chunks": 2, "chunk_probs": [0.8720813393592834, 0.008853049017488956]}
+{"uid": "AggreFact-CNN:test:551", "sample": "base-random", "device": "cpu", "score": 0.21344244480133057, "n_chunks": 2, "chunk_probs": [0.21344244480133057, 0.040204789489507675]}
+{"uid": "AggreFact-CNN:test:1220", "sample": "base-random", "device": "cpu", "score": 0.6760538816452026, "n_chunks": 3, "chunk_probs": [0.6760538816452026, 0.06658786535263062, 0.01863916404545307]}
+{"uid": "AggreFact-CNN:test:1190", "sample": "base-random", "device": "cpu", "score": 0.6572069525718689, "n_chunks": 2, "chunk_probs": [0.6572069525718689, 0.045419394969940186]}
+{"uid": "AggreFact-CNN:test:683", "sample": "base-random", "device": "cpu", "score": 0.9532226324081421, "n_chunks": 1, "chunk_probs": [0.9532226324081421]}
+{"uid": "AggreFact-XSum:test:2268", "sample": "base-random", "device": "cpu", "score": 0.9159526824951172, "n_chunks": 1, "chunk_probs": [0.9159526824951172]}
+{"uid": "AggreFact-XSum:test:2264", "sample": "base-random", "device": "cpu", "score": 0.13863249123096466, "n_chunks": 4, "chunk_probs": [0.03431899845600128, 0.13863249123096466, 0.02833668515086174, 0.008923208341002464]}
+{"uid": "AggreFact-XSum:test:2170", "sample": "base-random", "device": "cpu", "score": 0.024492906406521797, "n_chunks": 1, "chunk_probs": [0.024492906406521797]}
+{"uid": "AggreFact-XSum:test:745", "sample": "base-random", "device": "cpu", "score": 0.12928654253482819, "n_chunks": 1, "chunk_probs": [0.12928654253482819]}
+{"uid": "AggreFact-XSum:test:2123", "sample": "base-random", "device": "cpu", "score": 0.4260416030883789, "n_chunks": 1, "chunk_probs": [0.4260416030883789]}
+{"uid": "AggreFact-XSum:test:2167", "sample": "base-random", "device": "cpu", "score": 0.970802366733551, "n_chunks": 1, "chunk_probs": [0.970802366733551]}
+{"uid": "AggreFact-XSum:test:2332", "sample": "base-random", "device": "cpu", "score": 0.02101694606244564, "n_chunks": 1, "chunk_probs": [0.02101694606244564]}
+{"uid": "AggreFact-XSum:test:2259", "sample": "base-random", "device": "cpu", "score": 0.7144827842712402, "n_chunks": 1, "chunk_probs": [0.7144827842712402]}
+{"uid": "AggreFact-XSum:test:2133", "sample": "base-random", "device": "cpu", "score": 0.19848544895648956, "n_chunks": 1, "chunk_probs": [0.19848544895648956]}
+{"uid": "AggreFact-XSum:test:903", "sample": "base-random", "device": "cpu", "score": 0.14655722677707672, "n_chunks": 1, "chunk_probs": [0.14655722677707672]}
+{"uid": "AggreFact-XSum:test:1320", "sample": "base-random", "device": "cpu", "score": 0.9708426594734192, "n_chunks": 1, "chunk_probs": [0.9708426594734192]}
+{"uid": "AggreFact-XSum:test:921", "sample": "base-random", "device": "cpu", "score": 0.035021260380744934, "n_chunks": 1, "chunk_probs": [0.035021260380744934]}
+{"uid": "AggreFact-XSum:test:1022", "sample": "base-random", "device": "cpu", "score": 0.043795716017484665, "n_chunks": 1, "chunk_probs": [0.043795716017484665]}
+{"uid": "AggreFact-XSum:test:1402", "sample": "base-random", "device": "cpu", "score": 0.9875805377960205, "n_chunks": 1, "chunk_probs": [0.9875805377960205]}
+{"uid": "AggreFact-XSum:test:2261", "sample": "base-random", "device": "cpu", "score": 0.6207703948020935, "n_chunks": 1, "chunk_probs": [0.6207703948020935]}
+{"uid": "AggreFact-XSum:test:1398", "sample": "base-random", "device": "cpu", "score": 0.3569520115852356, "n_chunks": 1, "chunk_probs": [0.3569520115852356]}
+{"uid": "AggreFact-XSum:test:2299", "sample": "base-random", "device": "cpu", "score": 0.09611736983060837, "n_chunks": 1, "chunk_probs": [0.09611736983060837]}
+{"uid": "WiCE:test:131", "sample": "base-random", "device": "cpu", "score": 0.0198800228536129, "n_chunks": 13, "chunk_probs": [0.0198800228536129, 0.007860535755753517, 0.009339071810245514, 0.007248153444379568, 0.009131045080721378, 0.008121704682707787, 0.006541136652231216, 0.006808876059949398, 0.008059155195951462, 0.007443294394761324, 0.007091618608683348, 0.00801260769367218, 0.01018939446657896]}
+{"uid": "WiCE:test:12", "sample": "base-random", "device": "cpu", "score": 0.04040400683879852, "n_chunks": 2, "chunk_probs": [0.04040400683879852, 0.025616062805056572]}
+{"uid": "WiCE:test:75", "sample": "base-random", "device": "cpu", "score": 0.06420963257551193, "n_chunks": 1, "chunk_probs": [0.06420963257551193]}
+{"uid": "WiCE:test:328", "sample": "base-random", "device": "cpu", "score": 0.016266752034425735, "n_chunks": 3, "chunk_probs": [0.009665153920650482, 0.00672877486795187, 0.016266752034425735]}
+{"uid": "WiCE:test:192", "sample": "base-random", "device": "cpu", "score": 0.04132039472460747, "n_chunks": 2, "chunk_probs": [0.04132039472460747, 0.020482879132032394]}
+{"uid": "WiCE:test:197", "sample": "base-random", "device": "cpu", "score": 0.29273542761802673, "n_chunks": 3, "chunk_probs": [0.29273542761802673, 0.09414107352495193, 0.07446252554655075]}
+{"uid": "WiCE:test:321", "sample": "base-random", "device": "cpu", "score": 0.03573382645845413, "n_chunks": 2, "chunk_probs": [0.03573382645845413, 0.027462132275104523]}
+{"uid": "WiCE:test:202", "sample": "base-random", "device": "cpu", "score": 0.02522147446870804, "n_chunks": 7, "chunk_probs": [0.02522147446870804, 0.00767657533288002, 0.005917802918702364, 0.009851749055087566, 0.006545699201524258, 0.005709982477128506, 0.008754064328968525]}
+{"uid": "WiCE:test:95", "sample": "base-random", "device": "cpu", "score": 0.9678359627723694, "n_chunks": 2, "chunk_probs": [0.9678359627723694, 0.011962146498262882]}
+{"uid": "WiCE:test:54", "sample": "base-random", "device": "cpu", "score": 0.15660007297992706, "n_chunks": 2, "chunk_probs": [0.15660007297992706, 0.017488611862063408]}
+{"uid": "WiCE:test:22", "sample": "base-random", "device": "cpu", "score": 0.0225176140666008, "n_chunks": 3, "chunk_probs": [0.009893415495753288, 0.0225176140666008, 0.015153540298342705]}
+{"uid": "WiCE:test:77", "sample": "base-random", "device": "cpu", "score": 0.0374111607670784, "n_chunks": 2, "chunk_probs": [0.0337257981300354, 0.0374111607670784]}
+{"uid": "WiCE:test:221", "sample": "base-random", "device": "cpu", "score": 0.018616454675793648, "n_chunks": 2, "chunk_probs": [0.014998641796410084, 0.018616454675793648]}
+{"uid": "WiCE:test:87", "sample": "base-random", "device": "cpu", "score": 0.019741006195545197, "n_chunks": 3, "chunk_probs": [0.019741006195545197, 0.0069661932066082954, 0.007900295779109001]}
+{"uid": "WiCE:test:145", "sample": "base-random", "device": "cpu", "score": 0.02669399604201317, "n_chunks": 1, "chunk_probs": [0.02669399604201317]}
+{"uid": "WiCE:test:162", "sample": "base-random", "device": "cpu", "score": 0.029068049043416977, "n_chunks": 3, "chunk_probs": [0.017062421888113022, 0.029068049043416977, 0.019503571093082428]}

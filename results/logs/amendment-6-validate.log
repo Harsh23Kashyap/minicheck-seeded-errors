@@ -1,0 +1,9 @@
+passed=True checks=2206 failed=0 corruptions rejected=8/8
+corruption True 0 row reorder: SOTA base rows reversed ['input sha256 results/test/base-scores.jsonl']
+corruption True 95 score change: one WiCE supported score moved across 0.5 ['input sha256 results/test/base-scores.jsonl', 'A s0 every edit has an accepted supported source in the same document']
+corruption True 30 membership change: first seed-0 edit dropped ['input sha256 results/test/seeded-scores-s0.jsonl', 'A s0 AggreFact-CNN seeded_edits']
+corruption True 9 membership change: first cohort edit of seed 0 dropped ['input sha256 results/test-amendment-5/seeded-scores-s0.jsonl', 'B s0 threshold_free AggreFact-XSum seeded_edits']
+corruption True 210 label flip: one AggreFact-CNN natural error relabelled supported ['input sha256 results/test/base-scores.jsonl', 'A s0 AggreFact-CNN supported']
+corruption True 1 report: AggreFact-CNN AUROC gap lower endpoint moved by 0.01 ['A s0 AggreFact-CNN auroc_gap_ci95']
+corruption True 1 report: AggreFact-XSum q0.10 verdict changed ['A s0 AggreFact-XSum matched_specificity 0.10 verdict']
+corruption True 1 report: overlap count set to 0 ['B overlap AggreFact-CNN of_which_hold_a_row_in_the_sota_test_file']

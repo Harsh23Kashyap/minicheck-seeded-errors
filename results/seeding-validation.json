@@ -1,0 +1,913 @@
+{
+ "validator": "validate/validate_seeding.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/test/seeded-scores-s0.jsonl": "fbc7d32bbfae6c5f13bd830f55c2b8ea4050498e56dbd85ce270840051c27991",
+  "results/test/seeded-scores-s1.jsonl": "57628ac358ac22cb15b23d7c7e518769b05f8acac64fd67cea07b7214afb0bcd",
+  "results/test/seeded-scores-s2.jsonl": "30c6687b9243e154f1ecf78781115c3072a0e91cbcc8a846e3f54d631ea3ae7c",
+  "results/test/seeded-scores-s3.jsonl": "87e825c7bdf56db3487e242a39dced4d561ced91b037b88f2c6e238ab8f32a3f",
+  "results/test/seeded-scores-s4.jsonl": "6ffb10ede11d3301f7e2502ed91cff1a9acd08ccea8529642cc33d736f3bfe5b"
+ },
+ "private_inputs_sha256": {
+  "private/test-seeded-s0.jsonl": "baf9f03703c286a154f8043be6d4ab0ccec961eba1d51137af60189389986c53",
+  "private/test-seeded-s1.jsonl": "d24014cf6d15c53b3a2dfe548bf2916adad275a7803e3403d8641529a8638240",
+  "private/test-seeded-s2.jsonl": "65930af6d5626273a3f2fe9cd6db85acaa05b8bd01dbf0c331be7fdf8466f4d3",
+  "private/test-seeded-s3.jsonl": "0a3578be35ccab2dc016aa192c95be55632846c40b91bbf2245b3c5f17d308ca",
+  "private/test-seeded-s4.jsonl": "975a213afd145c5f1bab0c2544486887551f28344c347b30dac711f906b516ac"
+ },
+ "passed": true,
+ "n_checks": 76,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "source sha256 aggre_fact_sota.csv equals PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "source sha256 test.jsonl equals PROTOCOL.md",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+   "ok": true,
+   "detail": "1696 and 1696 rows"
+  },
+  {
+   "name": "s0: every source is a public test claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s0: number: every edited claim differs from its source",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s0: number: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s0: number: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "367 of 367; broken: {}"
+  },
+  {
+   "name": "s0: date: every edited claim differs from its source",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s0: date: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s0: date: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "148 of 148; broken: {}"
+  },
+  {
+   "name": "s0: entity: every edited claim differs from its source",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s0: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s0: entity: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "589 of 589; broken: {}"
+  },
+  {
+   "name": "s0: negation: every edited claim differs from its source",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s0: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s0: negation: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "592 of 592; broken: {}"
+  },
+  {
+   "name": "s1: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+   "ok": true,
+   "detail": "1696 and 1696 rows"
+  },
+  {
+   "name": "s1: every source is a public test claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s1: number: every edited claim differs from its source",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s1: number: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s1: number: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "367 of 367; broken: {}"
+  },
+  {
+   "name": "s1: date: every edited claim differs from its source",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s1: date: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s1: date: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "148 of 148; broken: {}"
+  },
+  {
+   "name": "s1: entity: every edited claim differs from its source",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s1: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s1: entity: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "589 of 589; broken: {}"
+  },
+  {
+   "name": "s1: negation: every edited claim differs from its source",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s1: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s1: negation: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "592 of 592; broken: {}"
+  },
+  {
+   "name": "s2: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+   "ok": true,
+   "detail": "1696 and 1696 rows"
+  },
+  {
+   "name": "s2: every source is a public test claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s2: number: every edited claim differs from its source",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s2: number: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s2: number: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "367 of 367; broken: {}"
+  },
+  {
+   "name": "s2: date: every edited claim differs from its source",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s2: date: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s2: date: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "148 of 148; broken: {}"
+  },
+  {
+   "name": "s2: entity: every edited claim differs from its source",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s2: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s2: entity: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "589 of 589; broken: {}"
+  },
+  {
+   "name": "s2: negation: every edited claim differs from its source",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s2: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s2: negation: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "592 of 592; broken: {}"
+  },
+  {
+   "name": "s3: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+   "ok": true,
+   "detail": "1696 and 1696 rows"
+  },
+  {
+   "name": "s3: every source is a public test claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s3: number: every edited claim differs from its source",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s3: number: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s3: number: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "367 of 367; broken: {}"
+  },
+  {
+   "name": "s3: date: every edited claim differs from its source",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s3: date: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s3: date: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "148 of 148; broken: {}"
+  },
+  {
+   "name": "s3: entity: every edited claim differs from its source",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s3: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s3: entity: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "589 of 589; broken: {}"
+  },
+  {
+   "name": "s3: negation: every edited claim differs from its source",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s3: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s3: negation: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "592 of 592; broken: {}"
+  },
+  {
+   "name": "s4: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+   "ok": true,
+   "detail": "1696 and 1696 rows"
+  },
+  {
+   "name": "s4: every source is a public test claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "s4: number: every edited claim differs from its source",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s4: number: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "367 of 367"
+  },
+  {
+   "name": "s4: number: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "367 of 367; broken: {}"
+  },
+  {
+   "name": "s4: date: every edited claim differs from its source",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s4: date: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "148 of 148"
+  },
+  {
+   "name": "s4: date: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "148 of 148; broken: {}"
+  },
+  {
+   "name": "s4: entity: every edited claim differs from its source",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s4: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "589 of 589"
+  },
+  {
+   "name": "s4: entity: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "589 of 589; broken: {}"
+  },
+  {
+   "name": "s4: negation: every edited claim differs from its source",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s4: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+   "ok": true,
+   "detail": "592 of 592"
+  },
+  {
+   "name": "s4: negation: every edit follows the PROTOCOL.md type rule",
+   "ok": true,
+   "detail": "592 of 592; broken: {}"
+  },
+  {
+   "name": "s1: negation edits (no random choice) are identical to seed 0",
+   "ok": true,
+   "detail": "592 and 592 edits"
+  },
+  {
+   "name": "s2: negation edits (no random choice) are identical to seed 0",
+   "ok": true,
+   "detail": "592 and 592 edits"
+  },
+  {
+   "name": "s3: negation edits (no random choice) are identical to seed 0",
+   "ok": true,
+   "detail": "592 and 592 edits"
+  },
+  {
+   "name": "s4: negation edits (no random choice) are identical to seed 0",
+   "ok": true,
+   "detail": "592 and 592 edits"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "edited claim equal to its source",
+   "rejected": true,
+   "n_failed": 2,
+   "failed_checks": [
+    "s0: entity: every edited claim differs from its source",
+    "s0: entity: every edited claim is the source with edit_info.from replaced by edit_info.to once"
+   ]
+  },
+  {
+   "name": "number edit to a value that occurs in the document",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: number: every edit follows the PROTOCOL.md type rule"
+   ]
+  },
+  {
+   "name": "date edit shifting the year by 1",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: date: every edit follows the PROTOCOL.md type rule"
+   ]
+  },
+  {
+   "name": "entity edit to a name absent from the document",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: entity: every edit follows the PROTOCOL.md type rule"
+   ]
+  },
+  {
+   "name": "negation edit with 'never' instead of 'not'",
+   "rejected": true,
+   "n_failed": 5,
+   "failed_checks": [
+    "s0: negation: every edit follows the PROTOCOL.md type rule",
+    "s1: negation edits (no random choice) are identical to seed 0",
+    "s2: negation edits (no random choice) are identical to seed 0",
+    "s3: negation edits (no random choice) are identical to seed 0",
+    "s4: negation edits (no random choice) are identical to seed 0"
+   ]
+  },
+  {
+   "name": "a second change appended to an edited claim",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s0: number: every edited claim is the source with edit_info.from replaced by edit_info.to once"
+   ]
+  },
+  {
+   "name": "seed-2 negation text changed",
+   "rejected": true,
+   "n_failed": 2,
+   "failed_checks": [
+    "s2: negation: every edited claim is the source with edit_info.from replaced by edit_info.to once",
+    "s2: negation edits (no random choice) are identical to seed 0"
+   ]
+  },
+  {
+   "name": "seeded claim row dropped from the private file",
+   "rejected": true,
+   "n_failed": 1,
+   "failed_checks": [
+    "s1: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order"
+   ]
+  },
+  {
+   "name": "edit type of a private row changed",
+   "rejected": true,
+   "n_failed": 2,
+   "failed_checks": [
+    "s3: seeded claim file and score file hold the same uids, sources, datasets and edits in the same order",
+    "s3: date: every edit follows the PROTOCOL.md type rule"
+   ]
+  }
+ ],
+ "notes": [
+  "mechanical conformance only: whether the document still supports an edited claim needs a reader (audit sheet, 200 edits)",
+  "first_auxiliary counts negation edits placed at the first word of a fixed auxiliary list (am, are, be, been, can, could, did, do, does, had, has, have, is, may, might, must, shall, should, was, were, will, would); PROTOCOL.md does not list its auxiliaries, so this count is descriptive and does not gate",
+  "four dry runs went to private/validate-dryrun/ before this record. The first, with stricter readings, flagged per seed 25 to 33 number edits written with thousands separators, 4 number values found inside longer tokens (12ft, 12:15am, 4x100m), 2 to 3 4-digit amounts or old years, 1 to 3 entity spans ending in punctuation, and 6 can-to-cannot negations. Each was a reading of PROTOCOL.md's short definitions, not a broken edit, so the readings in the module docstring were fixed and the stricter counts are kept under descriptive. The third run's corruption test used a number inside a longer token and was not rejected; the test now plants a whole-token number",
+  "corruption tests run every check except the source-hash checks"
+ ],
+ "recomputed": {
+  "per_seed": {
+   "0": {
+    "number": {
+     "n": 367,
+     "changed": 367,
+     "one_replacement": 367,
+     "type_rule": 367,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "number: new value occurs in the document in its other form (digits or word)": [
+       "AggreFact-CNN:test:337:number:s0",
+       "AggreFact-CNN:test:348:number:s0",
+       "AggreFact-CNN:test:355:number:s0",
+       "AggreFact-CNN:test:356:number:s0",
+       "AggreFact-CNN:test:404:number:s0",
+       "AggreFact-CNN:test:413:number:s0",
+       "AggreFact-CNN:test:414:number:s0",
+       "AggreFact-CNN:test:429:number:s0",
+       "AggreFact-CNN:test:447:number:s0",
+       "AggreFact-CNN:test:448:number:s0",
+       "AggreFact-CNN:test:487:number:s0",
+       "AggreFact-CNN:test:515:number:s0",
+       "AggreFact-CNN:test:516:number:s0",
+       "AggreFact-CNN:test:578:number:s0",
+       "AggreFact-CNN:test:595:number:s0",
+       "AggreFact-CNN:test:605:number:s0",
+       "AggreFact-CNN:test:659:number:s0",
+       "AggreFact-CNN:test:1136:number:s0",
+       "AggreFact-CNN:test:1174:number:s0",
+       "AggreFact-CNN:test:1478:number:s0",
+       "AggreFact-CNN:test:1546:number:s0",
+       "WiCE:test:16:number:s0",
+       "WiCE:test:207:number:s0",
+       "WiCE:test:254:number:s0",
+       "WiCE:test:326:number:s0"
+      ],
+      "number: new value occurs inside a longer token of the document": [
+       "AggreFact-CNN:test:359:number:s0",
+       "AggreFact-CNN:test:363:number:s0",
+       "AggreFact-CNN:test:364:number:s0",
+       "AggreFact-CNN:test:502:number:s0"
+      ],
+      "number: from is a 4-digit value 1000 to 1899": [
+       "AggreFact-CNN:test:397:number:s0",
+       "AggreFact-CNN:test:398:number:s0",
+       "AggreFact-CNN:test:647:number:s0"
+      ]
+     }
+    },
+    "date": {
+     "n": 148,
+     "changed": 148,
+     "one_replacement": 148,
+     "type_rule": 148,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {}
+    },
+    "entity": {
+     "n": 589,
+     "changed": 589,
+     "one_replacement": 589,
+     "type_rule": 589,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "entity: inserted span starts or ends with punctuation or a line break": [
+       "AggreFact-CNN:test:322:entity:s0",
+       "AggreFact-CNN:test:377:entity:s0",
+       "AggreFact-CNN:test:533:entity:s0",
+       "AggreFact-CNN:test:552:entity:s0",
+       "AggreFact-CNN:test:1520:entity:s0",
+       "AggreFact-XSum:test:1026:entity:s0",
+       "AggreFact-XSum:test:1326:entity:s0"
+      ]
+     }
+    },
+    "negation": {
+     "n": 592,
+     "changed": 592,
+     "one_replacement": 592,
+     "type_rule": 592,
+     "first_auxiliary": 590,
+     "broken": {},
+     "descriptive": {}
+    }
+   },
+   "1": {
+    "number": {
+     "n": 367,
+     "changed": 367,
+     "one_replacement": 367,
+     "type_rule": 367,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "number: new value occurs in the document in its other form (digits or word)": [
+       "AggreFact-CNN:test:337:number:s1",
+       "AggreFact-CNN:test:355:number:s1",
+       "AggreFact-CNN:test:356:number:s1",
+       "AggreFact-CNN:test:413:number:s1",
+       "AggreFact-CNN:test:414:number:s1",
+       "AggreFact-CNN:test:429:number:s1",
+       "AggreFact-CNN:test:448:number:s1",
+       "AggreFact-CNN:test:487:number:s1",
+       "AggreFact-CNN:test:489:number:s1",
+       "AggreFact-CNN:test:515:number:s1",
+       "AggreFact-CNN:test:516:number:s1",
+       "AggreFact-CNN:test:605:number:s1",
+       "AggreFact-CNN:test:659:number:s1",
+       "AggreFact-CNN:test:1130:number:s1",
+       "AggreFact-CNN:test:1136:number:s1",
+       "AggreFact-CNN:test:1174:number:s1",
+       "WiCE:test:16:number:s1",
+       "WiCE:test:207:number:s1",
+       "WiCE:test:254:number:s1",
+       "WiCE:test:326:number:s1"
+      ],
+      "number: new value occurs inside a longer token of the document": [
+       "AggreFact-CNN:test:359:number:s1",
+       "AggreFact-CNN:test:363:number:s1",
+       "AggreFact-CNN:test:364:number:s1",
+       "AggreFact-CNN:test:502:number:s1"
+      ],
+      "number: from is a 4-digit value 1000 to 1899": [
+       "AggreFact-CNN:test:397:number:s1",
+       "AggreFact-CNN:test:398:number:s1",
+       "AggreFact-CNN:test:647:number:s1"
+      ]
+     }
+    },
+    "date": {
+     "n": 148,
+     "changed": 148,
+     "one_replacement": 148,
+     "type_rule": 148,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {}
+    },
+    "entity": {
+     "n": 589,
+     "changed": 589,
+     "one_replacement": 589,
+     "type_rule": 589,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "entity: inserted span starts or ends with punctuation or a line break": [
+       "AggreFact-CNN:test:377:entity:s1",
+       "AggreFact-CNN:test:552:entity:s1",
+       "AggreFact-CNN:test:626:entity:s1",
+       "AggreFact-CNN:test:634:entity:s1",
+       "WiCE:test:137:entity:s1"
+      ]
+     }
+    },
+    "negation": {
+     "n": 592,
+     "changed": 592,
+     "one_replacement": 592,
+     "type_rule": 592,
+     "first_auxiliary": 590,
+     "broken": {},
+     "descriptive": {}
+    }
+   },
+   "2": {
+    "number": {
+     "n": 367,
+     "changed": 367,
+     "one_replacement": 367,
+     "type_rule": 367,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "number: new value occurs in the document in its other form (digits or word)": [
+       "AggreFact-CNN:test:337:number:s2",
+       "AggreFact-CNN:test:342:number:s2",
+       "AggreFact-CNN:test:355:number:s2",
+       "AggreFact-CNN:test:356:number:s2",
+       "AggreFact-CNN:test:403:number:s2",
+       "AggreFact-CNN:test:404:number:s2",
+       "AggreFact-CNN:test:413:number:s2",
+       "AggreFact-CNN:test:414:number:s2",
+       "AggreFact-CNN:test:429:number:s2",
+       "AggreFact-CNN:test:443:number:s2",
+       "AggreFact-CNN:test:444:number:s2",
+       "AggreFact-CNN:test:448:number:s2",
+       "AggreFact-CNN:test:487:number:s2",
+       "AggreFact-CNN:test:488:number:s2",
+       "AggreFact-CNN:test:515:number:s2",
+       "AggreFact-CNN:test:595:number:s2",
+       "AggreFact-CNN:test:605:number:s2",
+       "AggreFact-CNN:test:659:number:s2",
+       "AggreFact-CNN:test:1136:number:s2",
+       "AggreFact-CNN:test:1174:number:s2",
+       "AggreFact-CNN:test:1184:number:s2",
+       "AggreFact-CNN:test:1246:number:s2",
+       "WiCE:test:16:number:s2",
+       "WiCE:test:207:number:s2",
+       "WiCE:test:254:number:s2",
+       "WiCE:test:326:number:s2"
+      ],
+      "number: new value occurs inside a longer token of the document": [
+       "AggreFact-CNN:test:359:number:s2",
+       "AggreFact-CNN:test:363:number:s2",
+       "AggreFact-CNN:test:364:number:s2",
+       "AggreFact-CNN:test:502:number:s2"
+      ],
+      "number: from is a 4-digit value 1000 to 1899": [
+       "AggreFact-CNN:test:397:number:s2",
+       "AggreFact-CNN:test:398:number:s2"
+      ]
+     }
+    },
+    "date": {
+     "n": 148,
+     "changed": 148,
+     "one_replacement": 148,
+     "type_rule": 148,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {}
+    },
+    "entity": {
+     "n": 589,
+     "changed": 589,
+     "one_replacement": 589,
+     "type_rule": 589,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "entity: inserted span starts or ends with punctuation or a line break": [
+       "AggreFact-CNN:test:552:entity:s2",
+       "AggreFact-CNN:test:642:entity:s2",
+       "WiCE:test:147:entity:s2",
+       "WiCE:test:338:entity:s2"
+      ]
+     }
+    },
+    "negation": {
+     "n": 592,
+     "changed": 592,
+     "one_replacement": 592,
+     "type_rule": 592,
+     "first_auxiliary": 590,
+     "broken": {},
+     "descriptive": {}
+    }
+   },
+   "3": {
+    "number": {
+     "n": 367,
+     "changed": 367,
+     "one_replacement": 367,
+     "type_rule": 367,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "number: new value occurs in the document in its other form (digits or word)": [
+       "AggreFact-CNN:test:337:number:s3",
+       "AggreFact-CNN:test:342:number:s3",
+       "AggreFact-CNN:test:348:number:s3",
+       "AggreFact-CNN:test:355:number:s3",
+       "AggreFact-CNN:test:356:number:s3",
+       "AggreFact-CNN:test:413:number:s3",
+       "AggreFact-CNN:test:414:number:s3",
+       "AggreFact-CNN:test:429:number:s3",
+       "AggreFact-CNN:test:444:number:s3",
+       "AggreFact-CNN:test:448:number:s3",
+       "AggreFact-CNN:test:487:number:s3",
+       "AggreFact-CNN:test:488:number:s3",
+       "AggreFact-CNN:test:515:number:s3",
+       "AggreFact-CNN:test:516:number:s3",
+       "AggreFact-CNN:test:595:number:s3",
+       "AggreFact-CNN:test:605:number:s3",
+       "AggreFact-CNN:test:645:number:s3",
+       "AggreFact-CNN:test:659:number:s3",
+       "AggreFact-CNN:test:1136:number:s3",
+       "AggreFact-XSum:test:2132:number:s3",
+       "WiCE:test:16:number:s3",
+       "WiCE:test:207:number:s3",
+       "WiCE:test:254:number:s3",
+       "WiCE:test:326:number:s3"
+      ],
+      "number: new value occurs inside a longer token of the document": [
+       "AggreFact-CNN:test:359:number:s3",
+       "AggreFact-CNN:test:363:number:s3",
+       "AggreFact-CNN:test:364:number:s3",
+       "AggreFact-CNN:test:502:number:s3"
+      ],
+      "number: from is a 4-digit value 1000 to 1899": [
+       "AggreFact-CNN:test:397:number:s3",
+       "AggreFact-CNN:test:398:number:s3"
+      ]
+     }
+    },
+    "date": {
+     "n": 148,
+     "changed": 148,
+     "one_replacement": 148,
+     "type_rule": 148,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {}
+    },
+    "entity": {
+     "n": 589,
+     "changed": 589,
+     "one_replacement": 589,
+     "type_rule": 589,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "entity: inserted span starts or ends with punctuation or a line break": [
+       "AggreFact-CNN:test:322:entity:s3",
+       "AggreFact-CNN:test:525:entity:s3",
+       "AggreFact-CNN:test:552:entity:s3",
+       "WiCE:test:199:entity:s3"
+      ]
+     }
+    },
+    "negation": {
+     "n": 592,
+     "changed": 592,
+     "one_replacement": 592,
+     "type_rule": 592,
+     "first_auxiliary": 590,
+     "broken": {},
+     "descriptive": {}
+    }
+   },
+   "4": {
+    "number": {
+     "n": 367,
+     "changed": 367,
+     "one_replacement": 367,
+     "type_rule": 367,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "number: new value occurs in the document in its other form (digits or word)": [
+       "AggreFact-CNN:test:337:number:s4",
+       "AggreFact-CNN:test:342:number:s4",
+       "AggreFact-CNN:test:355:number:s4",
+       "AggreFact-CNN:test:356:number:s4",
+       "AggreFact-CNN:test:403:number:s4",
+       "AggreFact-CNN:test:413:number:s4",
+       "AggreFact-CNN:test:414:number:s4",
+       "AggreFact-CNN:test:429:number:s4",
+       "AggreFact-CNN:test:443:number:s4",
+       "AggreFact-CNN:test:448:number:s4",
+       "AggreFact-CNN:test:487:number:s4",
+       "AggreFact-CNN:test:488:number:s4",
+       "AggreFact-CNN:test:515:number:s4",
+       "AggreFact-CNN:test:516:number:s4",
+       "AggreFact-CNN:test:578:number:s4",
+       "AggreFact-CNN:test:605:number:s4",
+       "AggreFact-CNN:test:645:number:s4",
+       "AggreFact-CNN:test:654:number:s4",
+       "AggreFact-CNN:test:659:number:s4",
+       "AggreFact-CNN:test:1130:number:s4",
+       "AggreFact-CNN:test:1174:number:s4",
+       "AggreFact-XSum:test:2132:number:s4",
+       "WiCE:test:16:number:s4",
+       "WiCE:test:207:number:s4",
+       "WiCE:test:254:number:s4",
+       "WiCE:test:326:number:s4"
+      ],
+      "number: new value occurs inside a longer token of the document": [
+       "AggreFact-CNN:test:359:number:s4",
+       "AggreFact-CNN:test:363:number:s4",
+       "AggreFact-CNN:test:364:number:s4",
+       "AggreFact-CNN:test:502:number:s4"
+      ],
+      "number: from is a 4-digit value 1000 to 1899": [
+       "AggreFact-CNN:test:397:number:s4",
+       "AggreFact-CNN:test:398:number:s4"
+      ]
+     }
+    },
+    "date": {
+     "n": 148,
+     "changed": 148,
+     "one_replacement": 148,
+     "type_rule": 148,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {}
+    },
+    "entity": {
+     "n": 589,
+     "changed": 589,
+     "one_replacement": 589,
+     "type_rule": 589,
+     "first_auxiliary": 0,
+     "broken": {},
+     "descriptive": {
+      "entity: inserted span starts or ends with punctuation or a line break": [
+       "AggreFact-CNN:test:552:entity:s4",
+       "AggreFact-CNN:test:626:entity:s4",
+       "AggreFact-CNN:test:705:entity:s4",
+       "AggreFact-CNN:test:1156:entity:s4",
+       "WiCE:test:147:entity:s4"
+      ]
+     }
+    },
+    "negation": {
+     "n": 592,
+     "changed": 592,
+     "one_replacement": 592,
+     "type_rule": 592,
+     "first_auxiliary": 590,
+     "broken": {},
+     "descriptive": {}
+    }
+   }
+  },
+  "total_edits": 8480
+ }
+}

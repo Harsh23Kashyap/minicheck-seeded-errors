@@ -1,0 +1,26 @@
+{
+ "AggreFact-CNN": {
+  "ours": 69.96,
+  "reported": 69.9,
+  "diff": 0.06,
+  "within": true
+ },
+ "AggreFact-XSum": {
+  "ours": 74.26,
+  "reported": 74.3,
+  "diff": -0.04,
+  "within": true
+ },
+ "WiCE": {
+  "ours": 72.87,
+  "reported": 72.2,
+  "diff": 0.67,
+  "within": true
+ },
+ "mean": {
+  "ours": 72.36,
+  "reported": 72.1,
+  "diff": 0.26,
+  "within": true
+ }
+}

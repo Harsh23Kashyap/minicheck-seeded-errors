@@ -1,0 +1,368 @@
+launch 2026-12-12T04:27:49+0530 pid 93573
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+stopped by the stage at 2026-12-12T04:48:59+0530 after 21 min waiting for admission; relaunched detached
+launch 2026-12-12T04:49:16+0530 pid 4642
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+prt heavy: waiting (under 15 GB disk, or under PRT_HEAVY_GB + 8 GB unheld memory, + 14 GB while swap is over 6 GB)
+Using CPython 3.12.13
+Creating virtual environment at: ./environment/.venv-rerun-7
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+Downloading transformers (11.1MiB)
+Downloading pygments (1.2MiB)
+Downloading numpy (4.8MiB)
+Downloading nltk (1.4MiB)
+Downloading pandas (10.2MiB)
+Downloading blis (1.3MiB)
+Downloading tokenizers (2.8MiB)
+Downloading torch (70.2MiB)
+Downloading sentencepiece (1.1MiB)
+Downloading hf-xet (3.5MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading scipy (19.9MiB)
+Downloading spacy (5.6MiB)
+Downloading en-core-web-sm (12.2MiB)
+ Downloaded en-core-web-sm
+ Downloaded sentencepiece
+ Downloaded pygments
+ Downloaded blis
+ Downloaded nltk
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded numpy
+ Downloaded spacy
+ Downloaded sympy
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded scipy
+ Downloaded torch
+Prepared 68 packages in 29.02s
+Installed 68 packages in 7.97s
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + blis==1.3.4
+ + catalogue==2.0.10
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpathlib==0.26.0
+ + cloudpickle==3.1.3
+ + confection==0.1.5
+ + cymem==2.0.16
+ + en-core-web-sm==3.8.0 (from https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl)
+ + filelock==4.3.3
+ + fsspec==2026.9.0
+ + hf-xet==1.8.2
+ + huggingface-hub==0.36.2
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + langcodes==3.5.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + murmurhash==1.0.16
+ + networkx==3.7
+ + nltk==3.9.2
+ + numpy==2.2.6
+ + packaging==26.4
+ + pandas==2.3.3
+ + pluggy==1.7.0
+ + preshed==3.0.16
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + regex==2026.12.6
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.6.2
+ + scipy==1.16.3
+ + sentencepiece==0.2.0
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smart-open==7.7.1
+ + spacy==3.8.7
+ + spacy-legacy==3.0.12
+ + spacy-loggers==1.0.5
+ + srsly==2.5.6
+ + sympy==1.14.0
+ + thinc==8.3.11
+ + tokenizers==0.22.2
+ + torch==2.8.0
+ + tqdm==4.70.1
+ + transformers==4.56.2
+ + typer==0.29.3
+ + typer-slim==0.24.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wasabi==1.1.3
+ + weasel==0.4.3
+ + wrapt==2.5.2
+env build exit 0 at 2026-12-12T05:28:48+0530
+env 3.12.13 numpy 2.2.6 ./environment/.venv-rerun-7/bin/python
+./scripts/analyse_amendment3.py:86: RuntimeWarning: divide by zero encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: overflow encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:86: RuntimeWarning: invalid value encountered in matmul
+  weighted = (W @ diff) / W.sum(axis=1)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: divide by zero encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: overflow encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+./scripts/analyse_amendment3.py:87: RuntimeWarning: invalid value encountered in matmul
+  pooled = a2.div(W @ ks, W @ ns) - a2.div(W @ kn, W @ nn)
+{
+ "AggreFact-CNN": {
+  "all_groups|accepted": {
+   "overlap_documents": 310,
+   "natural_errors": 550,
+   "seeded_edits": 2555,
+   "gap_doc_weighted": 0.2467708505933744,
+   "gap_doc_weighted_ci95": [
+    0.1969941026981796,
+    0.29651539468015303
+   ],
+   "gap_pooled": 0.28535136096779934,
+   "verdict": "holds the dataset sign"
+  },
+  "all_groups|accepted_entity_excluded": {
+   "overlap_documents": 299,
+   "natural_errors": 528,
+   "seeded_edits": 1728,
+   "gap_doc_weighted": 0.3411294052745951,
+   "gap_doc_weighted_ci95": [
+    0.2912534926792009,
+    0.39139401861773004
+   ],
+   "gap_pooled": 0.3675294612794613,
+   "verdict": "holds the dataset sign"
+  },
+  "not_in_sota_file|accepted": {
+   "overlap_documents": 290,
+   "natural_errors": 488,
+   "seeded_edits": 1943,
+   "gap_doc_weighted": 0.25978191596316746,
+   "gap_doc_weighted_ci95": [
+    0.2068915000854363,
+    0.31268128262831485
+   ],
+   "gap_pooled": 0.2841241784295031,
+   "verdict": "holds the dataset sign"
+  },
+  "in_sota_file|accepted": {
+   "overlap_documents": 13,
+   "natural_errors": 13,
+   "seeded_edits": 36,
+   "gap_doc_weighted": 0.1282051282051282,
+   "gap_doc_weighted_ci95": [
+    -0.14102564102564102,
+    0.40384615384615385
+   ],
+   "gap_pooled": 0.11324786324786329,
+   "verdict": "below floor, descriptive only"
+  }
+ },
+ "AggreFact-XSum": {
+  "all_groups|accepted": {
+   "overlap_documents": 52,
+   "natural_errors": 85,
+   "seeded_edits": 92,
+   "gap_doc_weighted": 0.1217948717948718,
+   "gap_doc_weighted_ci95": [
+    -0.03846153846153844,
+    0.28525641025641024
+   ],
+   "gap_pooled": 0.07301790281329923,
+   "verdict": "interval includes 0"
+  },
+  "all_groups|accepted_entity_excluded": {
+   "overlap_documents": 50,
+   "natural_errors": 83,
+   "seeded_edits": 64,
+   "gap_doc_weighted": 0.23000000000000004,
+   "gap_doc_weighted_ci95": [
+    0.06666666666666668,
+    0.39
+   ],
+   "gap_pooled": 0.20161897590361444,
+   "verdict": "holds the dataset sign"
+  },
+  "not_in_sota_file|accepted": {
+   "overlap_documents": 37,
+   "natural_errors": 70,
+   "seeded_edits": 68,
+   "gap_doc_weighted": 0.0810810810810811,
+   "gap_doc_weighted_ci95": [
+    -0.11711711711711711,
+    0.27027027027027023
+   ],
+   "gap_pooled": 0.06302521008403361,
+   "verdict": "interval includes 0"
+  },
+  "in_sota_file|accepted": {
+   "overlap_documents": 15,
+   "natural_errors": 15,
+   "seeded_edits": 22,
+   "gap_doc_weighted": 0.2222222222222222,
+   "gap_doc_weighted_ci95": [
+    -0.03333333333333333,
+    0.5
+   ],
+   "gap_pooled": 0.16969696969696968,
+   "verdict": "below floor, descriptive only"
+  }
+ }
+}
+analyse exit 0 at 2026-12-12T05:28:57+0530
+matched=True differences=0 numeric=758 max_abs=0.0
+compare exit 0 at 2026-12-12T05:29:01+0530
+passed=True checks=902 failed=0 corruptions rejected=9/9
+{
+ "AggreFact-CNN": {
+  "all_groups|accepted": {
+   "overlap_documents": 310,
+   "natural_errors": 550,
+   "seeded_edits": 2555,
+   "natural_recall": 0.5490909090909091,
+   "seeded_recall": 0.8344422700587084,
+   "gap_doc_weighted": 0.2467708505933744,
+   "gap_doc_weighted_ci95": [
+    0.19699410269817963,
+    0.296515394680153
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    0.19707384054960272,
+    0.296552845024053
+   ],
+   "verdict": "holds the dataset sign",
+   "verdict_own_stream": "holds the dataset sign"
+  },
+  "not_in_sota_file|accepted": {
+   "overlap_documents": 290,
+   "natural_errors": 488,
+   "seeded_edits": 1943,
+   "natural_recall": 0.5614754098360656,
+   "seeded_recall": 0.8455995882655687,
+   "gap_doc_weighted": 0.25978191596316746,
+   "gap_doc_weighted_ci95": [
+    0.2068915000854363,
+    0.3126812826283148
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    0.20752222687458088,
+    0.31123112879759884
+   ],
+   "verdict": "holds the dataset sign",
+   "verdict_own_stream": "holds the dataset sign"
+  },
+  "all_groups|accepted_entity_excluded": {
+   "overlap_documents": 299,
+   "natural_errors": 528,
+   "seeded_edits": 1728,
+   "natural_recall": 0.5549242424242424,
+   "seeded_recall": 0.9224537037037037,
+   "gap_doc_weighted": 0.3411294052745951,
+   "gap_doc_weighted_ci95": [
+    0.2912534926792009,
+    0.39139401861773
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    0.29205437585454314,
+    0.39233445857566696
+   ],
+   "verdict": "holds the dataset sign",
+   "verdict_own_stream": "holds the dataset sign"
+  },
+  "reference_sota_dataset_level_gap": 0.29157680600804536,
+  "seed_stability_all_groups": {
+   "verdicts": [
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": true
+  }
+ },
+ "AggreFact-XSum": {
+  "all_groups|accepted": {
+   "overlap_documents": 52,
+   "natural_errors": 85,
+   "seeded_edits": 92,
+   "natural_recall": 0.611764705882353,
+   "seeded_recall": 0.6847826086956522,
+   "gap_doc_weighted": 0.1217948717948718,
+   "gap_doc_weighted_ci95": [
+    -0.038461538461538436,
+    0.28525641025641024
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    -0.038461538461538464,
+    0.27884615384615385
+   ],
+   "verdict": "interval includes 0",
+   "verdict_own_stream": "interval includes 0"
+  },
+  "not_in_sota_file|accepted": {
+   "overlap_documents": 37,
+   "natural_errors": 70,
+   "seeded_edits": 68,
+   "natural_recall": 0.6428571428571429,
+   "seeded_recall": 0.7058823529411765,
+   "gap_doc_weighted": 0.0810810810810811,
+   "gap_doc_weighted_ci95": [
+    -0.11711711711711711,
+    0.2702702702702703
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    -0.1126126126126126,
+    0.2747747747747748
+   ],
+   "verdict": "interval includes 0",
+   "verdict_own_stream": "interval includes 0"
+  },
+  "all_groups|accepted_entity_excluded": {
+   "overlap_documents": 50,
+   "natural_errors": 83,
+   "seeded_edits": 64,
+   "natural_recall": 0.6265060240963856,
+   "seeded_recall": 0.828125,
+   "gap_doc_weighted": 0.23,
+   "gap_doc_weighted_ci95": [
+    0.06666666666666668,
+    0.39
+   ],
+   "gap_doc_weighted_ci95_own_stream": [
+    0.06666666666666667,
+    0.3866666666666667
+   ],
+   "verdict": "holds the dataset sign",
+   "verdict_own_stream": "holds the dataset sign"
+  },
+  "reference_sota_dataset_level_gap": 0.03962703962703962,
+  "seed_stability_all_groups": {
+   "verdicts": [
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "interval includes 0",
+    "holds the dataset sign"
+   ],
+   "same_verdict_all_seeds": false
+  }
+ }
+}
+rerun validation exit 0 at 2026-12-12T05:29:56+0530

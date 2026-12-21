@@ -1,0 +1,9 @@
+# Structural numbers shown on the page that are not results
+# "Table 2" of the paper
+2
+# EMNLP 2024, the venue year in the footer citation
+2024
+# SIL Open Font License 1.1, the font licence version
+1.1
+# the count of datasets studied (AggreFact-CNN, AggreFact-XSum, WiCE), in a heading
+3

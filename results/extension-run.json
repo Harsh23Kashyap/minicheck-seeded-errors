@@ -1,0 +1,349 @@
+{
+ "ran": true,
+ "label": "AMENDMENT-6 (sealed in results/freeze-amendment-6.json): the seeded-minus-natural gap away from the 0.5 threshold (per-dataset AUROC and matched-specificity recalls with paired document-cluster intervals), negation-excluded and single-type gaps, the pooled within-document gap and the document overlap of the not_in_sota_file stratum; analysis of kept score files only, no model call",
+ "command": "cd . && environment/.venv/bin/python scripts/receipt.py results/test-amendment-6-receipt.json.gz -- environment/.venv/bin/python scripts/analyse_amendment6.py > results/logs/amendment-6-analyse.log 2>&1",
+ "started": "2026-12-12T07:55:32+05:30",
+ "finished": "2026-12-12T07:55:45+05:30",
+ "exit_code": 0,
+ "timed_out": false,
+ "outputs": [
+  "results/test-amendment-6/analysis.json",
+  "results/test-amendment-6/progress.jsonl",
+  "results/test-amendment-6-receipt.json.gz",
+  "results/logs/amendment-6-analyse.log",
+  "results/freeze-amendment-6.json",
+  "AMENDMENT-6.md",
+  "scripts/analyse_amendment6.py"
+ ],
+ "receipts": 14,
+ "receipts_detail": {
+  "sealed run attempt 2": "results/test-receipt.json.gz",
+  "AMENDMENT-1": "results/test-amendment-1-receipt.json.gz",
+  "AMENDMENT-2 score": "results/test-amendment-2-score-receipt.json.gz",
+  "AMENDMENT-2 judge": "results/test-amendment-2-judge-receipt.json.gz",
+  "AMENDMENT-2 analyse": "results/test-amendment-2-analyse-receipt.json.gz",
+  "AMENDMENT-3 analyse": "results/test-amendment-3-receipt.json.gz",
+  "AMENDMENT-5 analyse-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/analyse-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1.316
+  },
+  "AMENDMENT-5 base-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/base-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1120.659
+  },
+  "AMENDMENT-5 seed0-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/seed0-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1497.033
+  },
+  "AMENDMENT-5 seed1-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/seed1-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1529.655
+  },
+  "AMENDMENT-5 seed2-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/seed2-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1475.587
+  },
+  "AMENDMENT-5 seed3-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/seed3-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1454.385
+  },
+  "AMENDMENT-5 seed4-attempt1": {
+   "receipt": "results/test-amendment-5-receipts/seed4-attempt1.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 1508.386
+  },
+  "AMENDMENT-6 analyse": {
+   "receipt": "results/test-amendment-6-receipt.json.gz",
+   "exit_code": 0,
+   "timed_out": false,
+   "seconds": 12.127
+  }
+ },
+ "notes": [
+  "Light CPU analysis (12.1 s in the receipt), run directly as PROTOCOL light analysis, not through prt heavy.",
+  "Checks inside the run: entity-excluded dataset-level gaps equal results/test-amendment-3/analysis.json and the within-document gaps (document-weighted and pooled, points and intervals) equal results/test-amendment-5-analysis/analysis.json, maximum absolute difference 0.0 over all seeds (checks_passed true).",
+  "numpy printed divide, overflow and invalid-value RuntimeWarnings inside matmul (log), as in AMENDMENT-3; the fake-score smoke test matched a brute-force loop within 2.2e-16 with the same warnings, and every value in analysis.json is finite or null by design (single types with no edits)."
+ ],
+ "earlier_record": {
+  "ran": true,
+  "label": "AMENDMENT-5 (sealed in results/freeze-amendment-5.json): the AMENDMENT-4 within-document design on the full public AggreFact release run to the end in a new folder; 2,020 cohort rows and five edit seeds rescored",
+  "command": "cd . && bash scripts/amendment5_launch.sh >> results/logs/amendment-5-launch.log 2>&1 (each scoring stage: cd ../../toolkit && PRT_HEAVY_GB=10 RECEIPT_TIMEOUT=7200 python3 -m prt heavy -- environment/.venv/bin/python scripts/receipt.py <receipt> -- environment/.venv/bin/python scripts/amendment5_score.py --stage base | --stage seed --seed N; then environment/.venv/bin/python scripts/receipt.py <receipt> -- environment/.venv/bin/python scripts/analyse_amendment4.py --in results/test-amendment-5 --out results/test-amendment-5-analysis)",
+  "started": "2026-12-12T01:53:10+05:30",
+  "finished": "2026-12-12T04:20:19+05:30",
+  "exit_code": 0,
+  "outputs": [
+   "results/test-amendment-5/a4-base-check.json",
+   "results/test-amendment-5/a4-seed-check-s0.json",
+   "results/test-amendment-5/a4-seed-check-s1.json",
+   "results/test-amendment-5/base-scores.jsonl",
+   "results/test-amendment-5/cohort.jsonl",
+   "results/test-amendment-5/score-progress.jsonl",
+   "results/test-amendment-5/seeded-scores-s0.jsonl",
+   "results/test-amendment-5/seeded-scores-s1.jsonl",
+   "results/test-amendment-5/seeded-scores-s2.jsonl",
+   "results/test-amendment-5/seeded-scores-s3.jsonl",
+   "results/test-amendment-5/seeded-scores-s4.jsonl",
+   "results/test-amendment-5/sota-rescore-check.json",
+   "results/test-amendment-5-analysis/analysis.json",
+   "results/test-amendment-5-analysis/progress.jsonl",
+   "results/test-amendment-5-receipts/analyse-attempt1.json.gz",
+   "results/test-amendment-5-receipts/base-attempt1.json.gz",
+   "results/test-amendment-5-receipts/seed0-attempt1.json.gz",
+   "results/test-amendment-5-receipts/seed1-attempt1.json.gz",
+   "results/test-amendment-5-receipts/seed2-attempt1.json.gz",
+   "results/test-amendment-5-receipts/seed3-attempt1.json.gz",
+   "results/test-amendment-5-receipts/seed4-attempt1.json.gz",
+   "results/logs/amendment-5-launch.log",
+   "results/freeze-amendment-5.json",
+   "AMENDMENT-5.md"
+  ],
+  "receipts": 13,
+  "receipts_detail": {
+   "sealed run attempt 2": "results/test-receipt.json.gz",
+   "AMENDMENT-1": "results/test-amendment-1-receipt.json.gz",
+   "AMENDMENT-2 score": "results/test-amendment-2-score-receipt.json.gz",
+   "AMENDMENT-2 judge": "results/test-amendment-2-judge-receipt.json.gz",
+   "AMENDMENT-2 analyse": "results/test-amendment-2-analyse-receipt.json.gz",
+   "AMENDMENT-3 analyse": "results/test-amendment-3-receipt.json.gz",
+   "AMENDMENT-5 analyse-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/analyse-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1.316
+   },
+   "AMENDMENT-5 base-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/base-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1120.659
+   },
+   "AMENDMENT-5 seed0-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/seed0-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1497.033
+   },
+   "AMENDMENT-5 seed1-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/seed1-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1529.655
+   },
+   "AMENDMENT-5 seed2-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/seed2-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1475.587
+   },
+   "AMENDMENT-5 seed3-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/seed3-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1454.385
+   },
+   "AMENDMENT-5 seed4-attempt1": {
+    "receipt": "results/test-amendment-5-receipts/seed4-attempt1.json.gz",
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 1508.386
+   }
+  },
+  "notes": [
+   "AMENDMENT-4 (results/test-amendment-4/) stopped during seed 2 on 11 Dec with no receipt; its partial files are kept unedited and used only for the same-checkpoint checks a4-base-check.json and a4-seed-check-s0/s1.json."
+  ],
+  "earlier_record": {
+   "ran": true,
+   "label": "AMENDMENT-3 (sealed in results/freeze-amendment-3.json): within-document gaps, entity-excluded gaps, AggreFact-CNN minus WiCE, judge truncation; analysis of kept score files only, no model call",
+   "command": "cd . && environment/.venv/bin/python scripts/receipt.py results/test-amendment-3-receipt.json.gz -- environment/.venv/bin/python scripts/analyse_amendment3.py",
+   "started": "2026-12-11T02:17:23+05:30",
+   "finished": "2026-12-11T02:17:25+05:30",
+   "exit_code": 0,
+   "timed_out": false,
+   "receipt": "results/test-amendment-3-receipt.json.gz",
+   "receipt_seconds": 2.662,
+   "outputs": [
+    "results/test-amendment-3/analysis.json",
+    "results/test-amendment-3/progress.jsonl",
+    "results/test-amendment-3-receipt.json.gz",
+    "results/logs/amendment-3-analyse.log",
+    "results/freeze-amendment-3.json",
+    "results/test-amendment-2/generator-check.json",
+    "results/test-amendment-2/score-progress.jsonl",
+    "results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+    "results/test-amendment-2/seeded-rejected-scores-s1.jsonl",
+    "results/test-amendment-2/seeded-rejected-scores-s2.jsonl",
+    "results/test-amendment-2/seeded-rejected-scores-s3.jsonl",
+    "results/test-amendment-2/seeded-rejected-scores-s4.jsonl",
+    "results/test-amendment-2/judge-marks.jsonl",
+    "results/test-amendment-2/judge-progress.jsonl",
+    "results/test-amendment-2/analysis.json",
+    "results/test-amendment-2/analyse-progress.jsonl",
+    "results/test-amendment-2-score-receipt.json.gz",
+    "results/test-amendment-2-judge-receipt.json.gz",
+    "results/test-amendment-2-analyse-receipt.json.gz",
+    "results/logs/amendment-2-launch.log",
+    "results/logs/amendment-2-score.log",
+    "results/logs/amendment-2-judge.log",
+    "results/logs/amendment-2-analyse.log",
+    "results/test/base-scores.jsonl",
+    "results/test/progress.jsonl",
+    "results/test/reproduction.json",
+    "results/test/seeded-scores-s0.jsonl",
+    "results/test/seeded-scores-s1.jsonl",
+    "results/test/seeded-scores-s2.jsonl",
+    "results/test/seeded-scores-s3.jsonl",
+    "results/test/seeded-scores-s4.jsonl",
+    "results/test-receipt.json.gz",
+    "results/test-amendment-1/progress.jsonl",
+    "results/test-amendment-1/reproduction.json",
+    "results/test-amendment-1/summary.json",
+    "results/test-amendment-1-receipt.json.gz"
+   ],
+   "receipts": 6,
+   "receipts_detail": {
+    "sealed run attempt 2": "results/test-receipt.json.gz",
+    "AMENDMENT-1": "results/test-amendment-1-receipt.json.gz",
+    "AMENDMENT-2 score": "results/test-amendment-2-score-receipt.json.gz",
+    "AMENDMENT-2 judge": "results/test-amendment-2-judge-receipt.json.gz",
+    "AMENDMENT-2 analyse": "results/test-amendment-2-analyse-receipt.json.gz",
+    "AMENDMENT-3 analyse": "results/test-amendment-3-receipt.json.gz"
+   },
+   "notes": [
+    "amendment2_check_max_abs_diff (0.0015 to 0.0042 over seeds) is not 0: the gap points equal AMENDMENT-2 exactly, but AMENDMENT-2 resampled 1,205 clusters (natural, accepted-source and rejected-source items) and this run resamples the 1,085 clusters of natural and accepted-source items; with the rejected-source clusters added the AMENDMENT-2 intervals reproduce with difference 0.0 for all five seeds (private/scratch/a3-smoke/a2_check.py, run after the analysis).",
+    "numpy printed divide, overflow and invalid-value RuntimeWarnings inside matmul (log results/logs/amendment-3-analyse.log); the same warning appeared on synthetic data where all 10,000 resampled values matched a brute-force loop to within 2e-16 (private/scratch/a3-smoke/smoke.py), and every interval in analysis.json is finite."
+   ],
+   "earlier_record": {
+    "ran": true,
+    "label": "AMENDMENT-2 (sealed in results/freeze-amendment-2.json): rejected-source seeding, score-blind local judge, analysis",
+    "command": "cd . && environment/.venv/bin/python scripts/receipt.py results/test-amendment-2-analyse-receipt.json.gz -- environment/.venv/bin/python scripts/analyse_amendment2.py",
+    "commands": [
+     {
+      "step": "score",
+      "command": "cd ../../toolkit && PRT_HEAVY_GB=10 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/receipt.py ./results/test-amendment-2-score-receipt.json.gz -- ./environment/.venv/bin/python ./scripts/amendment2_score.py",
+      "queued": "2026-12-10T15:33:06+05:30",
+      "finished": "2026-12-10T20:03:10+05:30",
+      "exit_code": 0,
+      "receipt": "results/test-amendment-2-score-receipt.json.gz",
+      "receipt_seconds": 15543.317
+     },
+     {
+      "step": "judge",
+      "command": "cd ../../toolkit && PRT_HEAVY_GB=6 python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/receipt.py ./results/test-amendment-2-judge-receipt.json.gz -- ./environment/.venv/bin/python ./scripts/amendment2_judge.py",
+      "queued": "2026-12-10T15:33:06+05:30",
+      "finished": "2026-12-10T15:49:49+05:30",
+      "exit_code": 0,
+      "receipt": "results/test-amendment-2-judge-receipt.json.gz",
+      "receipt_seconds": 880.251
+     },
+     {
+      "step": "analyse",
+      "command": "cd . && environment/.venv/bin/python scripts/receipt.py results/test-amendment-2-analyse-receipt.json.gz -- environment/.venv/bin/python scripts/analyse_amendment2.py",
+      "started": "2026-12-10T23:31:00+05:30",
+      "finished": "2026-12-10T23:31:04+05:30",
+      "exit_code": 0,
+      "receipt": "results/test-amendment-2-analyse-receipt.json.gz",
+      "receipt_seconds": 4.096
+     }
+    ],
+    "started": "2026-12-10T15:33:06+05:30",
+    "finished": "2026-12-10T23:31:04+05:30",
+    "exit_code": 0,
+    "timed_out": false,
+    "interruption": "The laptop rebooted at about 20:38 on 10 Dec. Score (exit 0 at 20:03) and judge (exit 0 at 15:49) had both finished; nothing was resumed or regenerated. The analysis ran after the restart, at 23:31.",
+    "outputs": [
+     "results/test-amendment-2/generator-check.json",
+     "results/test-amendment-2/score-progress.jsonl",
+     "results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+     "results/test-amendment-2/seeded-rejected-scores-s1.jsonl",
+     "results/test-amendment-2/seeded-rejected-scores-s2.jsonl",
+     "results/test-amendment-2/seeded-rejected-scores-s3.jsonl",
+     "results/test-amendment-2/seeded-rejected-scores-s4.jsonl",
+     "results/test-amendment-2/judge-marks.jsonl",
+     "results/test-amendment-2/judge-progress.jsonl",
+     "results/test-amendment-2/analysis.json",
+     "results/test-amendment-2/analyse-progress.jsonl",
+     "results/test-amendment-2-score-receipt.json.gz",
+     "results/test-amendment-2-judge-receipt.json.gz",
+     "results/test-amendment-2-analyse-receipt.json.gz",
+     "results/logs/amendment-2-launch.log",
+     "results/logs/amendment-2-score.log",
+     "results/logs/amendment-2-judge.log",
+     "results/logs/amendment-2-analyse.log",
+     "results/test/base-scores.jsonl",
+     "results/test/progress.jsonl",
+     "results/test/reproduction.json",
+     "results/test/seeded-scores-s0.jsonl",
+     "results/test/seeded-scores-s1.jsonl",
+     "results/test/seeded-scores-s2.jsonl",
+     "results/test/seeded-scores-s3.jsonl",
+     "results/test/seeded-scores-s4.jsonl",
+     "results/test-receipt.json.gz",
+     "results/test-amendment-1/progress.jsonl",
+     "results/test-amendment-1/reproduction.json",
+     "results/test-amendment-1/summary.json",
+     "results/test-amendment-1-receipt.json.gz"
+    ],
+    "receipts": 5,
+    "receipts_detail": {
+     "sealed run attempt 2": "results/test-receipt.json.gz",
+     "AMENDMENT-1": "results/test-amendment-1-receipt.json.gz",
+     "AMENDMENT-2 score": "results/test-amendment-2-score-receipt.json.gz",
+     "AMENDMENT-2 judge": "results/test-amendment-2-judge-receipt.json.gz",
+     "AMENDMENT-2 analyse": "results/test-amendment-2-analyse-receipt.json.gz"
+    },
+    "earlier_record": {
+     "ran": true,
+     "command": "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python ./scripts/receipt.py ./results/test-receipt.json.gz -- ./environment/.venv/bin/python ./scripts/run_test.py",
+     "started": "2026-12-09T10:42:20+05:30",
+     "finished": "2026-12-09T13:29:20+05:30",
+     "exit_code": 1,
+     "timed_out": false,
+     "outputs": [
+      "results/test/base-scores.jsonl",
+      "results/test/progress.jsonl",
+      "results/test/reproduction.json",
+      "results/test/seeded-scores-s0.jsonl",
+      "results/test/seeded-scores-s1.jsonl",
+      "results/test/seeded-scores-s2.jsonl",
+      "results/test/seeded-scores-s3.jsonl",
+      "results/test/seeded-scores-s4.jsonl",
+      "results/test-receipt.json.gz",
+      "results/test-amendment-1/progress.jsonl",
+      "results/test-amendment-1/reproduction.json",
+      "results/test-amendment-1/summary.json",
+      "results/test-amendment-1-receipt.json.gz"
+     ],
+     "receipts": 2,
+     "failure_kept": true,
+     "stderr_tail": "`torch_dtype` is deprecated! Use `dtype` instead!\nTraceback (most recent call last):\n  File \"./scripts/run_test.py\", line 91, in <module>\n    main()\n  File \"./scripts/run_test.py\", line 84, in main\n    json.dump(repro, f, indent=1)\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/__init__.py\", line 179, in dump\n    for chunk in iterable:\n                 ^^^^^^^^\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"~/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type bool is not JSON serializable\n",
+     "amendment": {
+      "file": "AMENDMENT-1.md",
+      "command": "cd . && environment/.venv/bin/python scripts/receipt.py results/test-amendment-1-receipt.json.gz -- environment/.venv/bin/python scripts/analyse_amendment1.py",
+      "started": "2026-12-09T13:39:51+05:30",
+      "finished": "2026-12-09T13:41:30+05:30",
+      "exit_code": 0,
+      "outputs": [
+       "results/test-amendment-1/progress.jsonl",
+       "results/test-amendment-1/reproduction.json",
+       "results/test-amendment-1/summary.json",
+       "results/test-amendment-1-receipt.json.gz"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

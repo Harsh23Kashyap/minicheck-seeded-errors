@@ -1,0 +1,79 @@
+{
+ "label": "clean rerun of the AMENDMENT-5 analysis",
+ "environment": "fresh venv environment/.venv-rerun-7 built by uv sync --frozen --no-cache from environment/uv.lock; PYTHONDONTWRITEBYTECODE=1 and python -B (no bytecode cache), HF_HOME, TORCH_HOME and XDG_CACHE_HOME pointed at an empty directory, Hugging Face offline; output into a new directory",
+ "rerun_interpreter_outside_first_run_env": true,
+ "rerun_venv": "environment/.venv-rerun-7",
+ "first_run_venv": "environment/.venv",
+ "commands": [
+  "bash scripts/rerun_launch_7.sh",
+  "environment/.venv-rerun-7/bin/python -B scripts/analyse_amendment4.py --in results/test-amendment-5 --out results/rerun-7/test-amendment-5-analysis"
+ ],
+ "scope": "Analysis step of AMENDMENT-5 only (scripts/analyse_amendment4.py on results/test-amendment-5): within-document gaps per dataset, edit seed and stratum, the entity-excluded arm, verdicts and seed stability. The model scoring was not re-run by this stage. Its repeats: the 2,020 base rows and the edits of seeds 0 and 1 were scored twice by separate processes (AMENDMENT-4 on 11 Dec, AMENDMENT-5 on 12 Dec) and the files are byte-identical (a4-*-check.json, max difference 0.0, 0 flips); seeds 2 to 4 were scored once; the 344-row SOTA-file subset matches the sealed SOTA run within 2.9e-6. A full scoring rerun is unrun.",
+ "scoring_repeat_checks": {
+  "a4-base-check.json": {
+   "n_new": 2020,
+   "n_old": 2020,
+   "n_compared": 2020,
+   "only_new": 0,
+   "only_old": 0,
+   "max_abs_diff": 0.0,
+   "n_above_tolerance": 0,
+   "tolerance": 0.0001,
+   "decision_flips": 0
+  },
+  "a4-seed-check-s0.json": {
+   "n_new": 2647,
+   "n_old": 2647,
+   "n_compared": 2647,
+   "only_new": 0,
+   "only_old": 0,
+   "max_abs_diff": 0.0,
+   "n_above_tolerance": 0,
+   "tolerance": 0.0001,
+   "decision_flips": 0
+  },
+  "a4-seed-check-s1.json": {
+   "n_new": 2647,
+   "n_old": 2647,
+   "n_compared": 2647,
+   "only_new": 0,
+   "only_old": 0,
+   "max_abs_diff": 0.0,
+   "n_above_tolerance": 0,
+   "tolerance": 0.0001,
+   "decision_flips": 0
+  }
+ },
+ "receipt": "results/rerun-7-analyse-receipt.json.gz",
+ "receipt_exit_code": 0,
+ "compared": [
+  "results/test-amendment-5-analysis/analysis.json (every field)",
+  "results/test-amendment-5-analysis/progress.jsonl (input hashes and stage order)"
+ ],
+ "excluded_fields": [
+  "progress.jsonl seconds (timings)",
+  "receipt stdout, stderr and timings"
+ ],
+ "tolerances": {
+  "counts, verdicts, strings and booleans": "exact",
+  "numbers": 1e-12
+ },
+ "n_exact_fields": 137,
+ "n_numeric_fields": 758,
+ "max_abs_numeric_diff": 0.0,
+ "first_run": "results/test-amendment-5-analysis",
+ "first_run_sha256": "da8a3d7cd8771b1a14791548f9bc7bd6062bf4ba9839a4d207cae9053e3f5044",
+ "rerun_sha256": "da8a3d7cd8771b1a14791548f9bc7bd6062bf4ba9839a4d207cae9053e3f5044",
+ "byte_identical": true,
+ "matched": true,
+ "differences": [],
+ "n_differences": 0,
+ "comparator": "validate/compare_rerun_amendment5.py",
+ "driver_sha256": {
+  "scripts/rerun_launch_7.sh": "6a8c3b902faa092a4d18b422ca61cb37ded81d4edb145e057e02e3b9927ec163",
+  "validate/compare_rerun_amendment5.py": "102b1d4048c789debd5db21ebdcf81513b0beb061c002413717db522202350dd",
+  "validate/compare_rerun_amendment4.py": "22f8f5fdbe689d48a6ac4eda5b3271c90e6edb89def37d5a50fc60341bf9d769",
+  "scripts/analyse_amendment4.py": "6494c584d83d63b7c753bdb161957fef27fb2c97cf05c476126a8268bd3f2f53"
+ },
+ "launch_log": "results/logs/rerun-7-launch.log"
+}

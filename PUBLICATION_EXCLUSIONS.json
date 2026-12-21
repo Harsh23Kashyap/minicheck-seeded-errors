@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "scope": "private-inputs-not-projected",
+  "inputs": {
+    "private/audit-sheet-marked.jsonl": {
+      "original_sha256": "52dbf842ecd2712e72ff0e1c7ff9a9bab3a738412e10899e5127a42883532bfd",
+      "reason": "private audit marks derived from unlicensed claim text; not projected into site"
+    }
+  },
+  "notice": "Records identify original inputs withheld from this publication copy; they do not rerun the original private-input validation."
+}

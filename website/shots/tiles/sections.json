@@ -1,0 +1,426 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "desktop": {
+   "width": 1440,
+   "height": 900,
+   "navH": 72,
+   "scrollHeight": 10800,
+   "screens": 12,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero hero--product is-still is-entered",
+     "top": 0,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-02-a.jpg",
+       "scrollY": 900
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "finding",
+     "cls": "section statement mo-wh",
+     "top": 1800,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-03-a.jpg",
+       "scrollY": 1800
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "threshold",
+     "cls": "section",
+     "top": 2700,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-04-a.jpg",
+       "scrollY": 2700
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "documents",
+     "cls": "section",
+     "top": 3600,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-05-a.jpg",
+       "scrollY": 3600
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "selection",
+     "cls": "section",
+     "top": 4500,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-06-a.jpg",
+       "scrollY": 4500
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "edits",
+     "cls": "section",
+     "top": 5400,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-07-a.jpg",
+       "scrollY": 5400
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "misses",
+     "cls": "section ground-inverse",
+     "top": 6300,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-08-a.jpg",
+       "scrollY": 6300
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "bench",
+     "cls": "section g2",
+     "top": 7200,
+     "h": 1800,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-09-a.jpg",
+       "scrollY": 7200
+      },
+      {
+       "file": "desktop-sec-09-b.jpg",
+       "scrollY": 8100
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "checks",
+     "cls": "section",
+     "top": 9000,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-10-a.jpg",
+       "scrollY": 9000
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "footer",
+     "id": "contact",
+     "cls": "footer closing",
+     "top": 9900,
+     "h": 900,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "desktop-sec-11-a.jpg",
+       "scrollY": 9900
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  },
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 56,
+   "scrollHeight": 17037,
+   "screens": 20.19,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "top",
+     "cls": "hero hero--product is-still is-entered",
+     "top": 0,
+     "h": 844,
+     "hScreens": 1,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "paper",
+     "cls": "section",
+     "top": 844,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 844
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 1688
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "finding",
+     "cls": "section statement mo-wh",
+     "top": 2532,
+     "h": 1088,
+     "hScreens": 1.29,
+     "offGrid": 244,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 2532
+      },
+      {
+       "file": "mobile-sec-03-b.jpg",
+       "scrollY": 2776
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "threshold",
+     "cls": "section",
+     "top": 3620,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 3620
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 4464
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "documents",
+     "cls": "section",
+     "top": 5308,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 5308
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 6152
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "selection",
+     "cls": "section",
+     "top": 6996,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 6996
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 7840
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "edits",
+     "cls": "section",
+     "top": 8684,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 8684
+      },
+      {
+       "file": "mobile-sec-07-b.jpg",
+       "scrollY": 9528
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "misses",
+     "cls": "section ground-inverse",
+     "top": 10372,
+     "h": 1251,
+     "hScreens": 1.48,
+     "offGrid": 407,
+     "tiles": [
+      {
+       "file": "mobile-sec-08-a.jpg",
+       "scrollY": 10372
+      },
+      {
+       "file": "mobile-sec-08-b.jpg",
+       "scrollY": 10779
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "bench",
+     "cls": "section g2",
+     "top": 11623,
+     "h": 2489,
+     "hScreens": 2.95,
+     "offGrid": 801,
+     "tiles": [
+      {
+       "file": "mobile-sec-09-a.jpg",
+       "scrollY": 11623
+      },
+      {
+       "file": "mobile-sec-09-b.jpg",
+       "scrollY": 12467
+      },
+      {
+       "file": "mobile-sec-09-c.jpg",
+       "scrollY": 13268
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "checks",
+     "cls": "section",
+     "top": 14112,
+     "h": 1688,
+     "hScreens": 2,
+     "offGrid": 0,
+     "tiles": [
+      {
+       "file": "mobile-sec-10-a.jpg",
+       "scrollY": 14112
+      },
+      {
+       "file": "mobile-sec-10-b.jpg",
+       "scrollY": 14956
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "footer",
+     "id": "contact",
+     "cls": "footer closing",
+     "top": 15800,
+     "h": 1237,
+     "hScreens": 1.47,
+     "offGrid": 393,
+     "tiles": [
+      {
+       "file": "mobile-sec-11-a.jpg",
+       "scrollY": 15800
+      },
+      {
+       "file": "mobile-sec-11-b.jpg",
+       "scrollY": 16193
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-12-12T03:55:52.374Z"
+}

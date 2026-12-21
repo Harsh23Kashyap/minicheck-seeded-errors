@@ -1,0 +1,2550 @@
+{
+ "validator": "validate/validate_amendment2.py",
+ "validates": "results/rerun-4/test-amendment-2/analysis.json (AMENDMENT-2)",
+ "method": "second implementation: no src/ or scripts/ imports; points and counts exact (1e-9), Wilson intervals within 1e-6 (z rounding); cluster intervals from its own resampling stream (PCG64 7919, 10,000 resamples, documents drawn jointly) within 0.02 absolute (recalls, gaps) or 12% relative (miss ratios; kappa 24%)",
+ "inputs": {
+  "results/rerun-4/test-amendment-2/analysis.json": "0a06e210b300e7c76ce78321170e6724fcce54af95d031717eb6b8da921e82b0",
+  "results/rerun-4/test-amendment-2/generator-check.json": "add39a8b1fff3925df5059d83d585cfac020f5dad49139b6f1ce2a61dc6211b8",
+  "results/test/base-scores.jsonl": "1477385e5b4b44eae16e8fa402f7f1ddb1154e038b591b07564bdb998c073340",
+  "results/test-amendment-1/summary.json": "bbd4fd9e58f29b7eeced49a8ac87596fdef37a0d9d6350b4dd1d812256239762",
+  "results/test-amendment-2/judge-marks.jsonl": "b4e1d9bb6be503de42d347b5059d687ccfb7c034a488aeb41ba353d74bde342d",
+  "private/audit-sheet-marked.jsonl": "52dbf842ecd2712e72ff0e1c7ff9a9bab3a738412e10899e5127a42883532bfd",
+  "results/test/seeded-scores-s0.jsonl": "fbc7d32bbfae6c5f13bd830f55c2b8ea4050498e56dbd85ce270840051c27991",
+  "results/test/seeded-scores-s1.jsonl": "57628ac358ac22cb15b23d7c7e518769b05f8acac64fd67cea07b7214afb0bcd",
+  "results/test/seeded-scores-s2.jsonl": "30c6687b9243e154f1ecf78781115c3072a0e91cbcc8a846e3f54d631ea3ae7c",
+  "results/test/seeded-scores-s3.jsonl": "87e825c7bdf56db3487e242a39dced4d561ced91b037b88f2c6e238ab8f32a3f",
+  "results/test/seeded-scores-s4.jsonl": "6ffb10ede11d3301f7e2502ed91cff1a9acd08ccea8529642cc33d736f3bfe5b",
+  "results/test-amendment-2/seeded-rejected-scores-s0.jsonl": "64c08ccdf6ae6d7f8aa6ed3676891d2ed061004d05e13918ac27b98dbce3aca3",
+  "results/test-amendment-2/seeded-rejected-scores-s1.jsonl": "b63c9608fbd6d448b1564ab732d3f027d759c44a81cc81a9cebf0dd1dfe386df",
+  "results/test-amendment-2/seeded-rejected-scores-s2.jsonl": "5d2ddd270cf967d3d257cc3ebd2eec244c98805b2db4c630e8122ee0ac8057cc",
+  "results/test-amendment-2/seeded-rejected-scores-s3.jsonl": "1550a739ecb1f7ffacc8923b460d029892ea37281513a75a580c26325c4f8e05",
+  "results/test-amendment-2/seeded-rejected-scores-s4.jsonl": "04d52033f1bfc6453d3d0521a5672ef435ae53fda00c5ff12951319dab2aa6e8"
+ },
+ "passed": true,
+ "n_checks": 489,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "name": "hash results/test/base-scores.jsonl",
+   "ok": true,
+   "detail": "reported 1477385e5b4b"
+  },
+  {
+   "name": "hash results/test-amendment-1/summary.json",
+   "ok": true,
+   "detail": "bbd4fd9e58f29b7eeced49a8ac87596fdef37a0d9d6350b4dd1d812256239762"
+  },
+  {
+   "name": "hash results/test-amendment-2/judge-marks.jsonl",
+   "ok": true,
+   "detail": "reported b4e1d9bb6be5"
+  },
+  {
+   "name": "hash private/audit-sheet-marked.jsonl",
+   "ok": true,
+   "detail": "reported 52dbf842ecd2"
+  },
+  {
+   "name": "hash results/test/seeded-scores-s0.jsonl",
+   "ok": true,
+   "detail": "reported fbc7d32bbfae"
+  },
+  {
+   "name": "hash results/test/seeded-scores-s1.jsonl",
+   "ok": true,
+   "detail": "reported 57628ac358ac"
+  },
+  {
+   "name": "hash results/test/seeded-scores-s2.jsonl",
+   "ok": true,
+   "detail": "reported 30c6687b9243"
+  },
+  {
+   "name": "hash results/test/seeded-scores-s3.jsonl",
+   "ok": true,
+   "detail": "reported 87e825c7bdf5"
+  },
+  {
+   "name": "hash results/test/seeded-scores-s4.jsonl",
+   "ok": true,
+   "detail": "reported 6ffb10ede11d"
+  },
+  {
+   "name": "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "ok": true,
+   "detail": "reported 64c08ccdf6ae"
+  },
+  {
+   "name": "hash results/test-amendment-2/seeded-rejected-scores-s1.jsonl",
+   "ok": true,
+   "detail": "reported b63c9608fbd6"
+  },
+  {
+   "name": "hash results/test-amendment-2/seeded-rejected-scores-s2.jsonl",
+   "ok": true,
+   "detail": "reported 5d2ddd270cf9"
+  },
+  {
+   "name": "hash results/test-amendment-2/seeded-rejected-scores-s3.jsonl",
+   "ok": true,
+   "detail": "reported 1550a739ecb1"
+  },
+  {
+   "name": "hash results/test-amendment-2/seeded-rejected-scores-s4.jsonl",
+   "ok": true,
+   "detail": "reported 04d52033f1bf"
+  },
+  {
+   "name": "generator check: 1,696 of 1,696 seed-0 edits identical",
+   "ok": true,
+   "detail": "{'kept_seed0_edits': 1696, 'regenerated_seed0_edits': 1696, 'identical_claim_text': 1696, 'passed': True, 'seconds': 35.9}"
+  },
+  {
+   "name": "rejected supported claims 55, 59, 49 (163)",
+   "ok": true,
+   "detail": "{'AggreFact-XSum': 59, 'WiCE': 49, 'AggreFact-CNN': 55}"
+  },
+  {
+   "name": "base uids unique, 1,475 rows",
+   "ok": true,
+   "detail": "1475"
+  },
+  {
+   "name": "natural errors 57, 273, 247",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0: edit identities (uid form, source, dataset, cluster, label, score range, source arm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 0: 375 rejected-source edits",
+   "ok": true,
+   "detail": "375"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: counts",
+   "ok": true,
+   "detail": "{'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54} vs {'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54}"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: counts",
+   "ok": true,
+   "detail": "{'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59} vs {'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59}"
+  },
+  {
+   "name": "seed 0 WiCE: counts",
+   "ok": true,
+   "detail": "{'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47} vs {'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47}"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "got 0.5087719298 reported 0.5087719298"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: accepted n",
+   "ok": true,
+   "detail": "(1147, 1147.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.8003487358 reported 0.8003487358"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "got 0.291576806 reported 0.291576806"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: rejected n",
+   "ok": true,
+   "detail": "(141, 141.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9787234043 reported 0.9787234043"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "got 0.4699514744 reported 0.4699514744"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: unfiltered n",
+   "ok": true,
+   "detail": "(1288, 1288.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8198757764 reported 0.8198757764"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.3111038466 reported 0.3111038466"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.01952704056 reported 0.01952704056"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "got 0.6923076923 reported 0.6923076923"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: accepted n",
+   "ok": true,
+   "detail": "(429, 429.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7319347319 reported 0.7319347319"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "got 0.03962703963 reported 0.03962703963"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9145299145 reported 0.9145299145"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "got 0.2222222222 reported 0.2222222222"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: unfiltered n",
+   "ok": true,
+   "detail": "(546, 546.0)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.7710622711 reported 0.7710622711"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.07875457875 reported 0.07875457875"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.03912753913 reported 0.03912753913"
+  },
+  {
+   "name": "seed 0 WiCE: natural recall",
+   "ok": true,
+   "detail": "got 0.8987854251 reported 0.8987854251"
+  },
+  {
+   "name": "seed 0 WiCE: accepted n",
+   "ok": true,
+   "detail": "(120, 120.0)"
+  },
+  {
+   "name": "seed 0 WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7583333333 reported 0.7583333333"
+  },
+  {
+   "name": "seed 0 WiCE: accepted gap",
+   "ok": true,
+   "detail": "got -0.1404520918 reported -0.1404520918"
+  },
+  {
+   "name": "seed 0 WiCE: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 0 WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9572649573 reported 0.9572649573"
+  },
+  {
+   "name": "seed 0 WiCE: rejected gap",
+   "ok": true,
+   "detail": "got 0.05847953216 reported 0.05847953216"
+  },
+  {
+   "name": "seed 0 WiCE: unfiltered n",
+   "ok": true,
+   "detail": "(237, 237.0)"
+  },
+  {
+   "name": "seed 0 WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8565400844 reported 0.8565400844"
+  },
+  {
+   "name": "seed 0 WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "got -0.04224534071 reported -0.04224534071"
+  },
+  {
+   "name": "seed 0 WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.09820675105 reported 0.09820675105"
+  },
+  {
+   "name": "seed 0: accepted macro gap",
+   "ok": true,
+   "detail": "got 0.06358391796 reported 0.06358391796"
+  },
+  {
+   "name": "seed 0: accepted natural-weighted gap",
+   "ok": true,
+   "detail": "got -0.01257124247 reported -0.01257124247"
+  },
+  {
+   "name": "seed 0: unfiltered macro gap",
+   "ok": true,
+   "detail": "got 0.1158710282 reported 0.1158710282"
+  },
+  {
+   "name": "seed 0: unfiltered natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.04991043345 reported 0.04991043345"
+  },
+  {
+   "name": "seed 0 accepted macro equals sealed AMENDMENT-1 gap",
+   "ok": true,
+   "detail": "got 0.06358391796 reported 0.06358391796"
+  },
+  {
+   "name": "sealed check point",
+   "ok": true,
+   "detail": "got 0.06358391796 reported 0.06358391796"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN number accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(315, 315)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN number rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(40, 40)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN number unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(355, 355)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN date accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(113, 113)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN date rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(17, 17)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN date unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(130, 130)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN entity accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(383, 383)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN entity rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(49, 49)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN entity unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(432, 432)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN negation accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(336, 336)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN negation rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(35, 35)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN negation unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(371, 371)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum number accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(37, 37)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum number rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(11, 11)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum number unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(48, 48)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum date accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(13, 13)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum date rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(7, 7)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum date unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(20, 20)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum entity accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(164, 164)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum entity rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(49, 49)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum entity unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(213, 213)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum negation accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(215, 215)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum negation rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(50, 50)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum negation unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(265, 265)"
+  },
+  {
+   "name": "seed 0 WiCE number accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(15, 15)"
+  },
+  {
+   "name": "seed 0 WiCE number rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(16, 16)"
+  },
+  {
+   "name": "seed 0 WiCE number unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(31, 31)"
+  },
+  {
+   "name": "seed 0 WiCE date accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(22, 22)"
+  },
+  {
+   "name": "seed 0 WiCE date rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(25, 25)"
+  },
+  {
+   "name": "seed 0 WiCE date unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(47, 47)"
+  },
+  {
+   "name": "seed 0 WiCE entity accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(42, 42)"
+  },
+  {
+   "name": "seed 0 WiCE entity rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(44, 44)"
+  },
+  {
+   "name": "seed 0 WiCE entity unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(86, 86)"
+  },
+  {
+   "name": "seed 0 WiCE negation accepted: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(41, 41)"
+  },
+  {
+   "name": "seed 0 WiCE negation rejected: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(32, 32)"
+  },
+  {
+   "name": "seed 0 WiCE negation unfiltered: n, recall, Wilson, gap, floor",
+   "ok": true,
+   "detail": "(73, 73)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 7.234204793 reported 7.234204793"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN observable accepted: estimate",
+   "ok": true,
+   "detail": "got 20.95424837 reported 20.95424837"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN observable accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 69.21974522 reported 69.21974522"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum observable accepted: estimate",
+   "ok": true,
+   "detail": "got 90.82802548 reported 90.82802548"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum observable accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 0 WiCE oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 70.74725275 reported 70.74725275"
+  },
+  {
+   "name": "seed 0 WiCE oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 0 WiCE observable accepted: estimate",
+   "ok": true,
+   "detail": "got 86.36263736 reported 86.36263736"
+  },
+  {
+   "name": "seed 0 WiCE observable accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 0 total oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 147.2012028 reported 147.2012028"
+  },
+  {
+   "name": "seed 0 total oracle_assisted accepted: ratio",
+   "ok": true,
+   "detail": "got 1.074461334 reported 1.074461334"
+  },
+  {
+   "name": "seed 0 total observable accepted: estimate",
+   "ok": true,
+   "detail": "got 198.1449112 reported 198.1449112"
+  },
+  {
+   "name": "seed 0 total observable accepted: ratio",
+   "ok": true,
+   "detail": "got 1.44631322 reported 1.44631322"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 6.371212121 reported 6.371212121"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 18.45454545 reported 18.45454545"
+  },
+  {
+   "name": "seed 0 AggreFact-CNN observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 56.11638955 reported 56.11638955"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 73.63420428 reported 73.63420428"
+  },
+  {
+   "name": "seed 0 AggreFact-XSum observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 0 WiCE oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 37.18226601 reported 37.18226601"
+  },
+  {
+   "name": "seed 0 WiCE oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 0 WiCE observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 45.38916256 reported 45.38916256"
+  },
+  {
+   "name": "seed 0 WiCE observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 0 total oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 99.66986768 reported 99.66986768"
+  },
+  {
+   "name": "seed 0 total oracle_assisted unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.7275172823 reported 0.7275172823"
+  },
+  {
+   "name": "seed 0 total observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 137.4779123 reported 137.4779123"
+  },
+  {
+   "name": "seed 0 total observable unfiltered: ratio",
+   "ok": true,
+   "detail": "got 1.003488411 reported 1.003488411"
+  },
+  {
+   "name": "seed 1: edit identities (uid form, source, dataset, cluster, label, score range, source arm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 1: 375 rejected-source edits",
+   "ok": true,
+   "detail": "375"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: counts",
+   "ok": true,
+   "detail": "{'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54} vs {'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54}"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: counts",
+   "ok": true,
+   "detail": "{'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59} vs {'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59}"
+  },
+  {
+   "name": "seed 1 WiCE: counts",
+   "ok": true,
+   "detail": "{'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47} vs {'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47}"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "got 0.5087719298 reported 0.5087719298"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: accepted n",
+   "ok": true,
+   "detail": "(1147, 1147.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7942458588 reported 0.7942458588"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "got 0.2854739289 reported 0.2854739289"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: rejected n",
+   "ok": true,
+   "detail": "(141, 141.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9787234043 reported 0.9787234043"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "got 0.4699514744 reported 0.4699514744"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: unfiltered n",
+   "ok": true,
+   "detail": "(1288, 1288.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8144409938 reported 0.8144409938"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.305669064 reported 0.305669064"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.02019513503 reported 0.02019513503"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "got 0.6923076923 reported 0.6923076923"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: accepted n",
+   "ok": true,
+   "detail": "(429, 429.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7365967366 reported 0.7365967366"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "got 0.04428904429 reported 0.04428904429"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9145299145 reported 0.9145299145"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "got 0.2222222222 reported 0.2222222222"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: unfiltered n",
+   "ok": true,
+   "detail": "(546, 546.0)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.7747252747 reported 0.7747252747"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.08241758242 reported 0.08241758242"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.03812853813 reported 0.03812853813"
+  },
+  {
+   "name": "seed 1 WiCE: natural recall",
+   "ok": true,
+   "detail": "got 0.8987854251 reported 0.8987854251"
+  },
+  {
+   "name": "seed 1 WiCE: accepted n",
+   "ok": true,
+   "detail": "(120, 120.0)"
+  },
+  {
+   "name": "seed 1 WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.775 reported 0.775"
+  },
+  {
+   "name": "seed 1 WiCE: accepted gap",
+   "ok": true,
+   "detail": "got -0.1237854251 reported -0.1237854251"
+  },
+  {
+   "name": "seed 1 WiCE: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 1 WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9487179487 reported 0.9487179487"
+  },
+  {
+   "name": "seed 1 WiCE: rejected gap",
+   "ok": true,
+   "detail": "got 0.04993252362 reported 0.04993252362"
+  },
+  {
+   "name": "seed 1 WiCE: unfiltered n",
+   "ok": true,
+   "detail": "(237, 237.0)"
+  },
+  {
+   "name": "seed 1 WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8607594937 reported 0.8607594937"
+  },
+  {
+   "name": "seed 1 WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "got -0.03802593143 reported -0.03802593143"
+  },
+  {
+   "name": "seed 1 WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.08575949367 reported 0.08575949367"
+  },
+  {
+   "name": "seed 1: accepted macro gap",
+   "ok": true,
+   "detail": "got 0.06865918271 reported 0.06865918271"
+  },
+  {
+   "name": "seed 1: accepted natural-weighted gap",
+   "ok": true,
+   "detail": "got -0.003833755563 reported -0.003833755563"
+  },
+  {
+   "name": "seed 1: unfiltered macro gap",
+   "ok": true,
+   "detail": "got 0.116686905 reported 0.116686905"
+  },
+  {
+   "name": "seed 1: unfiltered natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.05291287969 reported 0.05291287969"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 7.512623491 reported 7.512623491"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN observable accepted: estimate",
+   "ok": true,
+   "detail": "got 21.76070252 reported 21.76070252"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN observable accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 67.58544304 reported 67.58544304"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum observable accepted: estimate",
+   "ok": true,
+   "detail": "got 88.6835443 reported 88.6835443"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum observable accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 1 WiCE oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 64.4516129 reported 64.4516129"
+  },
+  {
+   "name": "seed 1 WiCE oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 1 WiCE observable accepted: estimate",
+   "ok": true,
+   "detail": "got 78.67741935 reported 78.67741935"
+  },
+  {
+   "name": "seed 1 WiCE observable accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 1 total oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 139.5496794 reported 139.5496794"
+  },
+  {
+   "name": "seed 1 total oracle_assisted accepted: ratio",
+   "ok": true,
+   "detail": "got 1.018610799 reported 1.018610799"
+  },
+  {
+   "name": "seed 1 total observable accepted: estimate",
+   "ok": true,
+   "detail": "got 189.1216662 reported 189.1216662"
+  },
+  {
+   "name": "seed 1 total observable accepted: ratio",
+   "ok": true,
+   "detail": "got 1.380450118 reported 1.380450118"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 6.607244995 reported 6.607244995"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 19.13822688 reported 19.13822688"
+  },
+  {
+   "name": "seed 1 AggreFact-CNN observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 54.95744681 reported 54.95744681"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 72.11347518 reported 72.11347518"
+  },
+  {
+   "name": "seed 1 AggreFact-XSum observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 1 WiCE oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 35.91176471 reported 35.91176471"
+  },
+  {
+   "name": "seed 1 WiCE oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 1 WiCE observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 43.83823529 reported 43.83823529"
+  },
+  {
+   "name": "seed 1 WiCE observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 1 total oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 97.47645651 reported 97.47645651"
+  },
+  {
+   "name": "seed 1 total oracle_assisted unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.7115069818 reported 0.7115069818"
+  },
+  {
+   "name": "seed 1 total observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 135.0899374 reported 135.0899374"
+  },
+  {
+   "name": "seed 1 total observable unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.9860579369 reported 0.9860579369"
+  },
+  {
+   "name": "seed 2: edit identities (uid form, source, dataset, cluster, label, score range, source arm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 2: 375 rejected-source edits",
+   "ok": true,
+   "detail": "375"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: counts",
+   "ok": true,
+   "detail": "{'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54} vs {'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54}"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: counts",
+   "ok": true,
+   "detail": "{'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59} vs {'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59}"
+  },
+  {
+   "name": "seed 2 WiCE: counts",
+   "ok": true,
+   "detail": "{'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47} vs {'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47}"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "got 0.5087719298 reported 0.5087719298"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: accepted n",
+   "ok": true,
+   "detail": "(1147, 1147.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.818657367 reported 0.818657367"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "got 0.3098854372 reported 0.3098854372"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: rejected n",
+   "ok": true,
+   "detail": "(141, 141.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9645390071 reported 0.9645390071"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "got 0.4557670773 reported 0.4557670773"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: unfiltered n",
+   "ok": true,
+   "detail": "(1288, 1288.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8346273292 reported 0.8346273292"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.3258553994 reported 0.3258553994"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.01596996215 reported 0.01596996215"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "got 0.6923076923 reported 0.6923076923"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: accepted n",
+   "ok": true,
+   "detail": "(429, 429.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7272727273 reported 0.7272727273"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "got 0.03496503497 reported 0.03496503497"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9487179487 reported 0.9487179487"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "got 0.2564102564 reported 0.2564102564"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: unfiltered n",
+   "ok": true,
+   "detail": "(546, 546.0)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.7747252747 reported 0.7747252747"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.08241758242 reported 0.08241758242"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.04745254745 reported 0.04745254745"
+  },
+  {
+   "name": "seed 2 WiCE: natural recall",
+   "ok": true,
+   "detail": "got 0.8987854251 reported 0.8987854251"
+  },
+  {
+   "name": "seed 2 WiCE: accepted n",
+   "ok": true,
+   "detail": "(120, 120.0)"
+  },
+  {
+   "name": "seed 2 WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7666666667 reported 0.7666666667"
+  },
+  {
+   "name": "seed 2 WiCE: accepted gap",
+   "ok": true,
+   "detail": "got -0.1321187584 reported -0.1321187584"
+  },
+  {
+   "name": "seed 2 WiCE: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 2 WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9572649573 reported 0.9572649573"
+  },
+  {
+   "name": "seed 2 WiCE: rejected gap",
+   "ok": true,
+   "detail": "got 0.05847953216 reported 0.05847953216"
+  },
+  {
+   "name": "seed 2 WiCE: unfiltered n",
+   "ok": true,
+   "detail": "(237, 237.0)"
+  },
+  {
+   "name": "seed 2 WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8607594937 reported 0.8607594937"
+  },
+  {
+   "name": "seed 2 WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "got -0.03802593143 reported -0.03802593143"
+  },
+  {
+   "name": "seed 2 WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.094092827 reported 0.094092827"
+  },
+  {
+   "name": "seed 2: accepted macro gap",
+   "ok": true,
+   "detail": "got 0.07091057125 reported 0.07091057125"
+  },
+  {
+   "name": "seed 2: accepted natural-weighted gap",
+   "ok": true,
+   "detail": "got -0.009401055228 reported -0.009401055228"
+  },
+  {
+   "name": "seed 2: unfiltered macro gap",
+   "ok": true,
+   "detail": "got 0.1234156835 reported 0.1234156835"
+  },
+  {
+   "name": "seed 2: unfiltered natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.05490702374 reported 0.05490702374"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 6.423855165 reported 6.423855165"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN observable accepted: estimate",
+   "ok": true,
+   "detail": "got 18.60702875 reported 18.60702875"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN observable accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 70.875 reported 70.875"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum observable accepted: estimate",
+   "ok": true,
+   "detail": "got 93 reported 93"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum observable accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 2 WiCE oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 67.56521739 reported 67.56521739"
+  },
+  {
+   "name": "seed 2 WiCE oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 2 WiCE observable accepted: estimate",
+   "ok": true,
+   "detail": "got 82.47826087 reported 82.47826087"
+  },
+  {
+   "name": "seed 2 WiCE observable accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 2 total oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 144.8640726 reported 144.8640726"
+  },
+  {
+   "name": "seed 2 total oracle_assisted accepted: ratio",
+   "ok": true,
+   "detail": "got 1.057401989 reported 1.057401989"
+  },
+  {
+   "name": "seed 2 total observable accepted: estimate",
+   "ok": true,
+   "detail": "got 194.0852896 reported 194.0852896"
+  },
+  {
+   "name": "seed 2 total observable accepted: ratio",
+   "ok": true,
+   "detail": "got 1.416680946 reported 1.416680946"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 5.746046512 reported 5.746046512"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 16.64372093 reported 16.64372093"
+  },
+  {
+   "name": "seed 2 AggreFact-CNN observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 54.95744681 reported 54.95744681"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 72.11347518 reported 72.11347518"
+  },
+  {
+   "name": "seed 2 AggreFact-XSum observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 2 WiCE oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 35.91176471 reported 35.91176471"
+  },
+  {
+   "name": "seed 2 WiCE oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 2 WiCE observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 43.83823529 reported 43.83823529"
+  },
+  {
+   "name": "seed 2 WiCE observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 2 total oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 96.61525803 reported 96.61525803"
+  },
+  {
+   "name": "seed 2 total oracle_assisted unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.7052208615 reported 0.7052208615"
+  },
+  {
+   "name": "seed 2 total observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 132.5954314 reported 132.5954314"
+  },
+  {
+   "name": "seed 2 total observable unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.9678498642 reported 0.9678498642"
+  },
+  {
+   "name": "seed 3: edit identities (uid form, source, dataset, cluster, label, score range, source arm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 3: 375 rejected-source edits",
+   "ok": true,
+   "detail": "375"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: counts",
+   "ok": true,
+   "detail": "{'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54} vs {'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54}"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: counts",
+   "ok": true,
+   "detail": "{'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59} vs {'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59}"
+  },
+  {
+   "name": "seed 3 WiCE: counts",
+   "ok": true,
+   "detail": "{'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47} vs {'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47}"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "got 0.5087719298 reported 0.5087719298"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: accepted n",
+   "ok": true,
+   "detail": "(1147, 1147.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.802092415 reported 0.802092415"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "got 0.2933204852 reported 0.2933204852"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: rejected n",
+   "ok": true,
+   "detail": "(141, 141.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9787234043 reported 0.9787234043"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "got 0.4699514744 reported 0.4699514744"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: unfiltered n",
+   "ok": true,
+   "detail": "(1288, 1288.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8214285714 reported 0.8214285714"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.3126566416 reported 0.3126566416"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.01933615643 reported 0.01933615643"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "got 0.6923076923 reported 0.6923076923"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: accepted n",
+   "ok": true,
+   "detail": "(429, 429.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7552447552 reported 0.7552447552"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "got 0.06293706294 reported 0.06293706294"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9230769231 reported 0.9230769231"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "got 0.2307692308 reported 0.2307692308"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: unfiltered n",
+   "ok": true,
+   "detail": "(546, 546.0)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.7912087912 reported 0.7912087912"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.0989010989 reported 0.0989010989"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.03596403596 reported 0.03596403596"
+  },
+  {
+   "name": "seed 3 WiCE: natural recall",
+   "ok": true,
+   "detail": "got 0.8987854251 reported 0.8987854251"
+  },
+  {
+   "name": "seed 3 WiCE: accepted n",
+   "ok": true,
+   "detail": "(120, 120.0)"
+  },
+  {
+   "name": "seed 3 WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7833333333 reported 0.7833333333"
+  },
+  {
+   "name": "seed 3 WiCE: accepted gap",
+   "ok": true,
+   "detail": "got -0.1154520918 reported -0.1154520918"
+  },
+  {
+   "name": "seed 3 WiCE: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 3 WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9487179487 reported 0.9487179487"
+  },
+  {
+   "name": "seed 3 WiCE: rejected gap",
+   "ok": true,
+   "detail": "got 0.04993252362 reported 0.04993252362"
+  },
+  {
+   "name": "seed 3 WiCE: unfiltered n",
+   "ok": true,
+   "detail": "(237, 237.0)"
+  },
+  {
+   "name": "seed 3 WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.864978903 reported 0.864978903"
+  },
+  {
+   "name": "seed 3 WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "got -0.03380652215 reported -0.03380652215"
+  },
+  {
+   "name": "seed 3 WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.08164556962 reported 0.08164556962"
+  },
+  {
+   "name": "seed 3: accepted macro gap",
+   "ok": true,
+   "detail": "got 0.08026848545 reported 0.08026848545"
+  },
+  {
+   "name": "seed 3: accepted natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.009331748995 reported 0.009331748995"
+  },
+  {
+   "name": "seed 3: unfiltered macro gap",
+   "ok": true,
+   "detail": "got 0.1259170728 reported 0.1259170728"
+  },
+  {
+   "name": "seed 3: unfiltered natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.0632083494 reported 0.0632083494"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 7.155434783 reported 7.155434783"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN observable accepted: estimate",
+   "ok": true,
+   "detail": "got 20.72608696 reported 20.72608696"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN observable accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 61.25 reported 61.25"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum observable accepted: estimate",
+   "ok": true,
+   "detail": "got 80.37037037 reported 80.37037037"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum observable accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 3 WiCE oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 61.40425532 reported 61.40425532"
+  },
+  {
+   "name": "seed 3 WiCE oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 3 WiCE observable accepted: estimate",
+   "ok": true,
+   "detail": "got 74.95744681 reported 74.95744681"
+  },
+  {
+   "name": "seed 3 WiCE observable accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 3 total oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 129.8096901 reported 129.8096901"
+  },
+  {
+   "name": "seed 3 total oracle_assisted accepted: ratio",
+   "ok": true,
+   "detail": "got 0.9475159861 reported 0.9475159861"
+  },
+  {
+   "name": "seed 3 total observable accepted: estimate",
+   "ok": true,
+   "detail": "got 176.0539041 reported 176.0539041"
+  },
+  {
+   "name": "seed 3 total observable accepted: ratio",
+   "ok": true,
+   "detail": "got 1.285064994 reported 1.285064994"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 6.304347826 reported 6.304347826"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 18.26086957 reported 18.26086957"
+  },
+  {
+   "name": "seed 3 AggreFact-CNN observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 49.875 reported 49.875"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 65.44444444 reported 65.44444444"
+  },
+  {
+   "name": "seed 3 AggreFact-XSum observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 3 WiCE oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 34.65365854 reported 34.65365854"
+  },
+  {
+   "name": "seed 3 WiCE oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 3 WiCE observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 42.30243902 reported 42.30243902"
+  },
+  {
+   "name": "seed 3 WiCE observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 3 total oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 90.83300636 reported 90.83300636"
+  },
+  {
+   "name": "seed 3 total oracle_assisted unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.663014645 reported 0.663014645"
+  },
+  {
+   "name": "seed 3 total observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 126.007753 reported 126.007753"
+  },
+  {
+   "name": "seed 3 total observable unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.9197646207 reported 0.9197646207"
+  },
+  {
+   "name": "seed 4: edit identities (uid form, source, dataset, cluster, label, score range, source arm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seed 4: 375 rejected-source edits",
+   "ok": true,
+   "detail": "375"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: counts",
+   "ok": true,
+   "detail": "{'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54} vs {'natural': 57, 'accepted_source_edits': 1147, 'rejected_source_edits': 141, 'rejected_source_claims': 54}"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: counts",
+   "ok": true,
+   "detail": "{'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59} vs {'natural': 273, 'accepted_source_edits': 429, 'rejected_source_edits': 117, 'rejected_source_claims': 59}"
+  },
+  {
+   "name": "seed 4 WiCE: counts",
+   "ok": true,
+   "detail": "{'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47} vs {'natural': 247, 'accepted_source_edits': 120, 'rejected_source_edits': 117, 'rejected_source_claims': 47}"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "got 0.5087719298 reported 0.5087719298"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: accepted n",
+   "ok": true,
+   "detail": "(1147, 1147.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.8055797733 reported 0.8055797733"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "got 0.2968078435 reported 0.2968078435"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: rejected n",
+   "ok": true,
+   "detail": "(141, 141.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9787234043 reported 0.9787234043"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "got 0.4699514744 reported 0.4699514744"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: unfiltered n",
+   "ok": true,
+   "detail": "(1288, 1288.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8245341615 reported 0.8245341615"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.3157622317 reported 0.3157622317"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.01895438817 reported 0.01895438817"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "got 0.6923076923 reported 0.6923076923"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: accepted n",
+   "ok": true,
+   "detail": "(429, 429.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.7389277389 reported 0.7389277389"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "got 0.04662004662 reported 0.04662004662"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9487179487 reported 0.9487179487"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "got 0.2564102564 reported 0.2564102564"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: unfiltered n",
+   "ok": true,
+   "detail": "(546, 546.0)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.7838827839 reported 0.7838827839"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "got 0.09157509158 reported 0.09157509158"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.04495504496 reported 0.04495504496"
+  },
+  {
+   "name": "seed 4 WiCE: natural recall",
+   "ok": true,
+   "detail": "got 0.8987854251 reported 0.8987854251"
+  },
+  {
+   "name": "seed 4 WiCE: accepted n",
+   "ok": true,
+   "detail": "(120, 120.0)"
+  },
+  {
+   "name": "seed 4 WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "got 0.75 reported 0.75"
+  },
+  {
+   "name": "seed 4 WiCE: accepted gap",
+   "ok": true,
+   "detail": "got -0.1487854251 reported -0.1487854251"
+  },
+  {
+   "name": "seed 4 WiCE: rejected n",
+   "ok": true,
+   "detail": "(117, 117.0)"
+  },
+  {
+   "name": "seed 4 WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "got 0.9487179487 reported 0.9487179487"
+  },
+  {
+   "name": "seed 4 WiCE: rejected gap",
+   "ok": true,
+   "detail": "got 0.04993252362 reported 0.04993252362"
+  },
+  {
+   "name": "seed 4 WiCE: unfiltered n",
+   "ok": true,
+   "detail": "(237, 237.0)"
+  },
+  {
+   "name": "seed 4 WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "got 0.8481012658 reported 0.8481012658"
+  },
+  {
+   "name": "seed 4 WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "got -0.05068415928 reported -0.05068415928"
+  },
+  {
+   "name": "seed 4 WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "got 0.09810126582 reported 0.09810126582"
+  },
+  {
+   "name": "seed 4: accepted macro gap",
+   "ok": true,
+   "detail": "got 0.06488082167 reported 0.06488082167"
+  },
+  {
+   "name": "seed 4: accepted natural-weighted gap",
+   "ok": true,
+   "detail": "got -0.01231313725 reported -0.01231313725"
+  },
+  {
+   "name": "seed 4: unfiltered macro gap",
+   "ok": true,
+   "detail": "got 0.118884388 reported 0.118884388"
+  },
+  {
+   "name": "seed 4: unfiltered natural-weighted gap",
+   "ok": true,
+   "detail": "got 0.05282402056 reported 0.05282402056"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 6.998917749 reported 6.998917749"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN observable accepted: estimate",
+   "ok": true,
+   "detail": "got 20.27272727 reported 20.27272727"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN observable accepted: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 66.77602524 reported 66.77602524"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum observable accepted: estimate",
+   "ok": true,
+   "detail": "got 87.6214511 reported 87.6214511"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum observable accepted: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 4 WiCE oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 74 reported 74"
+  },
+  {
+   "name": "seed 4 WiCE oracle_assisted accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 4 WiCE observable accepted: estimate",
+   "ok": true,
+   "detail": "got 90.33333333 reported 90.33333333"
+  },
+  {
+   "name": "seed 4 WiCE observable accepted: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 4 total oracle_assisted accepted: estimate",
+   "ok": true,
+   "detail": "got 147.774943 reported 147.774943"
+  },
+  {
+   "name": "seed 4 total oracle_assisted accepted: ratio",
+   "ok": true,
+   "detail": "got 1.078649219 reported 1.078649219"
+  },
+  {
+   "name": "seed 4 total observable accepted: estimate",
+   "ok": true,
+   "detail": "got 198.2275117 reported 198.2275117"
+  },
+  {
+   "name": "seed 4 total observable accepted: ratio",
+   "ok": true,
+   "detail": "got 1.446916144 reported 1.446916144"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 6.171374765 reported 6.171374765"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 17.87570621 reported 17.87570621"
+  },
+  {
+   "name": "seed 4 AggreFact-CNN observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(28.0, 28)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 52.10747664 reported 52.10747664"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 68.37383178 reported 68.37383178"
+  },
+  {
+   "name": "seed 4 AggreFact-XSum observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(84.0, 84)"
+  },
+  {
+   "name": "seed 4 WiCE oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 39.76119403 reported 39.76119403"
+  },
+  {
+   "name": "seed 4 WiCE oracle_assisted unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 4 WiCE observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 48.53731343 reported 48.53731343"
+  },
+  {
+   "name": "seed 4 WiCE observable unfiltered: true misses",
+   "ok": true,
+   "detail": "(25.0, 25)"
+  },
+  {
+   "name": "seed 4 total oracle_assisted unfiltered: estimate",
+   "ok": true,
+   "detail": "got 98.04004543 reported 98.04004543"
+  },
+  {
+   "name": "seed 4 total oracle_assisted unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.7156207696 reported 0.7156207696"
+  },
+  {
+   "name": "seed 4 total observable unfiltered: estimate",
+   "ok": true,
+   "detail": "got 134.7868514 reported 134.7868514"
+  },
+  {
+   "name": "seed 4 total observable unfiltered: ratio",
+   "ok": true,
+   "detail": "got 0.9838456308 reported 0.9838456308"
+  },
+  {
+   "name": "seed spread accepted: five macro gaps",
+   "ok": true,
+   "detail": "[0.06358391795573455, 0.06865918270841871, 0.07091057125012983, 0.08026848544675365, 0.06488082167199312]"
+  },
+  {
+   "name": "seed spread unfiltered: five macro gaps",
+   "ok": true,
+   "detail": "[0.11587102820483464, 0.11668690498383745, 0.12341568345174636, 0.1259170727858269, 0.11888438798759453]"
+  },
+  {
+   "name": "WiCE natural errors: partially_supported plus not_supported = 247",
+   "ok": true,
+   "detail": "{'partially_supported': 215, 'not_supported': 32}"
+  },
+  {
+   "name": "WiCE partially_supported: n, caught, recall, Wilson, gaps",
+   "ok": true,
+   "detail": "191 of 215"
+  },
+  {
+   "name": "WiCE not_supported: n, caught, recall, Wilson, gaps",
+   "ok": true,
+   "detail": "31 of 32"
+  },
+  {
+   "name": "judge: sheet, judged, parse failures, truncated, max prompt tokens",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "name": "judge: agreement count",
+   "ok": true,
+   "detail": "192"
+  },
+  {
+   "name": "judge: valid_error equals verdict NOT_SUPPORTED",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "judge: Cohen's kappa",
+   "ok": true,
+   "detail": "got 0.6168582375 reported 0.6168582375"
+  },
+  {
+   "name": "judge number: counts and Wilson",
+   "ok": true,
+   "detail": "50 of 50"
+  },
+  {
+   "name": "judge date: counts and Wilson",
+   "ok": true,
+   "detail": "50 of 50"
+  },
+  {
+   "name": "judge entity: counts and Wilson",
+   "ok": true,
+   "detail": "42 of 50"
+  },
+  {
+   "name": "judge negation: counts and Wilson",
+   "ok": true,
+   "detail": "50 of 50"
+  },
+  {
+   "name": "judge: dropped types under 80%",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "judge: gap with nothing dropped equals the primary",
+   "ok": true,
+   "detail": "got 0.06358391796 reported 0.06358391796"
+  },
+  {
+   "name": "CNN: 559 rows, 558 distinct pairs, duplicate rows",
+   "ok": true,
+   "detail": "(559, 558, ['AggreFact-CNN:test:363', 'AggreFact-CNN:test:364'])"
+  },
+  {
+   "name": "CNN: BAcc all rows",
+   "ok": true,
+   "detail": "got 0.6996050884 reported 0.6996050884"
+  },
+  {
+   "name": "CNN: leave-one-out min",
+   "ok": true,
+   "detail": "got 0.6952191235 reported 0.6952191235"
+  },
+  {
+   "name": "CNN: leave-one-out max",
+   "ok": true,
+   "detail": "got 0.7041476949 reported 0.7041476949"
+  },
+  {
+   "name": "CI AggreFact-CNN: natural recall",
+   "ok": true,
+   "detail": "second implementation [0.3788, 0.6393] reported [0.3774, 0.6364]"
+  },
+  {
+   "name": "CI AggreFact-CNN: accepted seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.7752, 0.8247] reported [0.7755, 0.8249]"
+  },
+  {
+   "name": "CI AggreFact-CNN: accepted gap",
+   "ok": true,
+   "detail": "second implementation [0.1599, 0.4232] reported [0.1607, 0.4251]"
+  },
+  {
+   "name": "CI AggreFact-CNN: rejected seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.9514, 1.0000] reported [0.9504, 1.0000]"
+  },
+  {
+   "name": "CI AggreFact-CNN: rejected gap",
+   "ok": true,
+   "detail": "second implementation [0.3375, 0.6037] reported [0.3368, 0.6060]"
+  },
+  {
+   "name": "CI AggreFact-CNN: unfiltered seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.7967, 0.8422] reported [0.7971, 0.8425]"
+  },
+  {
+   "name": "CI AggreFact-CNN: unfiltered gap",
+   "ok": true,
+   "detail": "second implementation [0.1792, 0.4421] reported [0.1805, 0.4432]"
+  },
+  {
+   "name": "CI AggreFact-CNN: unfiltered minus accepted",
+   "ok": true,
+   "detail": "second implementation [0.0129, 0.0267] reported [0.0130, 0.0269]"
+  },
+  {
+   "name": "reading rule AggreFact-CNN: sign kept and interval excludes 0",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "name": "CI AggreFact-XSum: natural recall",
+   "ok": true,
+   "detail": "second implementation [0.6348, 0.7469] reported [0.6346, 0.7481]"
+  },
+  {
+   "name": "CI AggreFact-XSum: accepted seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.6895, 0.7738] reported [0.6889, 0.7742]"
+  },
+  {
+   "name": "CI AggreFact-XSum: accepted gap",
+   "ok": true,
+   "detail": "second implementation [-0.0294, 0.1103] reported [-0.0313, 0.1103]"
+  },
+  {
+   "name": "CI AggreFact-XSum: rejected seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.8607, 0.9618] reported [0.8602, 0.9608]"
+  },
+  {
+   "name": "CI AggreFact-XSum: rejected gap",
+   "ok": true,
+   "detail": "second implementation [0.1459, 0.2967] reported [0.1453, 0.2976]"
+  },
+  {
+   "name": "CI AggreFact-XSum: unfiltered seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.7333, 0.8064] reported [0.7338, 0.8079]"
+  },
+  {
+   "name": "CI AggreFact-XSum: unfiltered gap",
+   "ok": true,
+   "detail": "second implementation [0.0129, 0.1473] reported [0.0113, 0.1464]"
+  },
+  {
+   "name": "CI AggreFact-XSum: unfiltered minus accepted",
+   "ok": true,
+   "detail": "second implementation [0.0225, 0.0576] reported [0.0228, 0.0574]"
+  },
+  {
+   "name": "reading rule AggreFact-XSum: sign kept and interval excludes 0",
+   "ok": true,
+   "detail": "True"
+  },
+  {
+   "name": "CI WiCE: natural recall",
+   "ok": true,
+   "detail": "second implementation [0.8603, 0.9344] reported [0.8593, 0.9347]"
+  },
+  {
+   "name": "CI WiCE: accepted seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.6768, 0.8349] reported [0.6752, 0.8333]"
+  },
+  {
+   "name": "CI WiCE: accepted gap",
+   "ok": true,
+   "detail": "second implementation [-0.2297, -0.0551] reported [-0.2319, -0.0569]"
+  },
+  {
+   "name": "CI WiCE: rejected seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.9200, 0.9900] reported [0.9204, 0.9905]"
+  },
+  {
+   "name": "CI WiCE: rejected gap",
+   "ok": true,
+   "detail": "second implementation [0.0070, 0.1092] reported [0.0071, 0.1095]"
+  },
+  {
+   "name": "CI WiCE: unfiltered seeded recall",
+   "ok": true,
+   "detail": "second implementation [0.8079, 0.9015] reported [0.8063, 0.9012]"
+  },
+  {
+   "name": "CI WiCE: unfiltered gap",
+   "ok": true,
+   "detail": "second implementation [-0.1028, 0.0169] reported [-0.1025, 0.0165]"
+  },
+  {
+   "name": "CI WiCE: unfiltered minus accepted",
+   "ok": true,
+   "detail": "second implementation [0.0543, 0.1501] reported [0.0550, 0.1506]"
+  },
+  {
+   "name": "reading rule WiCE: sign kept and interval excludes 0",
+   "ok": true,
+   "detail": "False"
+  },
+  {
+   "name": "CI combined accepted macro",
+   "ok": true,
+   "detail": "second implementation [0.0067, 0.1216] reported [0.0068, 0.1219]"
+  },
+  {
+   "name": "CI combined accepted natural-weighted",
+   "ok": true,
+   "detail": "second implementation [-0.0646, 0.0398] reported [-0.0665, 0.0396]"
+  },
+  {
+   "name": "CI combined unfiltered macro",
+   "ok": true,
+   "detail": "second implementation [0.0632, 0.1691] reported [0.0635, 0.1698]"
+  },
+  {
+   "name": "CI combined unfiltered natural-weighted",
+   "ok": true,
+   "detail": "second implementation [0.0063, 0.0935] reported [0.0064, 0.0929]"
+  },
+  {
+   "name": "CI WiCE partially_supported: accepted gap",
+   "ok": true,
+   "detail": "second implementation [-0.2205, -0.0429] reported [-0.2232, -0.0444]"
+  },
+  {
+   "name": "CI WiCE partially_supported: unfiltered gap",
+   "ok": true,
+   "detail": "second implementation [-0.0953, 0.0307] reported [-0.0952, 0.0299]"
+  },
+  {
+   "name": "CI WiCE not_supported: accepted gap",
+   "ok": true,
+   "detail": "second implementation [-0.3051, -0.1049] reported [-0.3070, -0.1074]"
+  },
+  {
+   "name": "CI WiCE not_supported: unfiltered gap",
+   "ok": true,
+   "detail": "second implementation [-0.1806, -0.0259] reported [-0.1810, -0.0282]"
+  },
+  {
+   "name": "CI oracle accepted AggreFact-CNN: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.1488, 0.4478] reported [0.1477, 0.4424]"
+  },
+  {
+   "name": "CI oracle accepted AggreFact-XSum: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.5852, 1.1565] reported [0.5872, 1.1550]"
+  },
+  {
+   "name": "CI oracle accepted WiCE: miss ratio",
+   "ok": true,
+   "detail": "second implementation [1.5555, 5.2837] reported [1.5686, 5.3759]"
+  },
+  {
+   "name": "CI oracle accepted total: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.7951, 1.4511] reported [0.7993, 1.4585]"
+  },
+  {
+   "name": "CI oracle unfiltered AggreFact-CNN: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.1307, 0.3928] reported [0.1308, 0.3876]"
+  },
+  {
+   "name": "CI oracle unfiltered AggreFact-XSum: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.4761, 0.9342] reported [0.4802, 0.9326]"
+  },
+  {
+   "name": "CI oracle unfiltered WiCE: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.8455, 2.7021] reported [0.8436, 2.7967]"
+  },
+  {
+   "name": "CI oracle unfiltered total: miss ratio",
+   "ok": true,
+   "detail": "second implementation [0.5564, 0.9563] reported [0.5573, 0.9530]"
+  },
+  {
+   "name": "CI judge kappa (edit resampling)",
+   "ok": true,
+   "detail": "second implementation [0.3220, 0.8344] reported [0.3220, 0.8344]"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder rows of seeded-rejected-scores-s0 (hash)",
+   "rejected": true,
+   "first_failed_check": "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "content_checks_failed": 0,
+   "first_content_check": null
+  },
+  {
+   "name": "move one rejected-source edit from caught to missed (score change 0.1)",
+   "rejected": true,
+   "first_failed_check": "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "content_checks_failed": 16,
+   "first_content_check": "seed 0 AggreFact-CNN: rejected seeded recall"
+  },
+  {
+   "name": "drop one rejected-source edit (membership change)",
+   "rejected": true,
+   "first_failed_check": "hash results/test-amendment-2/seeded-rejected-scores-s0.jsonl",
+   "content_checks_failed": 22,
+   "first_content_check": "seed 0: 375 rejected-source edits"
+  },
+  {
+   "name": "flip one WiCE natural error label to supported (label flip)",
+   "rejected": true,
+   "first_failed_check": "hash results/test/base-scores.jsonl",
+   "content_checks_failed": 96,
+   "first_content_check": "rejected supported claims 55, 59, 49 (163)"
+  },
+  {
+   "name": "flip one judge verdict",
+   "rejected": true,
+   "first_failed_check": "hash results/test-amendment-2/judge-marks.jsonl",
+   "content_checks_failed": 3,
+   "first_content_check": "judge: agreement count"
+  },
+  {
+   "name": "add 0.01 to the reported WiCE unfiltered gap",
+   "rejected": true,
+   "first_failed_check": "seed 0 WiCE: unfiltered gap",
+   "content_checks_failed": 1,
+   "first_content_check": "seed 0 WiCE: unfiltered gap"
+  },
+  {
+   "name": "move one rejected-source edit into the accepted arm (membership change)",
+   "rejected": true,
+   "first_failed_check": "hash results/test/seeded-scores-s0.jsonl",
+   "content_checks_failed": 24,
+   "first_content_check": "seed 0: edit identities (uid form, source, dataset, cluster, label, score range, source arm)"
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.06358391795573455,
+  "primary_gap_macro_seed0": 0.06358391795573455,
+  "unfiltered_gap_macro_seed0": 0.11587102820483464,
+  "per_dataset_seed0": {
+   "AggreFact-CNN": {
+    "accepted": 0.29157680600804536,
+    "unfiltered": 0.3111038465729541
+   },
+   "AggreFact-XSum": {
+    "accepted": 0.03962703962703962,
+    "unfiltered": 0.07875457875457881
+   },
+   "WiCE": {
+    "accepted": -0.14045209176788132,
+    "unfiltered": -0.04224534071302899
+   }
+  },
+  "judge_agree": 192,
+  "kappa": 0.6168582375478922,
+  "primary_gap_macro_seed0_ci95_second_stream": [
+   0.006707524752710015,
+   0.12159512173384424
+  ]
+ }
+}

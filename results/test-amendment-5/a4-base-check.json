@@ -1,0 +1,11 @@
+{
+ "n_new": 2020,
+ "n_old": 2020,
+ "n_compared": 2020,
+ "only_new": 0,
+ "only_old": 0,
+ "max_abs_diff": 0.0,
+ "n_above_tolerance": 0,
+ "tolerance": 0.0001,
+ "decision_flips": 0
+}

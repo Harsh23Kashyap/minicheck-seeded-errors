@@ -1,0 +1,111 @@
+launch 2026-12-10T23:36:55+0530 pid 27835
+Using CPython 3.12.13
+Creating virtual environment at: ./environment/.venv-rerun-3
+Downloading networkx (2.0MiB)
+Downloading sympy (6.0MiB)
+Downloading pygments (1.2MiB)
+Downloading tokenizers (2.8MiB)
+Downloading nltk (1.4MiB)
+Downloading scipy (19.9MiB)
+Downloading hf-xet (3.5MiB)
+Downloading transformers (11.1MiB)
+Downloading torch (70.2MiB)
+Downloading sentencepiece (1.1MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading numpy (4.8MiB)
+Downloading pandas (10.2MiB)
+Downloading spacy (5.6MiB)
+Downloading blis (1.3MiB)
+Downloading en-core-web-sm (12.2MiB)
+ Downloaded sentencepiece
+ Downloaded pygments
+ Downloaded blis
+ Downloaded nltk
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded tokenizers
+ Downloaded hf-xet
+ Downloaded numpy
+ Downloaded spacy
+ Downloaded sympy
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded scipy
+ Downloaded en-core-web-sm
+ Downloaded torch
+Prepared 68 packages in 10.68s
+Installed 68 packages in 7.77s
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + blis==1.3.4
+ + catalogue==2.0.10
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cloudpathlib==0.26.0
+ + cloudpickle==3.1.3
+ + confection==0.1.5
+ + cymem==2.0.16
+ + en-core-web-sm==3.8.0 (from https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl)
+ + filelock==4.3.3
+ + fsspec==2026.9.0
+ + hf-xet==1.8.2
+ + huggingface-hub==0.36.2
+ + idna==3.21
+ + iniconfig==2.3.1
+ + jinja2==3.1.6
+ + joblib==1.6.0
+ + langcodes==3.5.1
+ + markdown-it-py==4.3.0
+ + markupsafe==3.0.4
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + murmurhash==1.0.16
+ + networkx==3.7
+ + nltk==3.9.2
+ + numpy==2.2.6
+ + packaging==26.4
+ + pandas==2.3.3
+ + pluggy==1.7.0
+ + preshed==3.0.16
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pygments==2.21.0
+ + pytest==8.4.2
+ + python-dateutil==4.0.0
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + regex==2026.12.6
+ + requests==2.34.2
+ + rich==15.0.0
+ + safetensors==0.6.2
+ + scipy==1.16.3
+ + sentencepiece==0.2.0
+ + setuptools==84.2.1
+ + shellingham==1.5.4
+ + smart-open==7.7.1
+ + spacy==3.8.7
+ + spacy-legacy==3.0.12
+ + spacy-loggers==1.0.5
+ + srsly==2.5.6
+ + sympy==1.14.0
+ + thinc==8.3.11
+ + tokenizers==0.22.2
+ + torch==2.8.0
+ + tqdm==4.70.1
+ + transformers==4.56.2
+ + typer==0.29.3
+ + typer-slim==0.24.0
+ + typing-extensions==4.16.0
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + wasabi==1.1.3
+ + weasel==0.4.3
+ + wrapt==2.5.2
+env build exit 0 at 2026-12-10T23:37:19+0530
+env 3.12.13 2.8.0 4.56.2 3.8.7
+refusing to overwrite existing ./private/judge-raw.jsonl
+rerun judge: sealed amendment2_judge.py, OUT=results/rerun-3/test-amendment-2, private=private/rerun-3
+judge exit 1 at 2026-12-10T23:38:11+0530
+compare skipped: judge did not finish

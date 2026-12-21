@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minicheck-seeded-errors.pages.dev/sitemap.xml

@@ -1,0 +1,9 @@
+{
+ "passed": true,
+ "n_checks": 76,
+ "n_failed": 0,
+ "failed": [],
+ "corruptions_rejected": "9/9",
+ "not_rejected": []
+}
+environment/.venv-validate/bin/python -B validate/validate_seeding.py  9.68s user 0.36s system 45% cpu 21.917 total

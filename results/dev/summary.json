@@ -1,0 +1,155 @@
+{
+ "datasets": {
+  "AggreFact-CNN": {
+   "n": 459,
+   "n_unsupported": 59,
+   "bacc": 0.6533898305084747,
+   "bacc_ci95": [
+    0.5861734048981404,
+    0.723258971048403
+   ],
+   "natural_recall": 0.4067796610169492,
+   "natural_recall_wilson": [
+    0.2908903350539105,
+    0.5340659884334485
+   ],
+   "seeded_n": 940,
+   "seeded_recall": 0.8106382978723404,
+   "seeded_recall_wilson": [
+    0.7843467457651412,
+    0.8344012383424819
+   ],
+   "true_misses": 35,
+   "mills_estimated_misses": 5.606299212598426,
+   "probability_estimated_misses": 34.66829001903534
+  },
+  "AggreFact-XSum": {
+   "n": 777,
+   "n_unsupported": 383,
+   "bacc": 0.6839836450146453,
+   "bacc_ci95": [
+    0.6506208374958375,
+    0.7165129329068508
+   ],
+   "natural_recall": 0.6344647519582245,
+   "natural_recall_wilson": [
+    0.5851209875750789,
+    0.6811379607234436
+   ],
+   "seeded_n": 544,
+   "seeded_recall": 0.7444852941176471,
+   "seeded_recall_wilson": [
+    0.7062085758674148,
+    0.7793333554482211
+   ],
+   "true_misses": 140,
+   "mills_estimated_misses": 83.39999999999998,
+   "probability_estimated_misses": 44.84861600399017
+  },
+  "WiCE": {
+   "n": 349,
+   "n_unsupported": 234,
+   "bacc": 0.7052396878483835,
+   "bacc_ci95": [
+    0.6555803737325477,
+    0.7534319172666745
+   ],
+   "natural_recall": 0.8974358974358975,
+   "natural_recall_wilson": [
+    0.8519290426991107,
+    0.9301045055092801
+   ],
+   "seeded_n": 116,
+   "seeded_recall": 0.7758620689655172,
+   "seeded_recall_wilson": [
+    0.6918365057852217,
+    0.8422023869104401
+   ],
+   "true_misses": 24,
+   "mills_estimated_misses": 60.666666666666686,
+   "probability_estimated_misses": 10.20417034626007
+  }
+ },
+ "types": {
+  "number": {
+   "n": 306,
+   "recall": 0.8431372549019608,
+   "wilson": [
+    0.7981664348314073,
+    0.8795995450933567
+   ],
+   "reported": true
+  },
+  "date": {
+   "n": 163,
+   "recall": 0.8773006134969326,
+   "wilson": [
+    0.8180769553331788,
+    0.9191498756040393
+   ],
+   "reported": true
+  },
+  "entity": {
+   "n": 575,
+   "recall": 0.5965217391304348,
+   "wilson": [
+    0.5559099693818585,
+    0.6358523833261271
+   ],
+   "reported": true
+  },
+  "negation": {
+   "n": 556,
+   "recall": 0.9226618705035972,
+   "wilson": [
+    0.8974448793852078,
+    0.942078511646207
+   ],
+   "reported": true
+  }
+ },
+ "gap_macro": 0.13076845018147787,
+ "gap_macro_ci95": [
+  0.07312194075702784,
+  0.18879584768592697
+ ],
+ "gap_macro_boot_sd": 0.029365397288827068,
+ "gap_natural": 0.05549889254357685,
+ "gap_natural_ci95": [
+  0.0061256534841631245,
+  0.10417093288533838
+ ],
+ "gap_natural_boot_sd": 0.02481587936828185,
+ "primary_gap_weighting": "macro",
+ "primary_gap": 0.13076845018147787,
+ "primary_gap_ci95": [
+  0.07312194075702784,
+  0.18879584768592697
+ ],
+ "primary_gap_boot_sd": 0.029365397288827068,
+ "misses": {
+  "true": 199,
+  "mills": 149.6729658792651,
+  "probability": 89.72107636928558,
+  "mills_ratio": 0.7521254566797241,
+  "mills_ratio_ci95": [
+   0.5718042085502528,
+   0.9780076325192366
+  ],
+  "probability_ratio": 0.45085968024766626,
+  "probability_ratio_ci95": [
+   0.3947948514337297,
+   0.5170293708910813
+  ]
+ },
+ "avg_bacc": 0.6808710544571678,
+ "timing": {
+  "base_claims": 1585,
+  "base_seconds": 1124.4,
+  "seeded_claims": 1600,
+  "seeded_seconds": 892.1,
+  "device": "mps",
+  "chunks_base": 2676,
+  "chunks_seeded": 2281
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "pairs": [
+  {
+   "name": "light: body text on page",
+   "fg": "#1b2228",
+   "bg": "#c3d7e5",
+   "kind": "text"
+  },
+  {
+   "name": "light: body text on surface",
+   "fg": "#1b2228",
+   "bg": "#d0e0eb",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on page",
+   "fg": "#2f3b45",
+   "bg": "#c3d7e5",
+   "kind": "text"
+  },
+  {
+   "name": "light: muted text on surface",
+   "fg": "#2f3b45",
+   "bg": "#d0e0eb",
+   "kind": "text"
+  },
+  {
+   "name": "light: link and seeded marks on page",
+   "fg": "#0e3d06",
+   "bg": "#c3d7e5",
+   "kind": "text"
+  },
+  {
+   "name": "light: accent on surface",
+   "fg": "#0e3d06",
+   "bg": "#d0e0eb",
+   "kind": "text"
+  },
+  {
+   "name": "light: primary button label",
+   "fg": "#f1faf0",
+   "bg": "#0e3d06",
+   "kind": "text"
+  },
+  {
+   "name": "light: chart zero line and input border",
+   "fg": "#5f7384",
+   "bg": "#c3d7e5",
+   "kind": "ui"
+  },
+  {
+   "name": "light: rule on surface",
+   "fg": "#5f7384",
+   "bg": "#d0e0eb",
+   "kind": "ui"
+  },
+  {
+   "name": "light: focus ring on page",
+   "fg": "#0e3d06",
+   "bg": "#c3d7e5",
+   "kind": "ui"
+  },
+  {
+   "name": "light: inverse band text",
+   "fg": "#dfe9f1",
+   "bg": "#1b2228",
+   "kind": "text"
+  },
+  {
+   "name": "light: inverse band muted",
+   "fg": "#a3b4c2",
+   "bg": "#1b2228",
+   "kind": "text"
+  },
+  {
+   "name": "light: inverse band seeded marks",
+   "fg": "#94d78a",
+   "bg": "#1b2228",
+   "kind": "text"
+  },
+  {
+   "name": "light: inverse band button label",
+   "fg": "#1b2228",
+   "bg": "#94d78a",
+   "kind": "text"
+  },
+  {
+   "name": "dark: body text on page",
+   "fg": "#dfe9f1",
+   "bg": "#151c22",
+   "kind": "text"
+  },
+  {
+   "name": "dark: body text on surface",
+   "fg": "#dfe9f1",
+   "bg": "#1d262e",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on page",
+   "fg": "#a3b4c2",
+   "bg": "#151c22",
+   "kind": "text"
+  },
+  {
+   "name": "dark: muted text on surface",
+   "fg": "#a3b4c2",
+   "bg": "#1d262e",
+   "kind": "text"
+  },
+  {
+   "name": "dark: link and seeded marks on page",
+   "fg": "#94d78a",
+   "bg": "#151c22",
+   "kind": "text"
+  },
+  {
+   "name": "dark: accent on surface",
+   "fg": "#94d78a",
+   "bg": "#1d262e",
+   "kind": "text"
+  },
+  {
+   "name": "dark: primary button label",
+   "fg": "#151c22",
+   "bg": "#94d78a",
+   "kind": "text"
+  },
+  {
+   "name": "dark: chart zero line and input border",
+   "fg": "#7d93a5",
+   "bg": "#151c22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: rule on surface",
+   "fg": "#7d93a5",
+   "bg": "#1d262e",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: focus ring on page",
+   "fg": "#94d78a",
+   "bg": "#151c22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark: inverse band text",
+   "fg": "#dfe9f1",
+   "bg": "#222d36",
+   "kind": "text"
+  },
+  {
+   "name": "dark: inverse band muted",
+   "fg": "#a9bac8",
+   "bg": "#222d36",
+   "kind": "text"
+  },
+  {
+   "name": "dark: inverse band seeded marks",
+   "fg": "#94d78a",
+   "bg": "#222d36",
+   "kind": "text"
+  },
+  {
+   "name": "dark: inverse band button label",
+   "fg": "#151c22",
+   "bg": "#94d78a",
+   "kind": "text"
+  }
+ ]
+}

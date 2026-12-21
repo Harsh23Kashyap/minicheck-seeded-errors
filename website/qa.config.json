@@ -1,0 +1,170 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": [
+    "minicheck-seeding-bench"
+  ],
+  "steps": [
+    {
+      "name": "choose the WiCE dataset",
+      "actions": [
+        {
+          "click": "button[data-ds='2']"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-h",
+            "WiCE"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "show every document",
+      "actions": [
+        {
+          "click": "#both"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#doclist button[data-i='5']"
+        }
+      ]
+    },
+    {
+      "name": "pick another document",
+      "actions": [
+        {
+          "click": "#doclist button[data-i='3']"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#compare",
+            "In this document"
+          ]
+        },
+        {
+          "visible": "table.cases tbody tr"
+        }
+      ]
+    },
+    {
+      "name": "show edits of rejected claims",
+      "actions": [
+        {
+          "click": "#rej"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#compare",
+            "edits of claims it had rejected"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "close the limits disclosure",
+      "actions": [
+        {
+          "click": "#limits summary"
+        }
+      ],
+      "expect": [
+        {
+          "hidden": "#limits p"
+        }
+      ]
+    },
+    {
+      "name": "open the limits disclosure again",
+      "actions": [
+        {
+          "click": "#limits summary"
+        }
+      ],
+      "expect": [
+        {
+          "visible": "#limits p"
+        }
+      ]
+    },
+    {
+      "name": "open the saved case",
+      "actions": [
+        {
+          "click": "[data-open-case]"
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#case-h",
+            "fbc4374f"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "changing the document-list view pauses playback",
+      "actions": [
+        {
+          "click": "#play"
+        },
+        {
+          "click": "#more"
+        },
+        {
+          "wait": 1800
+        }
+      ],
+      "expect": [
+        {
+          "text": [
+            "#playstate",
+            "paused"
+          ]
+        },
+        {
+          "text": [
+            "#case-h",
+            "fbc4374f"
+          ]
+        }
+      ]
+    }
+  ],
+  "motion": {
+    "reducedExpect": [
+      {
+        "hidden": "#play"
+      }
+    ],
+    "play": "#play",
+    "pausedExpect": [
+      {
+        "text": [
+          "#playstate",
+          "paused"
+        ]
+      }
+    ]
+  },
+  "export": {
+    "trigger": "#export",
+    "checker": "python3 website/tools/check_case.py {file}"
+  },
+  "colorSchemes": [
+    "light",
+    "dark"
+  ],
+  "minTabStops": 8
+}
