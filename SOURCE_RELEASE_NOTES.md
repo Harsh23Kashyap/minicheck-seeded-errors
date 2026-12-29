@@ -7,3 +7,7 @@ PUBLICATION_EXCLUSIONS.json names the one private audit input read by historical
 The website build reads saved score files only and needs no model or private audit input. No new model scoring or confidence-interval reproduction was run to prepare this release. The public source rebuild and case exports are checked separately from scientific reproduction.
 
 The proposed address in website/.env.production is a predeployment setting, not evidence of a live site. Set it to the assigned address before publication. No outreach or contact records are included.
+
+## Website wording
+
+The opening question, section headings, case instructions and loading message use clearer wording. The edit-audit paragraph continues to identify automated review in place of the planned human reviewer, and states that no person checked either set. An unnecessary runtime redaction assurance was removed. Scientific values, limitations and saved evidence are unchanged.

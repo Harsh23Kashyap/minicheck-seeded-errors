@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="/kit/motion/motion.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-  <script type="module" crossorigin src="/assets/main-1gUrNPCQ.js"></script>
+  <script type="module" crossorigin src="/assets/main-CnYUQqVm.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/main-D-XvRBvx.css">
   <link rel="stylesheet" crossorigin href="/assets/site-Dhk2sScR.css">
 </head>
@@ -83,7 +83,7 @@
     <div class="wrap"><div class="hero-text hero__in">
       <div class="hero__head">
         <div>
-          <h1 id="hero-h">Seeded errors: a MiniCheck study</h1>
+          <h1 id="hero-h">Do seeded errors reflect natural errors?</h1>
           <p class="hero__lead" data-claim="C2">We edited claims MiniCheck accepted to insert one candidate error each. It caught those 29.2 points more often than real errors on AggreFact-CNN and 14.0 points less often on WiCE.</p>
         </div>
         <div class="hero__side">
@@ -121,7 +121,7 @@
 
   <section class="section statement" id="finding" data-moment="word-highlight" aria-labelledby="finding-h">
     <div class="wrap">
-      <h2 class="t-label" id="finding-h">The finding on the SOTA test files of 3 datasets</h2>
+      <h2 class="t-label" id="finding-h">What the 3 SOTA test files show</h2>
       <div class="grid grid--top finding__grid">
         <p class="mo-wh__text span-7" role="group">MiniCheck caught seeded errors more often than real ones on AggreFact-CNN and less often on WiCE, so a seeded catch rate <strong>can misstate</strong> the real one either way.</p>
         <div class="span-5 start-8 stack-notes finding__notes">
@@ -207,7 +207,7 @@
             <li><span class="rows__name">Entity swap<small>Another name from the same document</small></span></li>
           </ul>
           <h3>Audit of 200 edits</h3>
-          <p data-claim="C11">An AI agent (Claude) marked 200 edits blind to the scores, in place of the protocol's human reader: 39 of 50 entity swaps were real errors (78%, Wilson 65% to 87%, which includes the 80% floor). Without them the gap is +15.9 (9.9 to 21.7), exploratory.</p>
+          <p data-claim="C11">An automated reviewer marked 200 edits without seeing the scores, replacing the human review specified in the protocol: 39 of 50 entity swaps were real errors (78%, Wilson 65% to 87%, which includes the 80% floor). Without them the gap is +15.9 (9.9 to 21.7), exploratory.</p>
           <p><span data-claim="C20">A score-blind local judge (Qwen2.5) agreed on 192 of 200 edits (Cohen's kappa 0.62, 0.32 to 0.83) and passed 42 of 50 entity swaps (84%): no type is dropped and the gap stays +6.36.</span> <span data-claim="C29">It saw a document cut at 18,000 characters for 1 of 200 edits (0.5%, Wilson 0.09% to 2.8%) and parsed all 200 replies.</span> No person checked either set.</p>
         </div>
         <figure class="span-5 start-8 figure chart-region" role="region" aria-label="Edit type chart">
@@ -221,7 +221,7 @@
   <section class="section ground-inverse" id="misses" aria-labelledby="misses-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="misses-h">Errors MiniCheck missed. <span class="muted">Error seeding lands near the total because its errors cancel.</span></h2>
+        <h2 id="misses-h">Estimating the errors MiniCheck missed. <span class="muted">A close total can hide errors within each dataset.</span></h2>
       </div>
       <div class="grid grid--top fill-down">
         <div class="span-6 stack-text">
@@ -242,12 +242,12 @@
     <div class="wrap">
       <div class="group">
         <div class="section-head">
-          <h2 id="bench-h">MiniCheck scores by document. <span class="muted">See where each scored claim landed.</span></h2>
+          <h2 id="bench-h">Inspect the saved MiniCheck scores. <span class="muted">Compare the scored claims in each document.</span></h2>
         </div>
         <p id="status" class="t-small bench-status" role="status" aria-live="polite" aria-busy="true">Loading the saved scores</p>
         <div id="error" class="bench-error" role="alert"></div>
         <div id="app" class="bench"></div>
-        <noscript><p>The case bench needs JavaScript. Every result above is in the page text.</p></noscript>
+        <noscript><p>The interactive comparison needs JavaScript. The findings above are also available as text.</p></noscript>
       </div>
       <div class="group" id="bench-detail"></div>
     </div>
@@ -289,7 +289,7 @@
   <div class="wrap">
     <div class="closing__cta close--word">
       <div class="section-head--split">
-        <div><h2 id="close-h">Compare errors by document</h2><p class="t-lead">Every case exports as JSON that the bundled checker rereads from the score files.</p></div>
+        <div><h2 id="close-h">Compare errors by document</h2><p class="t-lead">Download a case as JSON, then verify it against the saved scores with the included checker.</p></div>
         <a class="btn btn--primary" href="#bench">Compare errors by document<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <p class="close__word" aria-hidden="true">Seeded errors</p>

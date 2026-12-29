@@ -253,7 +253,7 @@ function renderCase(): void {
           <thead><tr><th scope="col">Claim</th><th scope="col">Record id</th><th scope="col" class="num">Score</th><th scope="col">Result</th></tr></thead>
           <tbody>${rows}</tbody></table>
         ${compareChart(doc.ds)}
-        <p class="t-small muted">Claim and document text is not shown: the AggreFact release has no licence, so the bench publishes ids, labels and scores only. Nothing needed redacting.</p>
+        <p class="t-small muted">Claim and document text is not shown: the AggreFact release has no licence, so the bench publishes ids, labels and scores only.</p>
       </div>
       <div class="span-5 start-8 export figure">
         <h3>Download this case as JSON</h3>
@@ -300,7 +300,7 @@ function render(d: StudyData): void {
 }
 
 function showError(): void {
-  errorBox.innerHTML = `<p>The saved scores did not load. Check the connection and try again.</p><button class="btn btn--secondary" id="retry" type="button">${ICON_RETRY}Retry</button>`;
+  errorBox.innerHTML = `<p>The saved scores could not be loaded. Check your connection and try again.</p><button class="btn btn--secondary" id="retry" type="button">${ICON_RETRY}Retry</button>`;
   errorBox.querySelector("#retry")!.addEventListener("click", () => void start());
 }
 
