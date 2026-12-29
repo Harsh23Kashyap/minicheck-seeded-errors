@@ -80,7 +80,14 @@ function nav() {
     document.body.classList.toggle('nav-locked', open);
     if (toggle) { toggle.setAttribute('aria-expanded', String(open)); toggle.innerHTML = open ? cross : bars; }
   };
-  toggle?.addEventListener('click', () => setOpen(!nav.classList.contains('is-open')));
+  toggle?.addEventListener('click', () => {
+    const open = !nav.classList.contains('is-open');
+    setOpen(open);
+    if (open) nav.querySelector('.nav__links a[href]')?.focus();
+  });
+  document.addEventListener('focusin', e => {
+    if (nav.classList.contains('is-open') && !nav.contains(e.target)) setOpen(false);
+  });
   nav.querySelectorAll('.nav__item').forEach(item => {
     if (!item.querySelector('.nav__menu')) return;
     let btn = item.querySelector('.nav__expand');
