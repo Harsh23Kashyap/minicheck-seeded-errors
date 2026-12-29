@@ -36,6 +36,7 @@ const short = (cluster: string) => cluster.slice(0, 8);
 let data: Data;
 let docs: Doc[][] = [];
 let prefs: Prefs = readPrefs<Prefs>(PREFS_KEY, { ds: 0, both: true, rej: false });
+prefs.both = typeof prefs.both === "boolean" ? prefs.both : true;
 prefs.rej = prefs.rej === true;
 let rejStats: { n: number; caught: number }[] = [];
 let current: Doc | null = null;
@@ -243,7 +244,7 @@ function renderCase(): void {
   if (doc.natural.length) parts.push(`${natCaught} of ${doc.natural.length} natural ${doc.natural.length === 1 ? "error" : "errors"}`);
   if (doc.seeded.length) parts.push(`${seedCaught} of ${doc.seeded.length} seeded ${doc.seeded.length === 1 ? "edit" : "edits"}`);
   if (rejShown.length) parts.push(`${rejCaught} of ${rejShown.length} ${rejShown.length === 1 ? "edit" : "edits"} of rejected claims`);
-  compare.innerHTML = `In this document the checker caught ${parts.length ? parts.join(" and ") : "no errors: it holds supported claims only"}. Across ${esc(name)} it caught ${count(natAll)} of ${count(all.n_unsupported)} natural errors (${pct(all.natural_recall)}%) and ${count(seedAll)} of ${count(all.seeded_n)} seeded errors (${pct(all.seeded_recall)}%).${prefs.rej ? ` It caught ${pct(rs.caught / rs.n)}% of the ${count(rs.n)} edits of claims it had rejected, almost by construction.` : ""}`;
+  compare.innerHTML = `In this document the checker caught ${parts.length ? parts.join(" and ") : "no errors: it holds supported claims only"}. Across ${esc(name)} it caught ${count(natAll)} of ${count(all.n_unsupported)} natural errors (${pct(all.natural_recall)}%) and ${count(seedAll)} of ${count(all.seeded_n)} seeded errors (${pct(all.seeded_recall)}%).${prefs.rej ? ` It caught ${pct(rs.caught / rs.n)}% of the ${count(rs.n)} edits of claims it had rejected.` : ""}`;
 
   const rows = caseRecords(doc).map((r) => `<tr><td>${kindLabel(r.kind)}${r.edit ? `, ${r.edit}` : ""}</td><td class="uid">${esc(r.uid)}</td><td class="num">${r.score.toFixed(3)}</td><td>${verdict(r.score, r.kind !== "supported claim")}</td></tr>`).join("");
   detail.innerHTML = `
@@ -294,7 +295,7 @@ function render(d: StudyData): void {
     const rs = data.rejected.filter((r) => r[1] === i);
     return { n: rs.length, caught: rs.filter((r) => rejected(r[5])).length };
   });
-  if (!(prefs.ds >= 0 && prefs.ds < docs.length)) prefs.ds = 0;
+  if (!(Number.isInteger(prefs.ds) && prefs.ds >= 0 && prefs.ds < docs.length)) prefs.ds = 0;
   renderShell();
   renderList(true);
 }
