@@ -14,3 +14,7 @@ npm run preview    # http://127.0.0.1:4173
 ```
 
 `VITE_SITE_URL` (in `.env.production`, which `vite build` loads) sets the absolute URL for canonical, og:image and the sitemap; `SITE_BASE` sets the base path (default `./`). The page keeps `noindex`.
+
+## Link preview
+
+`public/share.jpg` is a 1200 × 630 preview built from the same saved catch rates as the website. It shows the full three-dataset chart and labels the seeded edits as candidate errors. To refresh it with Playwright available, run `node website/tools/render_share.mjs` from the repository root. Set `PLAYWRIGHT_MODULE` to an absolute Playwright module path when it is supplied by a separate QA installation. The renderer does not run the study or change saved scores.
