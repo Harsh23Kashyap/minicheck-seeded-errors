@@ -1,5 +1,9 @@
 # Seeded errors versus natural errors for MiniCheck-FT5
 
+[Open the website](https://harsh-minicheck-error-study.dhruv249983.chatgpt.site) · [Browse the source](https://github.com/Harsh23Kashyap/minicheck-seeded-errors)
+
+**Project guide:** [Results and limitations](FINDINGS.md) · [Study plan](PROTOCOL.md) · [Website setup](website/README.md) · [Release notes](SOURCE_RELEASE_NOTES.md)
+
 An independent study of "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents" (Liyan Tang, Philippe Laban and Greg Durrett, EMNLP 2024, DOI 10.18653/v1/2024.emnlp-main.499, arXiv:2404.10774); not affiliated with or endorsed by its authors.
 
 ## The question
