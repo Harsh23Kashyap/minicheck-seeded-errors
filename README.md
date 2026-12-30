@@ -108,6 +108,10 @@ Our code: MIT (LICENSE). MiniCheck code: Apache-2.0; MiniCheck-FT5 checkpoint: M
 
 An independent study of MiniCheck; not affiliated with or endorsed by its authors.
 
+## Reading the saved reproduction records
+
+`results/test/reproduction.json` is a truncated historical output from the initial attempt. It is retained with its original hash for provenance and is not valid JSON. Use [the completed amendment record](results/test-amendment-1/reproduction.json) for the reported reproduction values. The website reads the completed record.
+
 ## Running the scripts from this repository
 
 The scripts import one helper module, prt.integrity (file hashes and run receipts), which is included in vendor/prt/. Run them from the repository root with PYTHONPATH=vendor, for example `PYTHONPATH=vendor python3 -B scripts/<script>.py`. Where a command above sets PYTHONPATH=../../toolkit, use PYTHONPATH=vendor instead.
